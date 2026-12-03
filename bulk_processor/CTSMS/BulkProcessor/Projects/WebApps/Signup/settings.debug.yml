@@ -2,6 +2,13 @@
 dancer_environment: 'development'
 dancer_confdir:
 
+# the name of this Signup web app in ctsms (site module, signup settings tab): its settings saved there are fetched
+# and laid over this file (a top-level key replaces the one here, under ctsms_sites each site replaces that site);
+# empty: none are fetched
+signup_instance_name: 'signup'
+# seconds between the checks for changed settings in ctsms (0: none are fetched)
+ctsms_settings_refresh_secs: 300
+
 ctsms_base_uri: 'https://127.0.0.1:8080/ctsms-web'
 
 google_site_verification: 
