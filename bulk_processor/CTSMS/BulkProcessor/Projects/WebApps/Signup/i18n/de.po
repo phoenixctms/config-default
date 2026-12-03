@@ -400,7 +400,7 @@ msgid "trial_title"
 msgstr "Laufende Studien"
 
 msgid "trial_description"
-msgstr "<p>Im dritten Schritt gibt es nun eine Übersicht laufender Studien bzw. Erhebungen. Blättern Sie durch die Liste, um grundlegende Informationen zu Kandidatenkriterien, Ablauf und Aufwandsentschädigung der Studien einzusehen.</p><p>Sie können Ihr Interesse an einer Studie bekanntgeben, indem Sie sich eintragen bzw. den zugehörigen Fragebogen öffnen. Wenn Sie dafür einen späteren Zeitpunkt bzw. ein direktes Gespräch bevorzugen, können Sie diese verbleibenden Schritte auch übersrpingen und ihre Registrierung abschließen.</p>"
+msgstr "<p>Im dritten Schritt gibt es nun eine Übersicht laufender Studien bzw. Erhebungen. Blättern Sie durch die Liste, um grundlegende Informationen zu Kandidatenkriterien, Ablauf und Aufwandsentschädigung der Studien einzusehen.</p><p>Sie können Ihr Interesse an einer Studie bekanntgeben, indem Sie sich eintragen bzw. den zugehörigen Fragebogen öffnen. Wenn Sie dafür einen späteren Zeitpunkt bzw. ein direktes Gespräch bevorzugen, können Sie diese verbleibenden Schritte auch überspringen und ihre Registrierung abschließen.</p>"
 
 msgid "inquiry_title"
 msgstr "Fragebogen - %1"
