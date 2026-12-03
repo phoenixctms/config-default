@@ -26,3 +26,19 @@ from DEPARTMENT d
   join JOB_TYPE t on t.NAME_L10N_KEY = 'perform_deferred_delete_all' and t.MODULE = 'DEPARTMENT_JOB'
 where d.NAME_L10N_KEY = 'my_department'
   and not exists (select 1 from JOB j where j.DEPARTMENT_FK = d.ID and j.TYPE_FK = t.ID);
+
+insert into JOB (ID, ENCRYPTED_FILE, EMAIL_RECIPIENTS, STATUS, MODIFIED_TIMESTAMP, VERSION, TYPE_FK, MODIFIED_USER_FK, DEPARTMENT_FK)
+select nextval('hibernate_sequence'), false, null, 'CREATED', now(), 0, t.ID, u.ID, d.ID
+from DEPARTMENT d
+  join USERS u on u.NAME = 'my_department_cron'
+  join JOB_TYPE t on t.NAME_L10N_KEY = 'prepare_notifications' and t.MODULE = 'DEPARTMENT_JOB'
+where d.NAME_L10N_KEY = 'my_department'
+  and not exists (select 1 from JOB j where j.DEPARTMENT_FK = d.ID and j.TYPE_FK = t.ID);
+
+insert into JOB (ID, ENCRYPTED_FILE, EMAIL_RECIPIENTS, STATUS, MODIFIED_TIMESTAMP, VERSION, TYPE_FK, MODIFIED_USER_FK, DEPARTMENT_FK)
+select nextval('hibernate_sequence'), false, null, 'CREATED', now(), 0, t.ID, u.ID, d.ID
+from DEPARTMENT d
+  join USERS u on u.NAME = 'my_department_cron'
+  join JOB_TYPE t on t.NAME_L10N_KEY = 'send_notifications' and t.MODULE = 'DEPARTMENT_JOB'
+where d.NAME_L10N_KEY = 'my_department'
+  and not exists (select 1 from JOB j where j.DEPARTMENT_FK = d.ID and j.TYPE_FK = t.ID);
