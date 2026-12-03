@@ -15,14 +15,14 @@
 # *  *  *  *  * user-name command to be executed
 
 #job dispatcher, for every site with the JWT of its cron user in /ctsms/secrets/cron/<site>
-#(dbtool -cjwt cron/<site> -u <cron user>); no passwords in cron files:
-#run frequent jobs:
+#(dbtool -cjwt cron/<site> -u <cron user>); the former per-site cron lines are site jobs (Jobs tab of the site):
+#run frequent jobs (e.g. send mass mails):
 */5 06-21 * * * ctsms nice /ctsms/dbtool.sh -rfj -asd cron >> /ctsms/dbtool.log 2>&1
 
-#run daily jobs:
+#run daily jobs (e.g. prepare mass mail recipients):
 20 0 * * * ctsms nice /ctsms/dbtool.sh -rdj -asd cron >> /ctsms/dbtool.log 2>&1
 
-#run weekly jobs (e.g. the site job "detect duplicate probands"):
+#run weekly jobs (e.g. detect duplicate probands):
 21 0 * * sat ctsms nice /ctsms/dbtool.sh -rwj -asd cron >> /ctsms/dbtool.log 2>&1
 
 #run monthly jobs:
