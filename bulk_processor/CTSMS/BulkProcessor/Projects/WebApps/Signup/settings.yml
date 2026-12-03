@@ -4,7 +4,9 @@ dancer_environment: 'production'
 dancer_confdir:
 
 # the name of this Signup web app in ctsms (site module, signup settings tab): its settings saved there are fetched
-# and laid over this file (a top-level key replaces the one here, under ctsms_sites each site replaces that site);
+# and laid over this file (a top-level key replaces the one here; under ctsms_sites a key of a site replaces that
+# key of the same site here, e.g. only the default flags; a site not here is taken as it is). The default site here
+# and its credentials are used to fetch them;
 # empty: none are fetched
 signup_instance_name: 'signup'
 # seconds between the checks for changed settings in ctsms (0: none are fetched)
