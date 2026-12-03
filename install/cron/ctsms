@@ -15,11 +15,11 @@
 # *  *  *  *  * user-name command to be executed
 
 #job dispatcher, for every site with the JWT of its cron user in /ctsms/secrets/cron/<site>
-#(dbtool -cjwt cron/<site> -u <cron user>); the former per-site cron lines are site jobs (Jobs tab of the site):
-#run frequent jobs (e.g. send mass mails):
+#(dbtool -cjwt cron/<site> -u <cron user>); the former per-site cron lines and the notifications are site jobs (Jobs tab of the site):
+#run frequent jobs (e.g. send mass mails, send notifications):
 */5 06-21 * * * ctsms nice /ctsms/dbtool.sh -rfj -asd cron >> /ctsms/dbtool.log 2>&1
 
-#run daily jobs (e.g. prepare mass mail recipients):
+#run daily jobs (e.g. prepare mass mail recipients, prepare notifications):
 20 0 * * * ctsms nice /ctsms/dbtool.sh -rdj -asd cron >> /ctsms/dbtool.log 2>&1
 
 #run weekly jobs (e.g. detect duplicate probands):
@@ -28,14 +28,7 @@
 #run monthly jobs:
 22 0 1 * * ctsms nice /ctsms/dbtool.sh -rmj -asd cron >> /ctsms/dbtool.log 2>&1
 
-#prepare daily notifications:
-00 05 * * * ctsms nice /ctsms/dbtool.sh -pn >> /ctsms/dbtool.log 2>&1
-
-#send notifications via email:
-*/5 06-21 * * * ctsms nice /ctsms/dbtool.sh -sn -l 10 >> /ctsms/dbtool.log 2>&1
-
-#proband auto-delete job:
-#45 23 * * * ctsms nice /ctsms/dbtool.sh -rp -f >> /ctsms/dbtool.log 2>&1
+#proband auto-delete: the site job "remove probands pending for auto-delete" (daily), created on the Jobs tab of a site where wanted
 
 #render stats:
 55 * * * * ctsms nice perl /ctsms/bulk_processor/CTSMS/BulkProcessor/Projects/Render/process.pl --task=create_journal_heatmap --task=create_logon_heatmap --task=cleanup_all -f
