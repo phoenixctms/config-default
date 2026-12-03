@@ -17,442 +17,490 @@ msgid "lang"
 msgstr "yo"
 
 msgid "lang_label"
-msgstr "Yoruba"
+msgstr "Yorùbá"
 
 msgid "page_title"
-msgstr "Awọn idanwo ile-iwosan"
+msgstr "Àwọn ìdánwò ìtọ́jú lára ènìyàn"
 
 msgid "meta_description"
-msgstr "Awọn koko-ọrọ ti o fẹ - forukọsilẹ fun awọn idanwo ile-iwosan ti nlọ lọwọ ni bayi."
+msgstr "A ń wá àwọn olùkópa – forúkọ sílẹ̀ nísinsìnyí fún àwọn ìdánwò ìtọ́jú tó ń lọ lọ́wọ́."
 
 msgid "lead_label"
-msgstr "Isẹgun Iwadii Rikurumenti"
+msgstr "Ìgbanisíṣẹ́ àwọn olùkópa fún ìdánwò ìtọ́jú"
 
 msgid "logo_label"
 msgstr "CRO mi"
 
 msgid "copyright_label"
-msgstr "Ọdun 2019 CRO mi"
+msgstr "© 2026 CRO mi"
 
 msgid "lanuage_menu_label"
-msgstr "Ede"
+msgstr "Èdè"
 
 msgid "session_timer_pattern"
-msgstr "Akọsilẹ data dopin ni %M:%S"
+msgstr "Yóò parí ní %M:%S"
+#%H:
+#:%S"
 
 msgid "navigation_start_label"
-msgstr "Bẹrẹ"
+msgstr "Ìbẹ̀rẹ̀"
 
 msgid "navigation_proband_label"
-msgstr "Ènìyàn"
+msgstr "Àlàyé ara ẹni"
 
 msgid "navigation_contact_label"
-msgstr "Awọn alaye olubasọrọ"
+msgstr "Àlàyé ìbánisọ̀rọ̀"
 
 msgid "navigation_trial_label"
-msgstr "Idanwo"
+msgstr "Ìdánwò"
 
 msgid "navigation_inquiry_label"
-msgstr "Fọọmu ibeere"
+msgstr "Fọ́ọ̀mù ìbéèrè"
 
 msgid "navigation_inquiry_trial_label"
-msgstr "Fọọmu ibeere - %1"
+msgstr "Fọ́ọ̀mù ìbéèrè – %1"
+
+#msgid "navigation_bankaccount_label"
+#msgstr "Bank Account"
 
 msgid "navigation_end_label"
-msgstr "Ti ṣe"
+msgstr "Ó ti parí"
 
 msgid "no_selection_label"
 msgstr "&nbsp;"
 
 msgid "wait_dlg_title"
-msgstr "Nṣiṣẹ..."
+msgstr "Ó ń ṣiṣẹ́..."
 
 msgid "required_label"
-msgstr "beere"
+msgstr "pàtàkì"
 
 msgid "system_time_label"
-msgstr "(akoko eto - %1) "
+msgstr "(àkókò sístẹ́mù – %1)"
 
 msgid "input_time_label"
-msgstr "(akoko olumulo - %1) "
+msgstr "(àkókò olùmúlò – %1)"
 
 msgid "optional_label"
-msgstr "iyan"
+msgstr "kì í ṣe dandan"
 
 msgid "male"
-msgstr "akọ"
+msgstr "ọkùnrin"
 
 msgid "female"
-msgstr "obinrin"
+msgstr "obìnrin"
+
+msgid "diverse"
+msgstr "òmíràn"
 
 msgid "mandatory_field_label"
-msgstr "dandan aaye"
+msgstr "àyè tí ó jẹ́ dandan"
+
+#msgid "reset_btn_label"
+#msgstr "Reset"
 
 msgid "save_next_btn_label"
-msgstr "Firanṣẹ ati atẹle"
+msgstr "Fi ránṣẹ́ kí o tẹ̀síwájú"
 
 msgid "save_done_btn_label"
-msgstr "Firanṣẹ ati pari"
+msgstr "Fi ránṣẹ́ kí o parí"
 
 msgid "done_btn_label"
-msgstr "Pari"
+msgstr "Parí"
 
 msgid "yes_btn_label"
-msgstr "Bẹẹni"
+msgstr "Bẹ́ẹ̀ ni"
 
 msgid "no_btn_label"
-msgstr "Rara"
+msgstr "Rárá"
 
 msgid "apply_calculated_value_btn_label"
-msgstr "Waye iye"
+msgstr "Lo iye náà"
 
 msgid "sketch_toggle_region_tooltip"
-msgstr "fa / ko yiyan ṣeto iye awọn ẹkun ni"
+msgstr "sàmì sí/pa àwọn agbègbè iye àṣàyàn rẹ́"
 
 msgid "sketch_draw_mode_tooltip"
-msgstr "yan ikọwe (fa awọn ikọlu) tabi eraser (yọ awọn ikọlu ti a ti mu kuro)"
+msgstr "yan pẹ́ẹ̀nì (fà ìlà) tàbí ohun ìparẹ́ (pa àwọn ìlà tí o yàn rẹ́)"
 
 msgid "sketch_undo_tooltip"
-msgstr "yi pada"
+msgstr "padà sẹ́yìn"
 
 msgid "sketch_redo_tooltip"
-msgstr "tun ṣe"
+msgstr "tún ṣe"
 
 msgid "sketch_clear_tooltip"
-msgstr "ko gbogbo o dake"
+msgstr "pa gbogbo ìlà rẹ́"
+
+#sketch_color_picker_tooltip=select pen color
 
 msgid "sketch_pen_width_0_tooltip"
-msgstr "ibú ikọwe 12"
+msgstr "ìnípọn pẹ́ẹ̀nì 12"
 
 msgid "sketch_pen_width_1_tooltip"
-msgstr "iwọn pen 6"
+msgstr "ìnípọn pẹ́ẹ̀nì 6"
 
 msgid "sketch_pen_width_2_tooltip"
-msgstr "ibú ikọwe 3"
+msgstr "ìnípọn pẹ́ẹ̀nì 3"
 
 msgid "sketch_pen_width_3_tooltip"
-msgstr "iwọn pen 0,8"
+msgstr "ìnípọn pẹ́ẹ̀nì 0.8"
 
 msgid "sketch_pen_opacity_0_tooltip"
-msgstr "opacity pen 100%"
+msgstr "àìfojúrí pẹ́ẹ̀nì 100%"
 
 msgid "sketch_pen_opacity_1_tooltip"
-msgstr "opacity pen 60%"
+msgstr "àìfojúrí pẹ́ẹ̀nì 60%"
 
 msgid "sketch_pen_opacity_2_tooltip"
-msgstr "opacity pen 30%"
+msgstr "àìfojúrí pẹ́ẹ̀nì 30%"
 
 msgid "finish_btn_label"
-msgstr "Jade"
+msgstr "Parí"
+
+
+
+#msgid "hour_text"
+#msgstr "Hour"
+
+#msgid "minute_text"
+#msgstr "Minute"
 
 msgid "error_summary"
-msgstr "Asise:"
+msgstr "Àṣìṣe:"
 
 msgid "error_no_proband_created"
-msgstr "fipamọ alaye ti ara ẹni akọkọ"
+msgstr "kọ́kọ́ fi àlàyé ara ẹni rẹ pamọ́"
 
 msgid "error_no_contact_created"
-msgstr "fipamọ awọn alaye olubasọrọ akọkọ"
+msgstr "kọ́kọ́ fi àlàyé ìbánisọ̀rọ̀ rẹ pamọ́"
 
 msgid "error_no_trial_selected"
-msgstr "yan idanwo ni akọkọ"
+msgstr "kọ́kọ́ yan ìdánwò kan"
 
 msgid "error_inquiries_na"
-msgstr "yan idanwo pẹlu fọọmu ibeere ni akọkọ"
+msgstr "yan ìdánwò tí ó ní fọ́ọ̀mù ìbéèrè (tí a ti mú ṣiṣẹ́)"
 
 msgid "error_trials_na"
-msgstr "yan aaye idanwo pẹlu awọn idanwo ni akọkọ"
+msgstr "kọ́kọ́ yan ibùdó tí ó ní àwọn ìdánwò"
 
 msgid "error_proband_create_rate_limit"
-msgstr "koko-ọrọ kan ti ṣẹda pẹlu kọnputa yii laipẹ, jọwọ duro ṣaaju ki o to tun gbiyanju"
+msgstr "a forúkọ olùkópa kan sílẹ̀ láti kọ̀ǹpútà yìí láìpẹ́, jọ̀wọ́ dúró díẹ̀ kí o tó tún gbìyànjú"
 
 msgid "error_no_contact_details"
-msgstr "jọwọ pese adirẹsi imeeli tabi nọmba foonu"
+msgstr "jọ̀wọ́ fi nọ́mbà fóònù sílẹ̀"
 
 msgid "error_proband_not_agreed"
-msgstr "o nilo ifọkansi kiakia lati tẹsiwaju"
+msgstr "ìfọwọ́sí tí ó ṣe kedere ni a nílò láti tẹ̀síwájú"
+
+msgid "error_invalid_listentry"
+msgstr "àkọsílẹ̀ àìtọ́ nínú àtòjọ àwọn olùkópa %1"
+
+msgid "error_listentry_unknown_site"
+msgstr "ibùdó àìtọ́ %1"
 
 msgid "trial_sites_header"
-msgstr "Awọn aaye idanwo"
+msgstr "Àwọn ibùdó ìdánwò"
 
 msgid "select_site_btn_label"
-msgstr "Iforukọsilẹ"
+msgstr "Ìforúkọsílẹ̀"
+
 
 msgid "express_consent_panel_title"
-msgstr "Ifohunsi kiakia"
+msgstr "Ìfọwọ́sí tí ó ṣe kedere"
 
 msgid "proband_agreed_label"
-msgstr "Mo gba lati tọju data mi."
+msgstr "Mo gbà kí wọ́n fi àlàyé mi pamọ́."
 
 msgid "proband_agreed_tooltip"
-msgstr "Fun ni kiakia ase."
+msgstr "Fún wa ní ìfọwọ́sí tí ó ṣe kedere."
 
 msgid "proband_panel_title"
-msgstr "Oro iroyin nipa re"
+msgstr "Àlàyé ara ẹni"
 
 msgid "proband_prefixed_titles_label"
-msgstr "Awọn akọle iṣaaju:"
+msgstr "Oyè ṣáájú orúkọ:"
 
 msgid "proband_prefixed_titles_tooltip"
-msgstr "Ni yiyan pato pato awọn akọle."
+msgstr "Tí o bá fẹ́, kọ oyè tí ó ṣáájú orúkọ rẹ."
 
 msgid "proband_first_name_label"
-msgstr "Orukọ akọkọ:"
+msgstr "Orúkọ àkọ́kọ́:"
 
 msgid "proband_first_name_tooltip"
-msgstr "Orukọ akọkọ ni a nilo."
+msgstr "A nílò orúkọ àkọ́kọ́."
 
 msgid "proband_last_name_label"
-msgstr "Oruko idile:"
-
+msgstr "Orúkọ ìdílé:"
+   
 msgid "proband_last_name_tooltip"
-msgstr "Orukọ ikẹhin nilo."
+msgstr "A nílò orúkọ ìdílé."
 
 msgid "proband_postpositioned_titles_label"
-msgstr "Awọn akọle ti a firanṣẹ siwaju:"
+msgstr "Oyè lẹ́yìn orúkọ:"
 
 msgid "proband_postpositioned_titles_tooltip"
-msgstr "Ni yiyan pato awọn akọle ti a firanṣẹ siwaju."
+msgstr "Tí o bá fẹ́, kọ oyè tí ó tẹ̀lé orúkọ rẹ."
 
 msgid "proband_gender_label"
-msgstr "abo:"
+msgstr "Akọ tàbí abo:"
 
 msgid "proband_gender_tooltip"
-msgstr "A beere akọ-abo."
+msgstr "A nílò akọ tàbí abo."
 
 msgid "proband_dob_label"
-msgstr "Ojo ibi:"
+msgstr "Ọjọ́ ìbí:"
 
 msgid "proband_dob_tooltip"
-msgstr "Ọjọ ibi ni a nilo (%1)."
+msgstr "A nílò ọjọ́ ìbí (%1)."
 
 msgid "proband_citizenship_label"
-msgstr "Ọmọ ilu:"
+msgstr "Ọmọ orílẹ̀-èdè:"
 
 msgid "proband_citizenship_tooltip"
-msgstr "Ọmọ ilu le jẹ pato ni iyan."
+msgstr "O lè kọ orílẹ̀-èdè tí o jẹ́ ọmọ rẹ̀ tí o bá fẹ́."
 
 msgid "proband_comment"
-msgstr "Registration via %1\n"
-"for trial site '%2'\n"
-"trial '%3'\n"
-"from IP address %4\n"
-"using browser '%5'\n"
-"coming from %6"
+msgstr "Ìforúkọsílẹ̀ %1 nípasẹ̀ %2\nfún ibùdó ìdánwò '%3'\nìdánwò '%4'\nláti àdírẹ́sì IP %5\nẹ̀rọ aṣàwákiri '%6'\nláti %7"
 
 msgid "address_panel_title"
-msgstr "Adirẹsi"
+msgstr "Àdírẹ́sì"
 
 msgid "proband_address_country_name_label"
-msgstr "Orukọ orilẹ-ede:"
+msgstr "Orílẹ̀-èdè:"
 
 msgid "proband_address_country_name_tooltip"
-msgstr "Orukọ orilẹ-ede ti adirẹsi ifiweranṣẹ ni a nilo."
+msgstr "Orílẹ̀-èdè jẹ́ apá pàtàkì ti àdírẹ́sì ìfìwéránṣẹ́."
 
 msgid "proband_address_province_label"
-msgstr "Ipinle:"
+msgstr "Ìpínlẹ̀:"
 
 msgid "proband_address_province_tooltip"
-msgstr "Ipinle/agbegbe agbegbe ti adirẹsi ifiweranṣẹ ni a nilo."
+msgstr "Ìpínlẹ̀/agbègbè jẹ́ apá pàtàkì ti àdírẹ́sì ìfìwéránṣẹ́."
 
 msgid "proband_address_zip_code_label"
-msgstr "Koodu Zip:"
+msgstr "Kóòdù ìfìwéránṣẹ́:"
 
 msgid "proband_address_zip_code_tooltip"
-msgstr "Apakan koodu zip ti adirẹsi ifiweranṣẹ ni a nilo."
+msgstr "Kóòdù ìfìwéránṣẹ́ jẹ́ apá pàtàkì ti àdírẹ́sì ìfìwéránṣẹ́."
 
 msgid "proband_address_city_name_label"
-msgstr "Orukọ ilu:"
+msgstr "Ìlú:"
 
 msgid "proband_address_city_name_tooltip"
-msgstr "Apa orukọ ilu ti adirẹsi ifiweranṣẹ ni a nilo."
+msgstr "Ìlú jẹ́ apá pàtàkì ti àdírẹ́sì ìfìwéránṣẹ́."
 
 msgid "proband_address_street_name_label"
-msgstr "Orukọ ita:"
+msgstr "Òpópónà:"
 
 msgid "proband_address_street_name_tooltip"
-msgstr "Apa orukọ opopona ti adirẹsi ifiweranṣẹ ni a nilo."
+msgstr "Òpópónà jẹ́ apá pàtàkì ti àdírẹ́sì ìfìwéránṣẹ́."
 
 msgid "proband_address_house_number_label"
-msgstr "Nọmba ile:"
+msgstr "Nọ́mbà ilé:"
 
 msgid "proband_address_house_number_tooltip"
-msgstr "Apa nọmba ile ti adirẹsi ifiweranṣẹ ni a nilo."
+msgstr "Nọ́mbà ilé jẹ́ apá pàtàkì ti àdírẹ́sì ìfìwéránṣẹ́."
 
 msgid "proband_address_entrance_label"
-msgstr "Ẹnu ọna:"
+msgstr "Ẹnu ọ̀nà:"
 
 msgid "proband_address_entrance_tooltip"
-msgstr "Ẹnu (atẹtẹ, bulọki, apakan) apakan ti adirẹsi ifiweranṣẹ jẹ iyan."
+msgstr "Ẹnu ọ̀nà (àtẹ̀gùn, ilé, ìyẹ́) jẹ́ apá àdírẹ́sì ìfìwéránṣẹ́ tí kì í ṣe dandan."
 
 msgid "proband_address_door_number_label"
-msgstr "Iyẹwu:"
+msgstr "Ilé gbígbé:"
 
 msgid "proband_address_door_number_tooltip"
-msgstr "Apakan nọmba iyẹwu ti adirẹsi ifiweranṣẹ jẹ iyan."
+msgstr "Nọ́mbà ilé gbígbé jẹ́ apá àdírẹ́sì ìfìwéránṣẹ́ tí kì í ṣe dandan."
 
 msgid "contact_details_panel_title"
-msgstr "Foonu ati adirẹsi imeeli"
+msgstr "Fóònù àti àdírẹ́sì ímeèlì"
 
 msgid "proband_phone_label"
-msgstr "Foonu:"
+msgstr "Fóònù:"
 
 msgid "proband_phone_tooltip"
-msgstr "Ọna kika nọmba foonu bi '0699 1234567' tabi '0316 38573000'."
+msgstr "Ìrísí nọ́mbà fóònù bíi '0699 1234567' tàbí '0316 38573000'."
+
+msgid "proband_phone_notify_label"
+msgstr "sọ fún mi"
 
 msgid "proband_email_label"
-msgstr "Imeeli:"
+msgstr "Ímeèlì:"
 
 msgid "proband_email_tooltip"
-msgstr "Ọna kika adirẹsi imeeli bi 'max.mustermann@phoenixctms.org'."
+msgstr "Ìrísí àdírẹ́sì ímeèlì bíi 'max.mustermann@phoenixctms.org'."
 
 msgid "proband_email_notify_label"
-msgstr "leti"
+msgstr "sọ fún mi"
 
 msgid "proband_email_notify_tooltip"
-msgstr "Gba laaye lati fi imeeli ranṣẹ."
+msgstr "Gbà kí wọ́n fi ímeèlì ránṣẹ́ sí ọ."
+
+msgid "proband_phone_notify_tooltip"
+msgstr "Gbà kí wọ́n fi SMS ránṣẹ́ sí ọ."
+
+msgid "trial_search_label"
+msgstr "Wá àwọn ìdánwò:"
+
+msgid "trials_search_tooltip"
+msgstr "Wá nínú àpèjúwe àwọn ìdánwò/àtòjọ àwọn olùdíje."
 
 msgid "trials_grid_header"
-msgstr "Idanwo / oludije awọn akojọ"
+msgstr "Àwọn ìdánwò/àtòjọ àwọn olùdíje"
+
+msgid "trials_grid_empty_message"
+msgstr "kò sí ìdánwò/àtòjọ olùdíje tí ó bá a mu"
 
 msgid "open_inquiries_btn_label"
-msgstr "Ṣii fọọmu inuiry"
+msgstr "Ṣí fọ́ọ̀mù ìbéèrè"
 
 msgid "signup_btn_label"
-msgstr "Forukọsilẹ"
+msgstr "Forúkọ sílẹ̀"
+
+
 
 msgid "inquiries_grid_header"
-msgstr "Fọọmu ibeere - %1"
+msgstr "Fọ́ọ̀mù ìbéèrè – %1"
 
 msgid "incomplete_dlg_title"
-msgstr "Fọọmu ibeere ko pe"
+msgstr "Fọ́ọ̀mù ìbéèrè kò tíì pé"
 
 msgid "incomplete_dlg_prompt"
-msgstr "Jọwọ wo gbogbo awọn oju-iwe ti fọọmu ibeere naa.<br/>Ṣe o fẹ lati firanṣẹ ati pari lonakona?"
+msgstr "Jọ̀wọ́ wo gbogbo ojú-ewé fọ́ọ̀mù ìbéèrè.<br/>Ṣé o ṣì fẹ́ parí bẹ́ẹ̀?"
 
 msgid "inquiries_pbar_template"
-msgstr "rán: %d/%d"
+msgstr "a ti fi ránṣẹ́: %d/%d"
 
 msgid "inquiryform_blank_btn_label"
-msgstr "Ṣii bi PDF"
+msgstr "Ṣí gẹ́gẹ́ bí PDF"
 
 msgid "inquiries_prev_btn_label"
-msgstr "Yan idanwo"
+msgstr "Yan ìdánwò"
 
 msgid "probandletter_btn_label"
-msgstr "Ṣii igbanilaaye asiri bi PDF"
+msgstr "Ṣí ìfọwọ́sí ààbò àlàyé gẹ́gẹ́ bí PDF"
 
 msgid "inquiryforms_btn_label"
-msgstr "Ṣii awọn fọọmu ibeere ti a tẹ sii bi PDF"
+msgstr "Ṣí àwọn fọ́ọ̀mù ìbéèrè tí o ti kún gẹ́gẹ́ bí PDF"
+
 
 msgid "404_title"
-msgstr "Oju-iwe ti o beere ko si"
+msgstr "Ojú-ewé tí o béèrè kò sí"
 
 msgid "404_description"
-msgstr "<p>Sorry, the page you requested cannot be found on this site. Maybe you clicked a wrong or outdated URL.</p><p>You can switch back to the <a href=\"/\">landing page</a> of this site by clicking the logo on top.</p>"
+msgstr "<p>Ẹ má bínú, a kò rí ojú-ewé tí o béèrè lórí ojúlé yìí. Bóyá o tẹ URL tí kò tọ́ tàbí tí ó ti pẹ́.</p><p>O lè padà sí <a href=\"/\">ojú-ewé àkọ́kọ́</a> ojúlé yìí nípa títẹ àmì ìdánimọ̀ tí ó wà lókè.</p>"
+
 
 msgid "start_title"
-msgstr "Isẹgun Iwadii Rikurumenti"
+msgstr "Ìgbanisíṣẹ́ àwọn olùkópa fún ìdánwò ìtọ́jú"
 
 msgid "start_description"
-msgstr "<p>Idagbasoke ti iwadii aisan titun tabi awọn ọna itọju nilo awọn idanwo ile-iwosan ati awọn olukopa atinuwa. Aaye yii n funni ni awotẹlẹ ti awọn idanwo ti nlọ lọwọ ati aye ti ikopa.</p><p>Pẹlu iforukọsilẹ rẹ o ti fi kun si ibi ipamọ data aarin, gbigba wa laaye lati kan si ọ lati le fi orukọ silẹ nikẹhin gẹgẹbi oludije ni awọn idanwo ti nlọ lọwọ tabi ọjọ iwaju (niwọn igba ti o ba fẹ bẹ).</p><p>Bẹrẹ ilana iforukọsilẹ ni ọkan ninu awọn aaye idanwo ni isalẹ.</p>"
+msgstr "<p>Ṣíṣe àwọn ọ̀nà tuntun láti ṣàwárí tàbí tọ́jú àìsàn nílò àwọn ìdánwò ìtọ́jú àti àwọn olùkópa tí wọ́n yọ̀ǹda ara wọn. Ojúlé yìí ń fi àkópọ̀ àwọn ìdánwò tó ń lọ lọ́wọ́ hàn, ó sì ń fún ọ ní àǹfààní láti kópa.</p><p>Nígbà tí o bá forúkọ sílẹ̀, a ó fi ọ́ kún ibi ìpamọ́ àlàyé àárín gbùngbùn, kí a lè kàn sí ọ, kí a sì fi ọ́ kún gẹ́gẹ́ bí olùdíje nínú àwọn ìdánwò ti ìsinsìnyí tàbí ti ọjọ́ iwájú (níwọ̀n ìgbà tí o bá fẹ́).</p><p>Bẹ̀rẹ̀ ìforúkọsílẹ̀ ní ọ̀kan lára àwọn ibùdó ìdánwò tó wà nísàlẹ̀.</p>"
+
 
 msgid "proband_title"
-msgstr "Data ti ara ẹni"
+msgstr "Àlàyé ara ẹni"
 
 msgid "proband_description"
-msgstr "<p>Ni igbesẹ akọkọ, fi alaye ti ara ẹni akọkọ ranṣẹ si wa: orukọ, ibalopọ ati data ibimọ.</p>"
+msgstr "<p>Ní ìgbésẹ̀ àkọ́kọ́, fi àlàyé ìpìlẹ̀ nípa ara rẹ ránṣẹ́ sí wa: orúkọ, akọ tàbí abo àti ọjọ́ ìbí.</p>"
+
 
 msgid "contact_title"
-msgstr "Ibi iwifunni"
+msgstr "Àlàyé ìbánisọ̀rọ̀"
 
 msgid "contact_description"
-msgstr "<p>Ni igbesẹ keji, fi awọn alaye olubasọrọ rẹ ranṣẹ si wa: adirẹsi ifiweranṣẹ, nọmba foonu ati adirẹsi imeeli.</p><p>Aṣoju le wọle si ọdọ rẹ lati gba ijẹrisi rẹ ti o han gbangba lati tọju data rẹ. Ninu olubasọrọ akọkọ yii iwọ yoo jẹ alaye nipa awọn ilana iforukọsilẹ ni aaye idanwo naa.</p><p>Alaye rẹ wa labẹ aṣiri data ati pe oṣiṣẹ aaye le rii ni iyasọtọ.</p>"
+msgstr "<p>Ní ìgbésẹ̀ kejì, fi àlàyé ìbánisọ̀rọ̀ rẹ ránṣẹ́ sí wa: àdírẹ́sì ìfìwéránṣẹ́, nọ́mbà fóònù àti àdírẹ́sì ímeèlì.</p><p>Lẹ́yìn náà, òṣìṣẹ́ wa lè kàn sí ọ láti gba ìfọwọ́sí rẹ tí ó ṣe kedere láti fi àlàyé rẹ pamọ́. Ní ìbánisọ̀rọ̀ àkọ́kọ́ yìí, a ó ṣàlàyé fún ọ bí a ṣe ń gba ènìyàn wọlé sí ìdánwò ní ibùdó náà.</p><p>Àlàyé rẹ wà lábẹ́ ààbò àlàyé, àwọn òṣìṣẹ́ ibùdó nìkan ló sì lè rí i.</p>"
+
 
 msgid "trial_title"
-msgstr "Awọn Idanwo ti nlọ lọwọ"
+msgstr "Àwọn ìdánwò tó ń lọ lọ́wọ́"
 
 msgid "trial_description"
-msgstr "<p>Akopọ ti awọn iwadi ti nlọ lọwọ ati awọn ibeere ni a gbekalẹ ni igbesẹ kẹta. Jọwọ lọ kiri lori atokọ naa lati rii alaye ipilẹ nipa awọn ibeere oludije, awọn ilana ati awọn isanpada ti awọn idanwo kọọkan.</p><p>O le tọkasi ifẹ rẹ lati kopa ninu idanwo kan nipa iforukọsilẹ tabi ṣiṣi fọọmu ibeere rẹ. Ti o ba fẹ lati pari eyi ni akoko nigbamii tabi ni ibaraẹnisọrọ direkt, o le foju eyi ki o pari iforukọsilẹ rẹ.</p>"
+msgstr "<p>Ní ìgbésẹ̀ kẹta, a ó fi àkópọ̀ àwọn ìdánwò àti fọ́ọ̀mù ìbéèrè tó ń lọ lọ́wọ́ hàn. Wo àtòjọ náà láti rí àlàyé ìpìlẹ̀ nípa àwọn àmúyẹ olùdíje, ìlànà àti ìsanpadà ìdánwò kọ̀ọ̀kan.</p><p>O lè fi hàn pé o nífẹ̀ẹ́ láti kópa nínú ìdánwò kan nípa fíforúkọ sílẹ̀ tàbí ṣíṣí fọ́ọ̀mù ìbéèrè rẹ̀. Tí o bá fẹ́ ṣe é lẹ́yìn náà tàbí nínú ìjíròrò ojúkojú, o lè fo ìgbésẹ̀ yìí kí o sì parí ìforúkọsílẹ̀ rẹ.</p>"
 
 msgid "inquiry_title"
-msgstr "Fọọmu ibeere - %1"
+msgstr "Fọ́ọ̀mù ìbéèrè – %1"
 
 msgid "inquiry_description"
-msgstr "<p>Fọọmu ibeere jẹ apẹrẹ lati pari ni iṣẹju diẹ ati laisi awọn igbaradi. Niwọn bi alaye ti o pese nibi yoo ṣee lo lati ṣe idanimọ rẹ bi oludije, jọwọ pese alaye ti o pe ati okeerẹ.</p>"
+msgstr "<p>A lè kún fọ́ọ̀mù ìbéèrè yìí láàrín ìṣẹ́jú díẹ̀ láìsí ìmúrasílẹ̀. Nítorí pé a ó lo àlàyé tí o bá fún wa níbí láti ṣe àyẹ̀wò rẹ gẹ́gẹ́ bí olùdíje, jọ̀wọ́ fún wa ní àlàyé tí ó tọ́ tí ó sì pé.</p>"
+
 
 msgid "end_title"
-msgstr "E dupe!"
+msgstr "Ẹ ṣé o!"
 
 msgid "end_description"
-msgstr "<p>O ṣeun fun iforukọsilẹ rẹ. A yoo kan si ọ laipẹ ati pe a nireti lati pe ọ si aaye idanwo bi alabaṣe tuntun.</p><p>O le ṣe igbasilẹ awọn iwe aṣẹ PDF pẹlu data ti o pese. Lati yago fun piparẹ aladaaṣe, jọwọ fi aṣẹ ipamọ data ti o fowo si si ọfiisi aaye nipasẹ meeli tabi imeeli titi %1.</p>"
+msgstr "<p>Ẹ ṣé fún ìforúkọsílẹ̀ rẹ. A ó kàn sí ọ láìpẹ́, inú wa yóò sì dùn láti gbà ọ́ ní ibùdó ìdánwò gẹ́gẹ́ bí olùkópa tuntun.</p><p>O lè ṣe ìgbàsílẹ̀ àwọn ìwé PDF tí ó ní àlàyé tí o fún wa. Jọ̀wọ́ fọwọ́ sí fífi àlàyé rẹ pamọ́ nípasẹ̀ ìjápọ̀ tó wà nínú ímeèlì tí o gbà, tàbí fi ìfọwọ́sí ààbò àlàyé tí o ti buwọ́lù ránṣẹ́ sí ọ́fíìsì ibùdó náà nípasẹ̀ ìfìwéránṣẹ́ tàbí ímeèlì ṣáájú %1.</p><p><b>Ìforúkọsílẹ̀ rẹ ti parí</b>, fíforúkọ sílẹ̀ ní ọ̀pọ̀ ìgbà yóò kàn mú kí ìdàpọ̀ àlàyé pẹ́ sí i.</p>"
+
+msgid "end_listentry_description"
+msgstr "<p>Ẹ ṣé fún kíkún àwọn fọ́ọ̀mù ìbéèrè.</p><p>O lè ṣe ìgbàsílẹ̀ àwọn ìwé PDF tí ó ní àlàyé tí o fún wa.</p>"
 
 msgid "invalid time"
-msgstr "akoko ti ko tọ %1"
+msgstr "àkókò àìtọ́ %1"
 
 msgid "invalid hour"
-msgstr "wakati ti ko tọ %1"
+msgstr "wákàtí àìtọ́ %1"
 
 msgid "invalid minute"
-msgstr "iseju ti ko wulo %1"
+msgstr "ìṣẹ́jú àìtọ́ %1"
 
 msgid "invalid second"
-msgstr "aiṣedeede keji %1"
+msgstr "ìṣẹ́jú-àáyá àìtọ́ %1"
 
 msgid "invalid date"
-msgstr "ọjọ ti ko tọ %1"
+msgstr "déètì àìtọ́ %1"
 
 msgid "invalid month"
-msgstr "osu ti ko wulo %1"
+msgstr "oṣù àìtọ́ %1"
 
 msgid "invalid year"
-msgstr "odun ti ko wulo %1"
+msgstr "ọdún àìtọ́ %1"
 
 msgid "invalid day"
-msgstr "ọjọ aiṣedeede %1"
-
+msgstr "ọjọ́ àìtọ́ %1"
 
 msgid "file_upload_label"
-msgstr "Choose file"
+msgstr "Yan fáìlì"
 
 msgid "file_clear_label"
-msgstr "Clear file"
+msgstr "Yọ fáìlì kúrò"
 
 msgid "file_take_photo_label"
-msgstr "Capture photo"
+msgstr "Ya fọ́tò"
 
 msgid "file_link_label"
 msgstr "%s (%s)"
 
 msgid "file_size_limit_exceeded"
-msgstr "file exceeds the size limit of %1"
+msgstr "fáìlì náà ju ìwọ̀n tí a gbà láàyè lọ, ìyẹn %1"
 
 msgid "file_camera_label"
-msgstr "Camera"
+msgstr "Kámẹ́rà"
 
 msgid "no_file_link_label"
-msgstr "<no file>"
+msgstr "<kò sí fáìlì>"
 
 msgid "photo_cam_not_supported"
-msgstr "This browser does not support webcam access."
+msgstr "Ẹ̀rọ aṣàwákiri yìí kò ṣe àtìlẹ́yìn fún lílo kámẹ́rà wẹ́ẹ̀bù."
 
 msgid "photo_cam_insecure_context"
-msgstr "Webcam access requires a secure (HTTPS) connection."
+msgstr "Lílo kámẹ́rà wẹ́ẹ̀bù nílò ìsopọ̀ tí ó ní ààbò (HTTPS)."
 
 msgid "photo_cam_permission_denied"
-msgstr "Webcam access was denied. Please allow camera access for this site in the browser settings."
+msgstr "A kọ̀ láti gbà láàyè fún kámẹ́rà wẹ́ẹ̀bù. Jọ̀wọ́ gbà ojúlé yìí láàyè láti lo kámẹ́rà nínú ètò ẹ̀rọ aṣàwákiri."
 
 msgid "photo_cam_no_device"
-msgstr "No webcam found."
+msgstr "A kò rí kámẹ́rà wẹ́ẹ̀bù kankan."
 
 msgid "photo_cam_not_readable"
-msgstr "The webcam could not be started. It may be in use by another application or browser window."
+msgstr "Kámẹ́rà wẹ́ẹ̀bù kò lè bẹ̀rẹ̀. Bóyá ètò mìíràn tàbí fèrèsé ẹ̀rọ aṣàwákiri mìíràn ń lò ó."
 
 msgid "photo_cam_not_ready"
-msgstr "The webcam is not ready yet."
+msgstr "Kámẹ́rà wẹ́ẹ̀bù kò tíì ṣetán."
 
 msgid "photo_cam_error"
-msgstr "Webcam error: %1"
+msgstr "Àṣìṣe kámẹ́rà wẹ́ẹ̀bù: %1"
 
 msgid "photo_cam_device_label"
-msgstr "Camera"
+msgstr "Kámẹ́rà"

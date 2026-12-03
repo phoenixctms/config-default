@@ -1,0 +1,496 @@
+msgid ""
+msgstr ""
+"Language: cs_CZ\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "lang"
+msgstr "cs"
+
+msgid "lang_label"
+msgstr "Čeština"
+
+msgid "page_title"
+msgstr "Klinické studie"
+
+msgid "meta_description"
+msgstr "Hledáme účastníky – zaregistrujte se nyní do probíhajících klinických studií."
+
+msgid "lead_label"
+msgstr "Nábor do klinických studií"
+
+msgid "logo_label"
+msgstr "Moje CRO"
+
+msgid "copyright_label"
+msgstr "© 2026 Moje CRO"
+
+msgid "lanuage_menu_label"
+msgstr "Jazyk"
+
+msgid "session_timer_pattern"
+msgstr "Konec za %M:%S"
+#%H:
+#:%S"
+
+msgid "navigation_start_label"
+msgstr "Úvod"
+
+msgid "navigation_proband_label"
+msgstr "Osoba"
+
+msgid "navigation_contact_label"
+msgstr "Kontaktní údaje"
+
+msgid "navigation_trial_label"
+msgstr "Studie"
+
+msgid "navigation_inquiry_label"
+msgstr "Dotazník"
+
+msgid "navigation_inquiry_trial_label"
+msgstr "Dotazník – %1"
+
+#msgid "navigation_bankaccount_label"
+#msgstr "Bank Account"
+
+msgid "navigation_end_label"
+msgstr "Hotovo"
+
+msgid "no_selection_label"
+msgstr "&nbsp;"
+
+msgid "wait_dlg_title"
+msgstr "Zpracování..."
+
+msgid "required_label"
+msgstr "povinné"
+
+msgid "system_time_label"
+msgstr "(systémový čas – %1)"
+
+msgid "input_time_label"
+msgstr "(čas uživatele – %1)"
+
+msgid "optional_label"
+msgstr "nepovinné"
+
+msgid "male"
+msgstr "muž"
+
+msgid "female"
+msgstr "žena"
+
+msgid "diverse"
+msgstr "jiné"
+
+msgid "mandatory_field_label"
+msgstr "povinné pole"
+
+#msgid "reset_btn_label"
+#msgstr "Reset"
+
+msgid "save_next_btn_label"
+msgstr "Odeslat a pokračovat"
+
+msgid "save_done_btn_label"
+msgstr "Odeslat a dokončit"
+
+msgid "done_btn_label"
+msgstr "Dokončit"
+
+msgid "yes_btn_label"
+msgstr "Ano"
+
+msgid "no_btn_label"
+msgstr "Ne"
+
+msgid "apply_calculated_value_btn_label"
+msgstr "Použít hodnotu"
+
+msgid "sketch_toggle_region_tooltip"
+msgstr "označit/zrušit oblasti hodnot výběru"
+
+msgid "sketch_draw_mode_tooltip"
+msgstr "zvolte pero (kreslení tahů) nebo gumu (odstranění vybraných tahů)"
+
+msgid "sketch_undo_tooltip"
+msgstr "zpět"
+
+msgid "sketch_redo_tooltip"
+msgstr "znovu"
+
+msgid "sketch_clear_tooltip"
+msgstr "smazat všechny tahy"
+
+#sketch_color_picker_tooltip=select pen color
+
+msgid "sketch_pen_width_0_tooltip"
+msgstr "šířka pera 12"
+
+msgid "sketch_pen_width_1_tooltip"
+msgstr "šířka pera 6"
+
+msgid "sketch_pen_width_2_tooltip"
+msgstr "šířka pera 3"
+
+msgid "sketch_pen_width_3_tooltip"
+msgstr "šířka pera 0,8"
+
+msgid "sketch_pen_opacity_0_tooltip"
+msgstr "krytí pera 100%"
+
+msgid "sketch_pen_opacity_1_tooltip"
+msgstr "krytí pera 60%"
+
+msgid "sketch_pen_opacity_2_tooltip"
+msgstr "krytí pera 30%"
+
+msgid "finish_btn_label"
+msgstr "Dokončit"
+
+
+
+#msgid "hour_text"
+#msgstr "Hour"
+
+#msgid "minute_text"
+#msgstr "Minute"
+
+msgid "error_summary"
+msgstr "Chyba:"
+
+msgid "error_no_proband_created"
+msgstr "nejprve uložte osobní údaje"
+
+msgid "error_no_contact_created"
+msgstr "nejprve uložte kontaktní údaje"
+
+msgid "error_no_trial_selected"
+msgstr "nejprve vyberte studii"
+
+msgid "error_inquiries_na"
+msgstr "vyberte studii s (aktivním) dotazníkem"
+
+msgid "error_trials_na"
+msgstr "nejprve vyberte studijní centrum se studiemi"
+
+msgid "error_proband_create_rate_limit"
+msgstr "z tohoto počítače byl nedávno zaregistrován účastník, před dalším pokusem prosím chvíli počkejte"
+
+msgid "error_no_contact_details"
+msgstr "zadejte prosím telefonní číslo"
+
+msgid "error_proband_not_agreed"
+msgstr "pro pokračování je nutný výslovný souhlas"
+
+msgid "error_invalid_listentry"
+msgstr "neplatný záznam v seznamu účastníků %1"
+
+msgid "error_listentry_unknown_site"
+msgstr "neplatné centrum %1"
+
+msgid "trial_sites_header"
+msgstr "Studijní centra"
+
+msgid "select_site_btn_label"
+msgstr "Registrace"
+
+
+msgid "express_consent_panel_title"
+msgstr "Výslovný souhlas"
+
+msgid "proband_agreed_label"
+msgstr "Souhlasím s uložením svých údajů."
+
+msgid "proband_agreed_tooltip"
+msgstr "Udělte výslovný souhlas."
+
+msgid "proband_panel_title"
+msgstr "Osobní údaje"
+
+msgid "proband_prefixed_titles_label"
+msgstr "Tituly před jménem:"
+
+msgid "proband_prefixed_titles_tooltip"
+msgstr "Volitelně uveďte tituly před jménem."
+
+msgid "proband_first_name_label"
+msgstr "Jméno:"
+
+msgid "proband_first_name_tooltip"
+msgstr "Jméno je povinné."
+
+msgid "proband_last_name_label"
+msgstr "Příjmení:"
+   
+msgid "proband_last_name_tooltip"
+msgstr "Příjmení je povinné."
+
+msgid "proband_postpositioned_titles_label"
+msgstr "Tituly za jménem:"
+
+msgid "proband_postpositioned_titles_tooltip"
+msgstr "Volitelně uveďte tituly za jménem."
+
+msgid "proband_gender_label"
+msgstr "Pohlaví:"
+
+msgid "proband_gender_tooltip"
+msgstr "Pohlaví je povinné."
+
+msgid "proband_dob_label"
+msgstr "Datum narození:"
+
+msgid "proband_dob_tooltip"
+msgstr "Datum narození je povinné (%1)."
+
+msgid "proband_citizenship_label"
+msgstr "Státní občanství:"
+
+msgid "proband_citizenship_tooltip"
+msgstr "Státní občanství lze volitelně uvést."
+
+msgid "proband_comment"
+msgstr "Registrace %1 přes %2\npro studijní centrum '%3'\nstudie '%4'\nz IP adresy %5\nprohlížeč '%6'\nz %7"
+
+msgid "address_panel_title"
+msgstr "Adresa"
+
+msgid "proband_address_country_name_label"
+msgstr "Stát:"
+
+msgid "proband_address_country_name_tooltip"
+msgstr "Stát je povinnou součástí poštovní adresy."
+
+msgid "proband_address_province_label"
+msgstr "Kraj:"
+
+msgid "proband_address_province_tooltip"
+msgstr "Kraj/oblast je povinnou součástí poštovní adresy."
+
+msgid "proband_address_zip_code_label"
+msgstr "PSČ:"
+
+msgid "proband_address_zip_code_tooltip"
+msgstr "PSČ je povinnou součástí poštovní adresy."
+
+msgid "proband_address_city_name_label"
+msgstr "Obec:"
+
+msgid "proband_address_city_name_tooltip"
+msgstr "Obec je povinnou součástí poštovní adresy."
+
+msgid "proband_address_street_name_label"
+msgstr "Ulice:"
+
+msgid "proband_address_street_name_tooltip"
+msgstr "Ulice je povinnou součástí poštovní adresy."
+
+msgid "proband_address_house_number_label"
+msgstr "Číslo domu:"
+
+msgid "proband_address_house_number_tooltip"
+msgstr "Číslo domu je povinnou součástí poštovní adresy."
+
+msgid "proband_address_entrance_label"
+msgstr "Vchod:"
+
+msgid "proband_address_entrance_tooltip"
+msgstr "Vchod (schodiště, blok, křídlo) je nepovinnou součástí poštovní adresy."
+
+msgid "proband_address_door_number_label"
+msgstr "Byt:"
+
+msgid "proband_address_door_number_tooltip"
+msgstr "Číslo bytu je nepovinnou součástí poštovní adresy."
+
+msgid "contact_details_panel_title"
+msgstr "Telefon a e-mailová adresa"
+
+msgid "proband_phone_label"
+msgstr "Telefon:"
+
+msgid "proband_phone_tooltip"
+msgstr "Formát telefonního čísla např. '0699 1234567' nebo '0316 38573000'."
+
+msgid "proband_phone_notify_label"
+msgstr "upozorňovat"
+
+msgid "proband_email_label"
+msgstr "E-mail:"
+
+msgid "proband_email_tooltip"
+msgstr "Formát e-mailové adresy např. 'max.mustermann@phoenixctms.org'."
+
+msgid "proband_email_notify_label"
+msgstr "upozorňovat"
+
+msgid "proband_email_notify_tooltip"
+msgstr "Povolit zasílání e-mailů."
+
+msgid "proband_phone_notify_tooltip"
+msgstr "Povolit zasílání SMS."
+
+msgid "trial_search_label"
+msgstr "Hledat studie:"
+
+msgid "trials_search_tooltip"
+msgstr "Prohledat popisy studií/seznamů kandidátů."
+
+msgid "trials_grid_header"
+msgstr "Studie/seznamy kandidátů"
+
+msgid "trials_grid_empty_message"
+msgstr "žádné odpovídající studie/seznamy kandidátů"
+
+msgid "open_inquiries_btn_label"
+msgstr "Otevřít dotazník"
+
+msgid "signup_btn_label"
+msgstr "Přihlásit se"
+
+
+
+msgid "inquiries_grid_header"
+msgstr "Dotazník – %1"
+
+msgid "incomplete_dlg_title"
+msgstr "Dotazník není úplný"
+
+msgid "incomplete_dlg_prompt"
+msgstr "Prohlédněte si prosím všechny stránky dotazníku.<br/>Chcete přesto dokončit?"
+
+msgid "inquiries_pbar_template"
+msgstr "odesláno: %d/%d"
+
+msgid "inquiryform_blank_btn_label"
+msgstr "Otevřít jako PDF"
+
+msgid "inquiries_prev_btn_label"
+msgstr "Vybrat studii"
+
+msgid "probandletter_btn_label"
+msgstr "Otevřít souhlas se zpracováním osobních údajů jako PDF"
+
+msgid "inquiryforms_btn_label"
+msgstr "Otevřít vyplněné dotazníky jako PDF"
+
+
+msgid "404_title"
+msgstr "Požadovaná stránka není dostupná"
+
+msgid "404_description"
+msgstr "<p>Je nám líto, požadovanou stránku se na tomto webu nepodařilo najít. Možná jste klikli na nesprávnou nebo zastaralou adresu URL.</p><p>Kliknutím na logo nahoře se můžete vrátit na <a href=\"/\">úvodní stránku</a> tohoto webu.</p>"
+
+
+msgid "start_title"
+msgstr "Nábor do klinických studií"
+
+msgid "start_description"
+msgstr "<p>Vývoj nových diagnostických a léčebných postupů vyžaduje klinické studie a dobrovolné účastníky. Tento web nabízí přehled probíhajících studií a možnost se jich zúčastnit.</p><p>Registrací budete zařazeni do centrální databáze, takže vás můžeme kontaktovat a nakonec zařadit jako kandidáta do probíhajících nebo budoucích studií (dokud si to budete přát).</p><p>Registraci zahájíte v jednom z níže uvedených studijních center.</p>"
+
+
+msgid "proband_title"
+msgstr "Osobní údaje"
+
+msgid "proband_description"
+msgstr "<p>V prvním kroku nám zašlete své základní osobní údaje: jméno, pohlaví a datum narození.</p>"
+
+
+msgid "contact_title"
+msgstr "Kontaktní údaje"
+
+msgid "contact_description"
+msgstr "<p>Ve druhém kroku nám zašlete své kontaktní údaje: poštovní adresu, telefonní číslo a e-mailovou adresu.</p><p>Náš pracovník vás pak může kontaktovat, aby získal váš výslovný souhlas s uložením údajů. Při tomto prvním kontaktu budete informováni o postupu zařazení do studie ve studijním centru.</p><p>Vaše údaje podléhají ochraně osobních údajů a mohou je vidět výhradně pracovníci centra.</p>"
+
+
+msgid "trial_title"
+msgstr "Probíhající studie"
+
+msgid "trial_description"
+msgstr "<p>Ve třetím kroku najdete přehled probíhajících studií a dotazníků. Projděte si seznam a zjistěte základní informace o kritériích pro kandidáty, postupech a odměnách v jednotlivých studiích.</p><p>Zájem o účast v určité studii můžete vyjádřit přihlášením nebo otevřením jejího dotazníku. Pokud to chcete udělat později nebo v osobním rozhovoru, můžete tento krok přeskočit a registraci dokončit.</p>"
+
+msgid "inquiry_title"
+msgstr "Dotazník – %1"
+
+msgid "inquiry_description"
+msgstr "<p>Dotazník lze vyplnit během několika minut a bez přípravy. Protože vámi uvedené informace slouží k posouzení, zda se můžete stát kandidátem, uveďte prosím správné a úplné údaje.</p>"
+
+
+msgid "end_title"
+msgstr "Děkujeme!"
+
+msgid "end_description"
+msgstr "<p>Děkujeme za registraci. Brzy se vám ozveme a těšíme se, že vás budeme moci pozvat do studijního centra jako nového účastníka.</p><p>Můžete si stáhnout dokumenty PDF s vámi uvedenými údaji. Potvrďte prosím uložení svých údajů pomocí odkazu v obdrženém e-mailu, nebo zašlete podepsaný souhlas se zpracováním osobních údajů do kanceláře centra poštou či e-mailem do %1.</p><p><b>Vaše registrace je dokončena</b>, opakované registrace pouze prodlouží slučování údajů.</p>"
+
+msgid "end_listentry_description"
+msgstr "<p>Děkujeme za vyplnění dotazníků.</p><p>Můžete si stáhnout dokumenty PDF s vámi uvedenými údaji.</p>"
+
+msgid "invalid time"
+msgstr "neplatný čas %1"
+
+msgid "invalid hour"
+msgstr "neplatná hodina %1"
+
+msgid "invalid minute"
+msgstr "neplatná minuta %1"
+
+msgid "invalid second"
+msgstr "neplatná sekunda %1"
+
+msgid "invalid date"
+msgstr "neplatné datum %1"
+
+msgid "invalid month"
+msgstr "neplatný měsíc %1"
+
+msgid "invalid year"
+msgstr "neplatný rok %1"
+
+msgid "invalid day"
+msgstr "neplatný den %1"
+
+msgid "file_upload_label"
+msgstr "Vybrat soubor"
+
+msgid "file_clear_label"
+msgstr "Odebrat soubor"
+
+msgid "file_take_photo_label"
+msgstr "Pořídit fotografii"
+
+msgid "file_link_label"
+msgstr "%s (%s)"
+
+msgid "file_size_limit_exceeded"
+msgstr "soubor překračuje limit velikosti %1"
+
+msgid "file_camera_label"
+msgstr "Kamera"
+
+msgid "no_file_link_label"
+msgstr "<žádný soubor>"
+
+msgid "photo_cam_not_supported"
+msgstr "Tento prohlížeč nepodporuje přístup k webové kameře."
+
+msgid "photo_cam_insecure_context"
+msgstr "Přístup k webové kameře vyžaduje zabezpečené připojení (HTTPS)."
+
+msgid "photo_cam_permission_denied"
+msgstr "Přístup k webové kameře byl odepřen. Povolte prosím přístup ke kameře pro tento web v nastavení prohlížeče."
+
+msgid "photo_cam_no_device"
+msgstr "Nebyla nalezena žádná webová kamera."
+
+msgid "photo_cam_not_readable"
+msgstr "Webovou kameru nelze spustit. Možná ji používá jiná aplikace nebo jiné okno prohlížeče."
+
+msgid "photo_cam_not_ready"
+msgstr "Webová kamera ještě není připravena."
+
+msgid "photo_cam_error"
+msgstr "Chyba webové kamery: %1"
+
+msgid "photo_cam_device_label"
+msgstr "Kamera"

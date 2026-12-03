@@ -20,79 +20,90 @@ msgid "lang_label"
 msgstr "Português"
 
 msgid "page_title"
-msgstr "Testes clínicos"
+msgstr "Ensaios clínicos"
 
 msgid "meta_description"
-msgstr "Indivíduos procurados - registre-se agora para ensaios clínicos em andamento."
+msgstr "Procuram-se participantes – registe-se já nos ensaios clínicos em curso."
 
 msgid "lead_label"
 msgstr "Recrutamento para ensaios clínicos"
 
 msgid "logo_label"
-msgstr "Meu CRO"
+msgstr "A minha CRO"
 
 msgid "copyright_label"
-msgstr "ｩ 2019 Meu CRO"
+msgstr "© 2026 A minha CRO"
 
 msgid "lanuage_menu_label"
-msgstr "Linguagem"
+msgstr "Idioma"
 
 msgid "session_timer_pattern"
-msgstr "A entrada de dados termina em %M:%S"
+msgstr "Termina em %M:%S"
+#%H:
+#:%S"
 
 msgid "navigation_start_label"
-msgstr "Começar"
+msgstr "Início"
 
 msgid "navigation_proband_label"
 msgstr "Pessoa"
 
 msgid "navigation_contact_label"
-msgstr "Detalhes do contato"
+msgstr "Contactos"
 
 msgid "navigation_trial_label"
-msgstr "Julgamento"
+msgstr "Ensaio"
 
 msgid "navigation_inquiry_label"
-msgstr "Formulário de consulta"
+msgstr "Questionário"
 
 msgid "navigation_inquiry_trial_label"
-msgstr "Formulário de consulta - %1"
+msgstr "Questionário – %1"
+
+#msgid "navigation_bankaccount_label"
+#msgstr "Bank Account"
 
 msgid "navigation_end_label"
-msgstr "Feito"
+msgstr "Concluído"
 
 msgid "no_selection_label"
 msgstr "&nbsp;"
 
 msgid "wait_dlg_title"
-msgstr "Em processamento..."
+msgstr "A processar..."
 
 msgid "required_label"
 msgstr "obrigatório"
 
 msgid "system_time_label"
-msgstr "(hora do sistema - %1) "
+msgstr "(hora do sistema – %1)"
 
 msgid "input_time_label"
-msgstr "(tempo do usuário - %1) "
+msgstr "(hora do utilizador – %1)"
 
 msgid "optional_label"
 msgstr "opcional"
 
 msgid "male"
-msgstr "macho"
+msgstr "homem"
 
 msgid "female"
-msgstr "fêmea"
+msgstr "mulher"
+
+msgid "diverse"
+msgstr "outro"
 
 msgid "mandatory_field_label"
 msgstr "campo obrigatório"
 
+#msgid "reset_btn_label"
+#msgstr "Reset"
+
 msgid "save_next_btn_label"
-msgstr "Enviar e próximo"
+msgstr "Enviar e continuar"
 
 msgid "save_done_btn_label"
-msgstr "Enviar e finalizar"
+msgstr "Enviar e terminar"
 
 msgid "done_btn_label"
 msgstr "Terminar"
@@ -107,31 +118,33 @@ msgid "apply_calculated_value_btn_label"
 msgstr "Aplicar valor"
 
 msgid "sketch_toggle_region_tooltip"
-msgstr "desenhar/limpar regiões de valor definido de seleção"
+msgstr "marcar/limpar as áreas dos valores de seleção"
 
 msgid "sketch_draw_mode_tooltip"
-msgstr "selecione caneta (desenhar traços) ou borracha (remover traços escolhidos)"
+msgstr "escolha a caneta (desenhar traços) ou a borracha (remover os traços escolhidos)"
 
 msgid "sketch_undo_tooltip"
-msgstr "desfazer"
+msgstr "anular"
 
 msgid "sketch_redo_tooltip"
 msgstr "refazer"
 
 msgid "sketch_clear_tooltip"
-msgstr "limpar todos os traços"
+msgstr "apagar todos os traços"
+
+#sketch_color_picker_tooltip=select pen color
 
 msgid "sketch_pen_width_0_tooltip"
-msgstr "largura da caneta 12"
+msgstr "espessura da caneta 12"
 
 msgid "sketch_pen_width_1_tooltip"
-msgstr "largura da caneta 6"
+msgstr "espessura da caneta 6"
 
 msgid "sketch_pen_width_2_tooltip"
-msgstr "largura da caneta 3"
+msgstr "espessura da caneta 3"
 
 msgid "sketch_pen_width_3_tooltip"
-msgstr "largura da caneta 0,8"
+msgstr "espessura da caneta 0,8"
 
 msgid "sketch_pen_opacity_0_tooltip"
 msgstr "opacidade da caneta 100%"
@@ -143,82 +156,97 @@ msgid "sketch_pen_opacity_2_tooltip"
 msgstr "opacidade da caneta 30%"
 
 msgid "finish_btn_label"
-msgstr "Desistir"
+msgstr "Terminar"
+
+
+
+#msgid "hour_text"
+#msgstr "Hour"
+
+#msgid "minute_text"
+#msgstr "Minute"
 
 msgid "error_summary"
 msgstr "Erro:"
 
 msgid "error_no_proband_created"
-msgstr "salve as informações pessoais primeiro"
+msgstr "guarde primeiro os seus dados pessoais"
 
 msgid "error_no_contact_created"
-msgstr "salve os detalhes do contato primeiro"
+msgstr "guarde primeiro os seus contactos"
 
 msgid "error_no_trial_selected"
-msgstr "selecione um teste primeiro"
+msgstr "selecione primeiro um ensaio"
 
 msgid "error_inquiries_na"
-msgstr "selecione um teste com o formulário de consulta primeiro"
+msgstr "selecione um ensaio com questionário (ativo)"
 
 msgid "error_trials_na"
-msgstr "selecione um local de teste com testes primeiro"
+msgstr "selecione primeiro um centro com ensaios"
 
 msgid "error_proband_create_rate_limit"
-msgstr "um assunto foi criado recentemente com este computador, aguarde antes de tentar novamente"
+msgstr "foi registado recentemente um participante a partir deste computador; aguarde antes de tentar novamente"
 
 msgid "error_no_contact_details"
-msgstr "forneça endereço de e-mail ou número de telefone"
+msgstr "indique um número de telefone"
 
 msgid "error_proband_not_agreed"
-msgstr "consentimento expresso é necessário para continuar"
+msgstr "é necessário o consentimento expresso para continuar"
+
+msgid "error_invalid_listentry"
+msgstr "entrada inválida na lista de participantes %1"
+
+msgid "error_listentry_unknown_site"
+msgstr "centro inválido %1"
 
 msgid "trial_sites_header"
-msgstr "Locais de teste"
+msgstr "Centros de ensaio"
 
 msgid "select_site_btn_label"
-msgstr "Cadastro"
+msgstr "Registo"
+
 
 msgid "express_consent_panel_title"
-msgstr "Consentimento Expresso"
+msgstr "Consentimento expresso"
 
 msgid "proband_agreed_label"
-msgstr "Concordo em armazenar meus dados."
+msgstr "Concordo com o armazenamento dos meus dados."
 
 msgid "proband_agreed_tooltip"
-msgstr "Dê consentimento expresso."
+msgstr "Dê o seu consentimento expresso."
 
 msgid "proband_panel_title"
-msgstr "Informações pessoais"
+msgstr "Dados pessoais"
 
 msgid "proband_prefixed_titles_label"
-msgstr "Títulos prefixados:"
+msgstr "Títulos antes do nome:"
 
 msgid "proband_prefixed_titles_tooltip"
-msgstr "Opcionalmente, especifique títulos prefixados."
+msgstr "Indique opcionalmente os títulos antes do nome."
 
 msgid "proband_first_name_label"
-msgstr "Primeiro nome:"
+msgstr "Nome próprio:"
 
 msgid "proband_first_name_tooltip"
-msgstr "O primeiro nome é obrigatório."
+msgstr "O nome próprio é obrigatório."
 
 msgid "proband_last_name_label"
-msgstr "Sobrenome:"
-
+msgstr "Apelido:"
+   
 msgid "proband_last_name_tooltip"
-msgstr "O sobrenome é obrigatório."
+msgstr "O apelido é obrigatório."
 
 msgid "proband_postpositioned_titles_label"
-msgstr "Títulos pós-posicionados:"
+msgstr "Títulos depois do nome:"
 
 msgid "proband_postpositioned_titles_tooltip"
-msgstr "Opcionalmente, especifique títulos pós-posicionados."
+msgstr "Indique opcionalmente os títulos depois do nome."
 
 msgid "proband_gender_label"
-msgstr "Gênero:"
+msgstr "Sexo:"
 
 msgid "proband_gender_tooltip"
-msgstr "O gênero é obrigatório."
+msgstr "O sexo é obrigatório."
 
 msgid "proband_dob_label"
 msgstr "Data de nascimento:"
@@ -227,69 +255,64 @@ msgid "proband_dob_tooltip"
 msgstr "A data de nascimento é obrigatória (%1)."
 
 msgid "proband_citizenship_label"
-msgstr "Cidadania:"
+msgstr "Nacionalidade:"
 
 msgid "proband_citizenship_tooltip"
-msgstr "A cidadania pode ser especificada opcionalmente."
+msgstr "A nacionalidade pode ser indicada opcionalmente."
 
 msgid "proband_comment"
-msgstr "Registration via %1\n"
-"for trial site '%2'\n"
-"trial '%3'\n"
-"from IP address %4\n"
-"using browser '%5'\n"
-"coming from %6"
+msgstr "Registo %1 através de %2\npara o centro de ensaio '%3'\nensaio '%4'\na partir do endereço IP %5\ncom o navegador '%6'\nproveniente de %7"
 
 msgid "address_panel_title"
-msgstr "Endereço"
+msgstr "Morada"
 
 msgid "proband_address_country_name_label"
-msgstr "Nome do país:"
+msgstr "País:"
 
 msgid "proband_address_country_name_tooltip"
-msgstr "A parte do nome do país do endereço postal é obrigatória."
+msgstr "O país é uma parte obrigatória da morada."
 
 msgid "proband_address_province_label"
-msgstr "Estado:"
+msgstr "Distrito:"
 
 msgid "proband_address_province_tooltip"
-msgstr "A parte do estado/província do endereço postal é obrigatória."
+msgstr "O distrito/região é uma parte obrigatória da morada."
 
 msgid "proband_address_zip_code_label"
-msgstr "CEP:"
+msgstr "Código postal:"
 
 msgid "proband_address_zip_code_tooltip"
-msgstr "A parte do código postal do endereço postal é obrigatória."
+msgstr "O código postal é uma parte obrigatória da morada."
 
 msgid "proband_address_city_name_label"
-msgstr "Nome da Cidade:"
+msgstr "Localidade:"
 
 msgid "proband_address_city_name_tooltip"
-msgstr "A parte do nome da cidade do endereço postal é obrigatória."
+msgstr "A localidade é uma parte obrigatória da morada."
 
 msgid "proband_address_street_name_label"
-msgstr "Nome da rua:"
+msgstr "Rua:"
 
 msgid "proband_address_street_name_tooltip"
-msgstr "A parte do nome da rua do endereço postal é obrigatória."
+msgstr "A rua é uma parte obrigatória da morada."
 
 msgid "proband_address_house_number_label"
-msgstr "Número da casa:"
+msgstr "Número de porta:"
 
 msgid "proband_address_house_number_tooltip"
-msgstr "A parte do número da casa do endereço postal é obrigatória."
+msgstr "O número de porta é uma parte obrigatória da morada."
 
 msgid "proband_address_entrance_label"
 msgstr "Entrada:"
 
 msgid "proband_address_entrance_tooltip"
-msgstr "A parte de entrada (escada, bloco, ala) do endereço postal é opcional."
+msgstr "A entrada (escada, bloco, ala) é uma parte opcional da morada."
 
 msgid "proband_address_door_number_label"
-msgstr "Apartamento:"
+msgstr "Andar/fração:"
 
 msgid "proband_address_door_number_tooltip"
-msgstr "A parte do número do apartamento do endereço postal é opcional."
+msgstr "O andar/fração é uma parte opcional da morada."
 
 msgid "contact_details_panel_title"
 msgstr "Telefone e endereço de e-mail"
@@ -298,94 +321,120 @@ msgid "proband_phone_label"
 msgstr "Telefone:"
 
 msgid "proband_phone_tooltip"
-msgstr "Formato de número de telefone como '0699 1234567' ou '0316 38573000'."
+msgstr "Formato do número de telefone, p. ex. '0699 1234567' ou '0316 38573000'."
+
+msgid "proband_phone_notify_label"
+msgstr "notificar"
 
 msgid "proband_email_label"
 msgstr "E-mail:"
 
 msgid "proband_email_tooltip"
-msgstr "Formato de endereço de e-mail como 'max.mustermann@phoenixctms.org'."
+msgstr "Formato do endereço de e-mail, p. ex. 'max.mustermann@phoenixctms.org'."
 
 msgid "proband_email_notify_label"
 msgstr "notificar"
 
 msgid "proband_email_notify_tooltip"
-msgstr "Permitir enviar e-mails."
+msgstr "Permitir o envio de e-mails."
+
+msgid "proband_phone_notify_tooltip"
+msgstr "Permitir o envio de SMS."
+
+msgid "trial_search_label"
+msgstr "Pesquisar ensaios:"
+
+msgid "trials_search_tooltip"
+msgstr "Pesquisar nas descrições de ensaios/listas de candidatos."
 
 msgid "trials_grid_header"
-msgstr "Listas de testes/candidatos"
+msgstr "Ensaios/listas de candidatos"
+
+msgid "trials_grid_empty_message"
+msgstr "nenhum ensaio/lista de candidatos correspondente"
 
 msgid "open_inquiries_btn_label"
-msgstr "Abrir formulário de consulta"
+msgstr "Abrir questionário"
 
 msgid "signup_btn_label"
 msgstr "Inscrever-se"
 
+
+
 msgid "inquiries_grid_header"
-msgstr "Formulário de consulta - %1"
+msgstr "Questionário – %1"
 
 msgid "incomplete_dlg_title"
-msgstr "Formulário de consulta incompleto"
+msgstr "Questionário incompleto"
 
 msgid "incomplete_dlg_prompt"
-msgstr "Por favor, consulte todas as páginas do formulário de consulta.<br/>Você prefere enviar e finalizar mesmo assim?"
+msgstr "Consulte todas as páginas do questionário.<br/>Pretende terminar mesmo assim?"
 
 msgid "inquiries_pbar_template"
 msgstr "enviado: %d/%d"
 
 msgid "inquiryform_blank_btn_label"
-msgstr "Abrir como PDF"
+msgstr "Abrir em PDF"
 
 msgid "inquiries_prev_btn_label"
-msgstr "Selecione o teste"
+msgstr "Selecionar ensaio"
 
 msgid "probandletter_btn_label"
-msgstr "Abra o consentimento de privacidade como PDF"
+msgstr "Abrir o consentimento de proteção de dados em PDF"
 
 msgid "inquiryforms_btn_label"
-msgstr "Abra formulários de consulta inseridos como PDF"
+msgstr "Abrir os questionários preenchidos em PDF"
+
 
 msgid "404_title"
-msgstr "A página solicitada não está disponível"
+msgstr "A página pedida não está disponível"
 
 msgid "404_description"
-msgstr "<p>Desculpe, a página que você solicitou não pode ser encontrada neste site. Talvez você tenha clicado em um URL errado ou desatualizado.</p><p>Você pode voltar para a página de destino <a href=\"/\"></a> deste site clicando no logotipo na parte superior.</p>"
+msgstr "<p>Lamentamos, mas a página pedida não foi encontrada neste site. Talvez tenha clicado num URL errado ou desatualizado.</p><p>Pode voltar à <a href=\"/\">página inicial</a> deste site clicando no logótipo no topo.</p>"
+
 
 msgid "start_title"
 msgstr "Recrutamento para ensaios clínicos"
 
 msgid "start_description"
-msgstr "<p>O desenvolvimento de novas medidas diagnósticas ou terapêuticas requer ensaios clínicos e participantes voluntários. Este site oferece uma visão geral dos testes em andamento e a oportunidade de participação.</p><p>Com o seu registo você é adicionado à base de dados central, permitindo-nos contactá-lo para finalmente inscrevê-lo como candidato em provas em curso ou futuras (desde que assim o deseje).</p><p>Inicie o processo de registro em um dos sites de teste abaixo.</p>"
+msgstr "<p>O desenvolvimento de novas medidas de diagnóstico ou terapêuticas exige ensaios clínicos e participantes voluntários. Este site apresenta uma visão geral dos ensaios em curso e a possibilidade de participar.</p><p>Com o seu registo, é incluído na base de dados central, o que nos permite contactá-lo para o incluir como candidato em ensaios atuais ou futuros (enquanto o desejar).</p><p>Inicie o registo num dos centros de ensaio abaixo.</p>"
+
 
 msgid "proband_title"
 msgstr "Dados pessoais"
 
 msgid "proband_description"
-msgstr "<p>Na primeira etapa, envie-nos seus dados pessoais básicos: nome, sexo e dados de nascimento.</p>"
+msgstr "<p>No primeiro passo, envie-nos os seus dados pessoais básicos: nome, sexo e data de nascimento.</p>"
+
 
 msgid "contact_title"
-msgstr "Informações de contato"
+msgstr "Contactos"
 
 msgid "contact_description"
-msgstr "<p>Na segunda etapa, envie-nos seus dados de contato: endereço postal, telefone e endereço de e-mail.</p><p>Um agente pode então entrar em contato com você para obter sua confirmação explícita para armazenar seus dados. Neste primeiro contacto será informado sobre os procedimentos de inscrição no local do ensaio.</p><p>Suas informações estão sujeitas à privacidade de dados e podem ser visualizadas exclusivamente pela equipe do site.</p>"
+msgstr "<p>No segundo passo, envie-nos os seus contactos: morada, número de telefone e endereço de e-mail.</p><p>Um colaborador poderá então contactá-lo para obter a sua confirmação expressa de armazenamento dos seus dados. Neste primeiro contacto será informado sobre o procedimento de inclusão no centro de ensaio.</p><p>Os seus dados estão sujeitos à proteção de dados e só podem ser consultados pelo pessoal do centro.</p>"
+
 
 msgid "trial_title"
-msgstr "Testes em andamento"
+msgstr "Ensaios em curso"
 
 msgid "trial_description"
-msgstr "<p>Uma visão geral dos estudos e investigações em andamento é apresentada na terceira etapa. Navegue pela lista para ver informações básicas sobre critérios de candidatos, procedimentos e reembolsos de testes individuais.</p><p>Você pode indicar seu interesse em participar de um teste específico inscrevendo-se ou abrindo o formulário de consulta. Se preferir fazer isso mais tarde ou em conversa direta, você pode pular esta etapa e finalizar seu registro.</p>"
+msgstr "<p>No terceiro passo é apresentada uma visão geral dos ensaios e questionários em curso. Consulte a lista para ver as informações básicas sobre os critérios para candidatos, os procedimentos e as compensações de cada ensaio.</p><p>Pode manifestar o seu interesse em participar num ensaio específico inscrevendo-se ou abrindo o respetivo questionário. Se preferir fazê-lo mais tarde ou numa conversa direta, pode saltar este passo e concluir o registo.</p>"
 
 msgid "inquiry_title"
-msgstr "Formulário de consulta - %1"
+msgstr "Questionário – %1"
 
 msgid "inquiry_description"
-msgstr "<p>O formulário de consulta foi elaborado para ser preenchido em poucos minutos e sem preparação. Como as informações fornecidas aqui serão usadas para identificá-lo como candidato, forneça informações corretas e abrangentes.</p>"
+msgstr "<p>O questionário foi concebido para ser preenchido em poucos minutos e sem preparação. Uma vez que as informações aqui fornecidas serão utilizadas para o avaliar como candidato, pedimos-lhe que forneça dados corretos e completos.</p>"
+
 
 msgid "end_title"
 msgstr "Obrigado!"
 
 msgid "end_description"
-msgstr "<p>Obrigado pelo seu registro. Entraremos em contato com você em breve e esperamos convidá-lo para o local de teste como um novo participante.</p><p>Você pode baixar documentos PDF com os dados fornecidos. Para evitar a exclusão automática, envie seu consentimento de privacidade de dados assinado ao escritório do site por correio ou e-mail até %1.</p>"
+msgstr "<p>Obrigado pelo seu registo. Iremos contactá-lo em breve e teremos todo o gosto em recebê-lo no centro de ensaio como novo participante.</p><p>Pode descarregar documentos PDF com os dados fornecidos. Confirme o armazenamento dos seus dados através da ligação no e-mail recebido, ou envie o seu consentimento de proteção de dados assinado para o secretariado do centro por correio ou e-mail até %1.</p><p><b>O seu registo está concluído</b>; vários registos apenas tornam a junção dos dados mais demorada.</p>"
+
+msgid "end_listentry_description"
+msgstr "<p>Obrigado por ter preenchido os questionários.</p><p>Pode descarregar documentos PDF com os dados fornecidos.</p>"
 
 msgid "invalid time"
 msgstr "hora inválida %1"
@@ -411,48 +460,47 @@ msgstr "ano inválido %1"
 msgid "invalid day"
 msgstr "dia inválido %1"
 
-
 msgid "file_upload_label"
-msgstr "Choose file"
+msgstr "Escolher ficheiro"
 
 msgid "file_clear_label"
-msgstr "Clear file"
+msgstr "Remover ficheiro"
 
 msgid "file_take_photo_label"
-msgstr "Capture photo"
+msgstr "Tirar fotografia"
 
 msgid "file_link_label"
 msgstr "%s (%s)"
 
 msgid "file_size_limit_exceeded"
-msgstr "file exceeds the size limit of %1"
+msgstr "o ficheiro excede o limite de tamanho de %1"
 
 msgid "file_camera_label"
-msgstr "Camera"
+msgstr "Câmara"
 
 msgid "no_file_link_label"
-msgstr "<no file>"
+msgstr "<nenhum ficheiro>"
 
 msgid "photo_cam_not_supported"
-msgstr "This browser does not support webcam access."
+msgstr "Este navegador não suporta o acesso à câmara web."
 
 msgid "photo_cam_insecure_context"
-msgstr "Webcam access requires a secure (HTTPS) connection."
+msgstr "O acesso à câmara web requer uma ligação segura (HTTPS)."
 
 msgid "photo_cam_permission_denied"
-msgstr "Webcam access was denied. Please allow camera access for this site in the browser settings."
+msgstr "O acesso à câmara web foi recusado. Permita o acesso à câmara para este site nas definições do navegador."
 
 msgid "photo_cam_no_device"
-msgstr "No webcam found."
+msgstr "Nenhuma câmara web encontrada."
 
 msgid "photo_cam_not_readable"
-msgstr "The webcam could not be started. It may be in use by another application or browser window."
+msgstr "Não foi possível iniciar a câmara web. Pode estar a ser utilizada por outra aplicação ou janela do navegador."
 
 msgid "photo_cam_not_ready"
-msgstr "The webcam is not ready yet."
+msgstr "A câmara web ainda não está pronta."
 
 msgid "photo_cam_error"
-msgstr "Webcam error: %1"
+msgstr "Erro da câmara web: %1"
 
 msgid "photo_cam_device_label"
-msgstr "Camera"
+msgstr "Câmara"

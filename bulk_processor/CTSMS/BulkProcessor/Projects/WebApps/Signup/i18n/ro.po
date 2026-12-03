@@ -17,13 +17,13 @@ msgid "lang"
 msgstr "ro"
 
 msgid "lang_label"
-msgstr "română"
+msgstr "Română"
 
 msgid "page_title"
 msgstr "Studii clinice"
 
 msgid "meta_description"
-msgstr "Subiecți căutați - înregistrați-vă acum pentru studiile clinice în curs."
+msgstr "Căutăm participanți – înscrieți-vă acum în studiile clinice în desfășurare."
 
 msgid "lead_label"
 msgstr "Recrutare pentru studii clinice"
@@ -32,151 +32,179 @@ msgid "logo_label"
 msgstr "CRO-ul meu"
 
 msgid "copyright_label"
-msgstr "ｩ 2019 CRO-ul meu"
+msgstr "© 2026 CRO-ul meu"
 
 msgid "lanuage_menu_label"
-msgstr "Limba"
+msgstr "Limbă"
 
 msgid "session_timer_pattern"
-msgstr "Introducerea datelor se termină în %M:%S"
+msgstr "Expiră în %M:%S"
+#%H:
+#:%S"
 
 msgid "navigation_start_label"
-msgstr "start"
+msgstr "Început"
 
 msgid "navigation_proband_label"
 msgstr "Persoană"
 
 msgid "navigation_contact_label"
-msgstr "Detalii de contact"
+msgstr "Date de contact"
 
 msgid "navigation_trial_label"
-msgstr "Proces"
+msgstr "Studiu"
 
 msgid "navigation_inquiry_label"
-msgstr "Formular de solicitare"
+msgstr "Chestionar"
 
 msgid "navigation_inquiry_trial_label"
-msgstr "Formular de solicitare - %1"
+msgstr "Chestionar – %1"
+
+#msgid "navigation_bankaccount_label"
+#msgstr "Bank Account"
 
 msgid "navigation_end_label"
-msgstr "Terminat"
+msgstr "Gata"
 
 msgid "no_selection_label"
 msgstr "&nbsp;"
 
 msgid "wait_dlg_title"
-msgstr "Prelucrare..."
+msgstr "Se procesează..."
 
 msgid "required_label"
-msgstr "necesar"
+msgstr "obligatoriu"
 
 msgid "system_time_label"
-msgstr "(ora sistemului - %1) "
+msgstr "(ora sistemului – %1)"
 
 msgid "input_time_label"
-msgstr "(timp de utilizare - %1) "
+msgstr "(ora utilizatorului – %1)"
 
 msgid "optional_label"
 msgstr "opțional"
 
 msgid "male"
-msgstr "masculin"
+msgstr "bărbat"
 
 msgid "female"
-msgstr "Femeie"
+msgstr "femeie"
+
+msgid "diverse"
+msgstr "altul"
 
 msgid "mandatory_field_label"
 msgstr "câmp obligatoriu"
 
+#msgid "reset_btn_label"
+#msgstr "Reset"
+
 msgid "save_next_btn_label"
-msgstr "Trimite și următorul"
+msgstr "Trimite și continuă"
 
 msgid "save_done_btn_label"
-msgstr "Trimiteți și terminați"
+msgstr "Trimite și finalizează"
 
 msgid "done_btn_label"
-msgstr "finalizarea"
+msgstr "Finalizează"
 
 msgid "yes_btn_label"
-msgstr "da"
+msgstr "Da"
 
 msgid "no_btn_label"
 msgstr "Nu"
 
 msgid "apply_calculated_value_btn_label"
-msgstr "Aplicați valoare"
+msgstr "Aplică valoarea"
 
 msgid "sketch_toggle_region_tooltip"
-msgstr "trage/șterge selecția setată regiuni"
+msgstr "marchează/șterge zonele valorilor de selecție"
 
 msgid "sketch_draw_mode_tooltip"
-msgstr "selectați stiloul (desenați linii) sau radiera (eliminați liniile selectate)"
+msgstr "alegeți creionul (desenare linii) sau radiera (ștergerea liniilor alese)"
 
 msgid "sketch_undo_tooltip"
-msgstr "Anula"
+msgstr "anulează"
 
 msgid "sketch_redo_tooltip"
-msgstr "a reface"
+msgstr "refă"
 
 msgid "sketch_clear_tooltip"
-msgstr "șterge toate loviturile"
+msgstr "șterge toate liniile"
+
+#sketch_color_picker_tooltip=select pen color
 
 msgid "sketch_pen_width_0_tooltip"
-msgstr "lățimea stiloului 12"
+msgstr "grosime creion 12"
 
 msgid "sketch_pen_width_1_tooltip"
-msgstr "lățimea stiloului 6"
+msgstr "grosime creion 6"
 
 msgid "sketch_pen_width_2_tooltip"
-msgstr "lățimea stiloului 3"
+msgstr "grosime creion 3"
 
 msgid "sketch_pen_width_3_tooltip"
-msgstr "lățime stilou 0,8"
+msgstr "grosime creion 0,8"
 
 msgid "sketch_pen_opacity_0_tooltip"
-msgstr "opacitatea stiloului 100%"
+msgstr "opacitate creion 100%"
 
 msgid "sketch_pen_opacity_1_tooltip"
-msgstr "opacitatea stiloului 60%"
+msgstr "opacitate creion 60%"
 
 msgid "sketch_pen_opacity_2_tooltip"
-msgstr "opacitatea stiloului 30%"
+msgstr "opacitate creion 30%"
 
 msgid "finish_btn_label"
-msgstr "Părăsi"
+msgstr "Finalizează"
+
+
+
+#msgid "hour_text"
+#msgstr "Hour"
+
+#msgid "minute_text"
+#msgstr "Minute"
 
 msgid "error_summary"
 msgstr "Eroare:"
 
 msgid "error_no_proband_created"
-msgstr "salvați mai întâi informațiile personale"
+msgstr "salvați mai întâi datele personale"
 
 msgid "error_no_contact_created"
-msgstr "salvați mai întâi detaliile de contact"
+msgstr "salvați mai întâi datele de contact"
 
 msgid "error_no_trial_selected"
-msgstr "selectați mai întâi o încercare"
+msgstr "selectați mai întâi un studiu"
 
 msgid "error_inquiries_na"
-msgstr "selectați mai întâi o încercare cu formular de întrebare"
+msgstr "selectați un studiu cu chestionar (activ)"
 
 msgid "error_trials_na"
-msgstr "selectați mai întâi un site de încercare cu teste"
+msgstr "selectați mai întâi un centru cu studii"
 
 msgid "error_proband_create_rate_limit"
-msgstr "un subiect a fost creat recent cu acest computer, vă rugăm să așteptați înainte de a reîncerca"
+msgstr "de pe acest computer a fost înregistrat recent un participant, așteptați înainte de a reîncerca"
 
 msgid "error_no_contact_details"
-msgstr "vă rugăm să furnizați adresa de e-mail sau numărul de telefon"
+msgstr "introduceți un număr de telefon"
 
 msgid "error_proband_not_agreed"
-msgstr "este necesar consimțământul expres pentru a continua"
+msgstr "pentru a continua este necesar consimțământul expres"
+
+msgid "error_invalid_listentry"
+msgstr "înregistrare nevalidă în lista de participanți %1"
+
+msgid "error_listentry_unknown_site"
+msgstr "centru nevalid %1"
 
 msgid "trial_sites_header"
-msgstr "Site-uri de încercare"
+msgstr "Centre de studiu"
 
 msgid "select_site_btn_label"
 msgstr "Înregistrare"
+
 
 msgid "express_consent_panel_title"
 msgstr "Consimțământ expres"
@@ -185,37 +213,37 @@ msgid "proband_agreed_label"
 msgstr "Sunt de acord cu stocarea datelor mele."
 
 msgid "proband_agreed_tooltip"
-msgstr "Dați consimțământul expres."
+msgstr "Exprimați-vă consimțământul expres."
 
 msgid "proband_panel_title"
-msgstr "Informații personale"
+msgstr "Date personale"
 
 msgid "proband_prefixed_titles_label"
-msgstr "Titluri prefixate:"
+msgstr "Titluri înaintea numelui:"
 
 msgid "proband_prefixed_titles_tooltip"
-msgstr "Opțional, specificați titluri prefixate."
+msgstr "Opțional, indicați titlurile dinaintea numelui."
 
 msgid "proband_first_name_label"
-msgstr "Nume:"
+msgstr "Prenume:"
 
 msgid "proband_first_name_tooltip"
 msgstr "Prenumele este obligatoriu."
 
 msgid "proband_last_name_label"
 msgstr "Nume:"
-
+   
 msgid "proband_last_name_tooltip"
-msgstr "Numele de familie este obligatoriu."
+msgstr "Numele este obligatoriu."
 
 msgid "proband_postpositioned_titles_label"
-msgstr "Titluri postpoziţionate:"
+msgstr "Titluri după nume:"
 
 msgid "proband_postpositioned_titles_tooltip"
-msgstr "Opțional, specificați titlurile postpoziționate."
+msgstr "Opțional, indicați titlurile de după nume."
 
 msgid "proband_gender_label"
-msgstr "Gen:"
+msgstr "Sex:"
 
 msgid "proband_gender_tooltip"
 msgstr "Sexul este obligatoriu."
@@ -230,66 +258,61 @@ msgid "proband_citizenship_label"
 msgstr "Cetățenie:"
 
 msgid "proband_citizenship_tooltip"
-msgstr "Cetățenia poate fi specificată opțional."
+msgstr "Cetățenia poate fi indicată opțional."
 
 msgid "proband_comment"
-msgstr "Registration via %1\n"
-"for trial site '%2'\n"
-"trial '%3'\n"
-"from IP address %4\n"
-"using browser '%5'\n"
-"coming from %6"
+msgstr "Înregistrare %1 prin %2\npentru centrul de studiu '%3'\nstudiu '%4'\nde la adresa IP %5\ncu browserul '%6'\nvenind de la %7"
 
 msgid "address_panel_title"
-msgstr "Abordare"
+msgstr "Adresă"
 
 msgid "proband_address_country_name_label"
-msgstr "Numele tarii:"
+msgstr "Țară:"
 
 msgid "proband_address_country_name_tooltip"
-msgstr "Partea cu numele țării din adresa poștală este obligatorie."
+msgstr "Țara este o parte obligatorie a adresei poștale."
 
 msgid "proband_address_province_label"
-msgstr "Stat:"
+msgstr "Județ:"
 
 msgid "proband_address_province_tooltip"
-msgstr "Este obligatorie partea de stat/provincia a adresei poștale."
+msgstr "Județul/regiunea este o parte obligatorie a adresei poștale."
 
 msgid "proband_address_zip_code_label"
 msgstr "Cod poștal:"
 
 msgid "proband_address_zip_code_tooltip"
-msgstr "Partea codului poștal din adresa poștală este necesară."
+msgstr "Codul poștal este o parte obligatorie a adresei poștale."
 
 msgid "proband_address_city_name_label"
-msgstr "Numele orasului:"
+msgstr "Localitate:"
 
 msgid "proband_address_city_name_tooltip"
-msgstr "Partea cu numele orașului din adresa poștală este obligatorie."
+msgstr "Localitatea este o parte obligatorie a adresei poștale."
 
 msgid "proband_address_street_name_label"
-msgstr "Numele strazii:"
+msgstr "Stradă:"
 
 msgid "proband_address_street_name_tooltip"
-msgstr "Partea cu numele străzii din adresa poștală este obligatorie."
+msgstr "Strada este o parte obligatorie a adresei poștale."
 
 msgid "proband_address_house_number_label"
-msgstr "Numărul casei:"
+msgstr "Număr:"
 
 msgid "proband_address_house_number_tooltip"
-msgstr "Partea cu numărul de casă din adresa poștală este necesară."
+msgstr "Numărul casei este o parte obligatorie a adresei poștale."
 
 msgid "proband_address_entrance_label"
-msgstr "Intrare:"
+msgstr "Scară:"
 
 msgid "proband_address_entrance_tooltip"
-msgstr "Partea de intrare (scara, bloc, aripa) din adresa poștală este opțională."
+msgstr "Scara (intrare, bloc, aripă) este o parte opțională a adresei poștale."
 
 msgid "proband_address_door_number_label"
 msgstr "Apartament:"
 
 msgid "proband_address_door_number_tooltip"
-msgstr "Partea cu numărul apartamentului din adresa poștală este opțională."
+msgstr "Numărul apartamentului este o parte opțională a adresei poștale."
 
 msgid "contact_details_panel_title"
 msgstr "Telefon și adresă de e-mail"
@@ -298,161 +321,186 @@ msgid "proband_phone_label"
 msgstr "Telefon:"
 
 msgid "proband_phone_tooltip"
-msgstr "Format de număr de telefon, cum ar fi „0699 1234567” sau „0316 38573000”."
+msgstr "Formatul numărului de telefon, de ex. '0699 1234567' sau '0316 38573000'."
+
+msgid "proband_phone_notify_label"
+msgstr "notifică"
 
 msgid "proband_email_label"
 msgstr "E-mail:"
 
 msgid "proband_email_tooltip"
-msgstr "Formatul adresei de e-mail, cum ar fi „max.mustermann@phoenixctms.org”."
+msgstr "Formatul adresei de e-mail, de ex. 'max.mustermann@phoenixctms.org'."
 
 msgid "proband_email_notify_label"
-msgstr "notifica"
+msgstr "notifică"
 
 msgid "proband_email_notify_tooltip"
 msgstr "Permiteți trimiterea de e-mailuri."
 
+msgid "proband_phone_notify_tooltip"
+msgstr "Permiteți trimiterea de SMS-uri."
+
+msgid "trial_search_label"
+msgstr "Căutare studii:"
+
+msgid "trials_search_tooltip"
+msgstr "Căutați în descrierile studiilor/listelor de candidați."
+
 msgid "trials_grid_header"
-msgstr "Teste/liste de candidați"
+msgstr "Studii/liste de candidați"
+
+msgid "trials_grid_empty_message"
+msgstr "niciun studiu/nicio listă de candidați corespunzătoare"
 
 msgid "open_inquiries_btn_label"
-msgstr "Formular de inuiry deschis"
+msgstr "Deschide chestionarul"
 
 msgid "signup_btn_label"
-msgstr "Inscrie-te"
+msgstr "Înscriere"
+
+
 
 msgid "inquiries_grid_header"
-msgstr "Formular de solicitare - %1"
+msgstr "Chestionar – %1"
 
 msgid "incomplete_dlg_title"
-msgstr "Formular de solicitare incomplet"
+msgstr "Chestionar incomplet"
 
 msgid "incomplete_dlg_prompt"
-msgstr "Vă rugăm să consultați toate paginile formularului de solicitare.<br/>Preferi să trimiți și să termini oricum?"
+msgstr "Parcurgeți toate paginile chestionarului.<br/>Doriți totuși să finalizați?"
 
 msgid "inquiries_pbar_template"
 msgstr "trimis: %d/%d"
 
 msgid "inquiryform_blank_btn_label"
-msgstr "Deschideți ca PDF"
+msgstr "Deschide ca PDF"
 
 msgid "inquiries_prev_btn_label"
-msgstr "Selectați încercare"
+msgstr "Selectează studiul"
 
 msgid "probandletter_btn_label"
-msgstr "Deschideți consimțământul de confidențialitate ca PDF"
+msgstr "Deschide consimțământul privind protecția datelor ca PDF"
 
 msgid "inquiryforms_btn_label"
-msgstr "Deschideți formularele de solicitare introduse în format PDF"
+msgstr "Deschide chestionarele completate ca PDF"
+
 
 msgid "404_title"
 msgstr "Pagina solicitată nu este disponibilă"
 
 msgid "404_description"
-msgstr "<p>Ne pare rău, pagina pe care ați solicitat-o nu poate fi găsită pe acest site. Poate ați făcut clic pe o adresă URL greșită sau învechită.</p><p>Puteți reveni la <a href=\"/\">pagina de destinație</a> a acestui site făcând clic pe logo-ul de sus.</p>"
+msgstr "<p>Ne pare rău, pagina solicitată nu a fost găsită pe acest site. Poate ați dat clic pe o adresă URL greșită sau învechită.</p><p>Puteți reveni la <a href=\"/\">pagina principală</a> a site-ului dând clic pe logo-ul din partea de sus.</p>"
+
 
 msgid "start_title"
 msgstr "Recrutare pentru studii clinice"
 
 msgid "start_description"
-msgstr "<p>Dezvoltarea de noi măsuri diagnostice sau terapeutice necesită studii clinice și participanți voluntari. Acest site oferă o imagine de ansamblu asupra încercărilor în desfășurare și a oportunității de participare.</p><p>Odată cu înregistrarea dvs. sunteți adăugat la baza de date centrală, permițându-ne să vă contactăm pentru a vă înscrie în final ca candidat în studiile în curs sau viitoare (atâta timp cât doriți).</p><p>Începeți procesul de înregistrare la unul dintre site-urile de încercare de mai jos.</p>"
+msgstr "<p>Dezvoltarea unor noi metode de diagnostic sau tratament necesită studii clinice și participanți voluntari. Acest site oferă o imagine de ansamblu asupra studiilor în desfășurare și posibilitatea de a participa.</p><p>Prin înregistrare sunteți inclus în baza de date centrală, astfel încât să vă putem contacta pentru a vă include în final drept candidat în studii actuale sau viitoare (atâta timp cât doriți).</p><p>Începeți înregistrarea la unul dintre centrele de studiu de mai jos.</p>"
+
 
 msgid "proband_title"
 msgstr "Date personale"
 
 msgid "proband_description"
-msgstr "<p>În primul pas, trimite-ne informațiile tale personale de bază: nume, sex și date de naștere.</p>"
+msgstr "<p>În primul pas, trimiteți-ne datele personale de bază: numele, sexul și data nașterii.</p>"
+
 
 msgid "contact_title"
-msgstr "Informații de contact"
+msgstr "Date de contact"
 
 msgid "contact_description"
-msgstr "<p>În al doilea pas, trimite-ne datele tale de contact: adresa poștală, numărul de telefon și adresa de e-mail.</p><p>Un agent poate intra în contact cu dvs. pentru a obține confirmarea dvs. explicită pentru stocarea datelor. În acest prim contact veți fi informat despre procedurile de înscriere la locul de încercare.</p><p>Informațiile dumneavoastră sunt supuse confidențialității datelor și pot fi vizualizate exclusiv de personalul site-ului.</p>"
+msgstr "<p>În al doilea pas, trimiteți-ne datele de contact: adresa poștală, numărul de telefon și adresa de e-mail.</p><p>Un colaborator vă poate contacta apoi pentru a obține confirmarea dumneavoastră expresă privind stocarea datelor. În cadrul acestui prim contact veți fi informat despre procedura de includere la centrul de studiu.</p><p>Datele dumneavoastră sunt protejate și pot fi văzute exclusiv de personalul centrului.</p>"
+
 
 msgid "trial_title"
-msgstr "Procese în curs"
+msgstr "Studii în desfășurare"
 
 msgid "trial_description"
-msgstr "<p>O prezentare generală a studiilor și a anchetelor în curs este prezentată în a treia etapă. Vă rugăm să răsfoiți lista pentru a vedea informații de bază privind criteriile candidaților, procedurile și rambursările pentru studiile individuale.</p><p>Vă puteți indica interesul de a participa la o anumită probă prin înscrierea sau deschiderea formularului de solicitare. Dacă preferați să finalizați acest lucru mai târziu sau într-o conversație directă, puteți sări peste acest lucru și să vă finalizați înregistrarea.</p>"
+msgstr "<p>În al treilea pas este prezentată o imagine de ansamblu asupra studiilor și chestionarelor în desfășurare. Parcurgeți lista pentru a vedea informațiile de bază despre criteriile pentru candidați, procedurile și compensațiile fiecărui studiu.</p><p>Vă puteți exprima interesul de a participa la un anumit studiu înscriindu-vă sau deschizând chestionarul acestuia. Dacă preferați să faceți acest lucru mai târziu sau într-o discuție directă, puteți sări peste acest pas și finaliza înregistrarea.</p>"
 
 msgid "inquiry_title"
-msgstr "Formular de solicitare - %1"
+msgstr "Chestionar – %1"
 
 msgid "inquiry_description"
-msgstr "<p>Formularul de solicitare este conceput pentru a-l completa în câteva minute și fără pregătiri. Deoarece informațiile pe care le furnizați aici vor fi folosite pentru a vă identifica ca candidat, vă rugăm să furnizați informații corecte și cuprinzătoare.</p>"
+msgstr "<p>Chestionarul poate fi completat în câteva minute și fără pregătire. Deoarece informațiile furnizate aici vor fi folosite pentru a vă evalua drept candidat, vă rugăm să oferiți informații corecte și complete.</p>"
+
 
 msgid "end_title"
-msgstr "Mulțumesc!"
+msgstr "Vă mulțumim!"
 
 msgid "end_description"
-msgstr "<p>Vă mulțumim pentru înregistrare. Vă vom contacta în curând și așteptăm cu nerăbdare să vă invităm pe site-ul de încercare în calitate de nou participant.</p><p>Puteți descărca documente PDF cu datele furnizate. Pentru a preveni ștergerea automată, vă rugăm să trimiteți consimțământul dvs. semnat de confidențialitate a datelor la biroul site-ului prin poștă sau e-mail până la %1.</p>"
+msgstr "<p>Vă mulțumim pentru înregistrare. Vă vom contacta în curând și așteptăm cu plăcere să vă primim la centrul de studiu ca nou participant.</p><p>Puteți descărca documente PDF cu datele furnizate. Confirmați stocarea datelor folosind linkul din e-mailul primit sau trimiteți consimțământul semnat privind protecția datelor la biroul centrului prin poștă sau e-mail până la %1.</p><p><b>Înregistrarea dumneavoastră este finalizată</b>, înregistrările multiple doar prelungesc unificarea datelor.</p>"
+
+msgid "end_listentry_description"
+msgstr "<p>Vă mulțumim pentru completarea chestionarelor.</p><p>Puteți descărca documente PDF cu datele furnizate.</p>"
 
 msgid "invalid time"
-msgstr "oră invalidă %1"
+msgstr "oră nevalidă %1"
 
 msgid "invalid hour"
-msgstr "oră invalidă %1"
+msgstr "oră nevalidă %1"
 
 msgid "invalid minute"
-msgstr "minut invalid %1"
+msgstr "minut nevalid %1"
 
 msgid "invalid second"
-msgstr "secundă invalidă %1"
+msgstr "secundă nevalidă %1"
 
 msgid "invalid date"
 msgstr "dată nevalidă %1"
 
 msgid "invalid month"
-msgstr "luna invalidă %1"
+msgstr "lună nevalidă %1"
 
 msgid "invalid year"
-msgstr "anul invalid %1"
+msgstr "an nevalid %1"
 
 msgid "invalid day"
-msgstr "zi invalidă %1"
-
+msgstr "zi nevalidă %1"
 
 msgid "file_upload_label"
-msgstr "Choose file"
+msgstr "Alege fișierul"
 
 msgid "file_clear_label"
-msgstr "Clear file"
+msgstr "Elimină fișierul"
 
 msgid "file_take_photo_label"
-msgstr "Capture photo"
+msgstr "Fă o fotografie"
 
 msgid "file_link_label"
 msgstr "%s (%s)"
 
 msgid "file_size_limit_exceeded"
-msgstr "file exceeds the size limit of %1"
+msgstr "fișierul depășește limita de dimensiune de %1"
 
 msgid "file_camera_label"
-msgstr "Camera"
+msgstr "Cameră"
 
 msgid "no_file_link_label"
-msgstr "<no file>"
+msgstr "<niciun fișier>"
 
 msgid "photo_cam_not_supported"
-msgstr "This browser does not support webcam access."
+msgstr "Acest browser nu acceptă accesul la camera web."
 
 msgid "photo_cam_insecure_context"
-msgstr "Webcam access requires a secure (HTTPS) connection."
+msgstr "Accesul la camera web necesită o conexiune securizată (HTTPS)."
 
 msgid "photo_cam_permission_denied"
-msgstr "Webcam access was denied. Please allow camera access for this site in the browser settings."
+msgstr "Accesul la camera web a fost refuzat. Permiteți accesul la cameră pentru acest site în setările browserului."
 
 msgid "photo_cam_no_device"
-msgstr "No webcam found."
+msgstr "Nu a fost găsită nicio cameră web."
 
 msgid "photo_cam_not_readable"
-msgstr "The webcam could not be started. It may be in use by another application or browser window."
+msgstr "Camera web nu a putut fi pornită. Este posibil să fie folosită de o altă aplicație sau fereastră de browser."
 
 msgid "photo_cam_not_ready"
-msgstr "The webcam is not ready yet."
+msgstr "Camera web nu este încă pregătită."
 
 msgid "photo_cam_error"
-msgstr "Webcam error: %1"
+msgstr "Eroare cameră web: %1"
 
 msgid "photo_cam_device_label"
-msgstr "Camera"
+msgstr "Cameră"

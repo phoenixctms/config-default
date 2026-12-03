@@ -17,28 +17,30 @@ msgid "lang"
 msgstr "sl"
 
 msgid "lang_label"
-msgstr "slovenski"
+msgstr "Slovenščina"
 
 msgid "page_title"
-msgstr "Kliničnih preskušanj"
+msgstr "Klinične raziskave"
 
 msgid "meta_description"
-msgstr "Iskani subjekti - prijavite se za tekoča klinična preskušanja zdaj."
+msgstr "Iščemo udeležence – prijavite se zdaj v klinične raziskave, ki potekajo."
 
 msgid "lead_label"
-msgstr "Zaposlovanje v kliničnem preskušanju"
+msgstr "Vključevanje v klinične raziskave"
 
 msgid "logo_label"
 msgstr "Moj CRO"
 
 msgid "copyright_label"
-msgstr "ｩ 2019 Moj CRO"
+msgstr "© 2026 Moj CRO"
 
 msgid "lanuage_menu_label"
 msgstr "Jezik"
 
 msgid "session_timer_pattern"
-msgstr "Vnos podatkov se konča na %M:%S"
+msgstr "Poteče čez %M:%S"
+#%H:
+#:%S"
 
 msgid "navigation_start_label"
 msgstr "Začetek"
@@ -50,13 +52,16 @@ msgid "navigation_contact_label"
 msgstr "Kontaktni podatki"
 
 msgid "navigation_trial_label"
-msgstr "Sojenje"
+msgstr "Raziskava"
 
 msgid "navigation_inquiry_label"
-msgstr "Obrazec za povpraševanje"
+msgstr "Vprašalnik"
 
 msgid "navigation_inquiry_trial_label"
-msgstr "Obrazec za povpraševanje - %1"
+msgstr "Vprašalnik – %1"
+
+#msgid "navigation_bankaccount_label"
+#msgstr "Bank Account"
 
 msgid "navigation_end_label"
 msgstr "Končano"
@@ -65,16 +70,16 @@ msgid "no_selection_label"
 msgstr "&nbsp;"
 
 msgid "wait_dlg_title"
-msgstr "Obravnavati..."
+msgstr "Obdelava..."
 
 msgid "required_label"
-msgstr "potrebno"
+msgstr "obvezno"
 
 msgid "system_time_label"
-msgstr "(sistemski čas - %1) "
+msgstr "(sistemski čas – %1)"
 
 msgid "input_time_label"
-msgstr "(uporabniški čas - %1) "
+msgstr "(uporabnikov čas – %1)"
 
 msgid "optional_label"
 msgstr "neobvezno"
@@ -85,65 +90,81 @@ msgstr "moški"
 msgid "female"
 msgstr "ženska"
 
+msgid "diverse"
+msgstr "drugo"
+
 msgid "mandatory_field_label"
 msgstr "obvezno polje"
+
+#msgid "reset_btn_label"
+#msgstr "Reset"
 
 msgid "save_next_btn_label"
 msgstr "Pošlji in naprej"
 
 msgid "save_done_btn_label"
-msgstr "Pošlji in dokončaj"
+msgstr "Pošlji in zaključi"
 
 msgid "done_btn_label"
-msgstr "Končaj"
+msgstr "Zaključi"
 
 msgid "yes_btn_label"
-msgstr "ja"
+msgstr "Da"
 
 msgid "no_btn_label"
-msgstr "št"
+msgstr "Ne"
 
 msgid "apply_calculated_value_btn_label"
 msgstr "Uporabi vrednost"
 
 msgid "sketch_toggle_region_tooltip"
-msgstr "risanje/počisti območja nastavljenih vrednosti izbire"
+msgstr "označi/počisti območja vrednosti izbire"
 
 msgid "sketch_draw_mode_tooltip"
-msgstr "izberite pero (rišite poteze) ali radirko (odstranite izbrane poteze)"
+msgstr "izberite pero (risanje potez) ali radirko (brisanje izbranih potez)"
 
 msgid "sketch_undo_tooltip"
-msgstr "razveljaviti"
+msgstr "razveljavi"
 
 msgid "sketch_redo_tooltip"
-msgstr "ponovi"
+msgstr "uveljavi znova"
 
 msgid "sketch_clear_tooltip"
-msgstr "počistite vse poteze"
+msgstr "izbriši vse poteze"
+
+#sketch_color_picker_tooltip=select pen color
 
 msgid "sketch_pen_width_0_tooltip"
-msgstr "širina peresa 12"
+msgstr "debelina peresa 12"
 
 msgid "sketch_pen_width_1_tooltip"
-msgstr "širina peresa 6"
+msgstr "debelina peresa 6"
 
 msgid "sketch_pen_width_2_tooltip"
-msgstr "širina peresa 3"
+msgstr "debelina peresa 3"
 
 msgid "sketch_pen_width_3_tooltip"
-msgstr "širina peresa 0,8"
+msgstr "debelina peresa 0,8"
 
 msgid "sketch_pen_opacity_0_tooltip"
-msgstr "motnost peresa 100%"
+msgstr "prekrivnost peresa 100%"
 
 msgid "sketch_pen_opacity_1_tooltip"
-msgstr "motnost peresa 60%"
+msgstr "prekrivnost peresa 60%"
 
 msgid "sketch_pen_opacity_2_tooltip"
-msgstr "motnost peresa 30%"
+msgstr "prekrivnost peresa 30%"
 
 msgid "finish_btn_label"
-msgstr "Prenehati"
+msgstr "Zaključi"
+
+
+
+#msgid "hour_text"
+#msgstr "Hour"
+
+#msgid "minute_text"
+#msgstr "Minute"
 
 msgid "error_summary"
 msgstr "Napaka:"
@@ -155,46 +176,53 @@ msgid "error_no_contact_created"
 msgstr "najprej shranite kontaktne podatke"
 
 msgid "error_no_trial_selected"
-msgstr "najprej izberite preizkus"
+msgstr "najprej izberite raziskavo"
 
 msgid "error_inquiries_na"
-msgstr "najprej izberite preizkus z obrazcem za povpraševanje"
+msgstr "izberite raziskavo z (aktivnim) vprašalnikom"
 
 msgid "error_trials_na"
-msgstr "najprej izberite poskusno mesto s poskusi"
+msgstr "najprej izberite center z raziskavami"
 
 msgid "error_proband_create_rate_limit"
-msgstr "zadeva je bila nedavno ustvarjena s tem računalnikom, počakajte, preden poskusite znova"
+msgstr "s tega računalnika je bil pred kratkim prijavljen udeleženec, pred ponovnim poskusom počakajte"
 
 msgid "error_no_contact_details"
-msgstr "navedite e-poštni naslov ali telefonsko številko"
+msgstr "vnesite telefonsko številko"
 
 msgid "error_proband_not_agreed"
-msgstr "za nadaljevanje je potrebno izrecno soglasje"
+msgstr "za nadaljevanje je potrebna izrecna privolitev"
+
+msgid "error_invalid_listentry"
+msgstr "neveljaven vnos na seznamu udeležencev %1"
+
+msgid "error_listentry_unknown_site"
+msgstr "neveljaven center %1"
 
 msgid "trial_sites_header"
-msgstr "Poskusna mesta"
+msgstr "Raziskovalni centri"
 
 msgid "select_site_btn_label"
-msgstr "Registracija"
+msgstr "Prijava"
+
 
 msgid "express_consent_panel_title"
-msgstr "Izrecno soglasje"
+msgstr "Izrecna privolitev"
 
 msgid "proband_agreed_label"
-msgstr "Strinjam se s shranjevanjem mojih podatkov."
+msgstr "Strinjam se s shranjevanjem svojih podatkov."
 
 msgid "proband_agreed_tooltip"
-msgstr "Podajte izrecno soglasje."
+msgstr "Podajte izrecno privolitev."
 
 msgid "proband_panel_title"
-msgstr "Osebne informacije"
+msgstr "Osebni podatki"
 
 msgid "proband_prefixed_titles_label"
-msgstr "Naslovi s predpono:"
+msgstr "Nazivi pred imenom:"
 
 msgid "proband_prefixed_titles_tooltip"
-msgstr "Po želji določite naslove s predpono."
+msgstr "Po želji navedite nazive pred imenom."
 
 msgid "proband_first_name_label"
 msgstr "Ime:"
@@ -204,18 +232,18 @@ msgstr "Ime je obvezno."
 
 msgid "proband_last_name_label"
 msgstr "Priimek:"
-
+   
 msgid "proband_last_name_tooltip"
 msgstr "Priimek je obvezen."
 
 msgid "proband_postpositioned_titles_label"
-msgstr "Postpozicionirani naslovi:"
+msgstr "Nazivi za imenom:"
 
 msgid "proband_postpositioned_titles_tooltip"
-msgstr "Izbirno določite postpozicionirane naslove."
+msgstr "Po želji navedite nazive za imenom."
 
 msgid "proband_gender_label"
-msgstr "spol:"
+msgstr "Spol:"
 
 msgid "proband_gender_tooltip"
 msgstr "Spol je obvezen."
@@ -230,105 +258,117 @@ msgid "proband_citizenship_label"
 msgstr "Državljanstvo:"
 
 msgid "proband_citizenship_tooltip"
-msgstr "Državljanstvo lahko navedete po želji."
+msgstr "Državljanstvo lahko po želji navedete."
 
 msgid "proband_comment"
-msgstr "Registration via %1\n"
-"for trial site '%2'\n"
-"trial '%3'\n"
-"from IP address %4\n"
-"using browser '%5'\n"
-"coming from %6"
+msgstr "Prijava %1 prek %2\nza raziskovalni center '%3'\nraziskava '%4'\nz IP-naslova %5\nbrskalnik '%6'\nprihod s %7"
 
 msgid "address_panel_title"
 msgstr "Naslov"
 
 msgid "proband_address_country_name_label"
-msgstr "Ime države:"
-
-msgid "proband_address_country_name_tooltip"
-msgstr "Del poštnega naslova z imenom države je obvezen."
-
-msgid "proband_address_province_label"
 msgstr "Država:"
 
+msgid "proband_address_country_name_tooltip"
+msgstr "Država je obvezen del poštnega naslova."
+
+msgid "proband_address_province_label"
+msgstr "Pokrajina:"
+
 msgid "proband_address_province_tooltip"
-msgstr "Del poštnega naslova z državo/provinco je obvezen."
+msgstr "Pokrajina/regija je obvezen del poštnega naslova."
 
 msgid "proband_address_zip_code_label"
 msgstr "Poštna številka:"
 
 msgid "proband_address_zip_code_tooltip"
-msgstr "Del poštnega naslova z poštno številko je obvezen."
+msgstr "Poštna številka je obvezen del poštnega naslova."
 
 msgid "proband_address_city_name_label"
-msgstr "Ime mesta:"
+msgstr "Kraj:"
 
 msgid "proband_address_city_name_tooltip"
-msgstr "Del poštnega naslova z imenom mesta je obvezen."
+msgstr "Kraj je obvezen del poštnega naslova."
 
 msgid "proband_address_street_name_label"
-msgstr "Ime ulice:"
+msgstr "Ulica:"
 
 msgid "proband_address_street_name_tooltip"
-msgstr "Del poštnega naslova z imenom ulice je obvezen."
+msgstr "Ulica je obvezen del poštnega naslova."
 
 msgid "proband_address_house_number_label"
 msgstr "Hišna številka:"
 
 msgid "proband_address_house_number_tooltip"
-msgstr "Del poštnega naslova s hišno številko je obvezen."
+msgstr "Hišna številka je obvezen del poštnega naslova."
 
 msgid "proband_address_entrance_label"
 msgstr "Vhod:"
 
 msgid "proband_address_entrance_tooltip"
-msgstr "Vhodni (stopniščni, blok, trakt) del poštnega naslova ni obvezen."
+msgstr "Vhod (stopnišče, blok, krilo) je neobvezen del poštnega naslova."
 
 msgid "proband_address_door_number_label"
-msgstr "Apartma:"
+msgstr "Stanovanje:"
 
 msgid "proband_address_door_number_tooltip"
-msgstr "Del poštnega naslova s številko stanovanja ni obvezen."
+msgstr "Številka stanovanja je neobvezen del poštnega naslova."
 
 msgid "contact_details_panel_title"
 msgstr "Telefon in e-poštni naslov"
 
 msgid "proband_phone_label"
-msgstr "telefon:"
+msgstr "Telefon:"
 
 msgid "proband_phone_tooltip"
-msgstr "Oblika telefonske številke, kot je »0699 1234567« ali »0316 38573000«."
+msgstr "Oblika telefonske številke npr. '0699 1234567' ali '0316 38573000'."
+
+msgid "proband_phone_notify_label"
+msgstr "obveščaj"
 
 msgid "proband_email_label"
-msgstr "E-naslov:"
+msgstr "E-pošta:"
 
 msgid "proband_email_tooltip"
-msgstr "Oblika e-poštnega naslova, kot je \"max.mustermann@phoenixctms.org\"."
+msgstr "Oblika e-poštnega naslova npr. 'max.mustermann@phoenixctms.org'."
 
 msgid "proband_email_notify_label"
-msgstr "obvestiti"
+msgstr "obveščaj"
 
 msgid "proband_email_notify_tooltip"
 msgstr "Dovoli pošiljanje e-pošte."
 
+msgid "proband_phone_notify_tooltip"
+msgstr "Dovoli pošiljanje SMS-sporočil."
+
+msgid "trial_search_label"
+msgstr "Iskanje raziskav:"
+
+msgid "trials_search_tooltip"
+msgstr "Iskanje po opisih raziskav/seznamov kandidatov."
+
 msgid "trials_grid_header"
-msgstr "Poskusi/seznami kandidatov"
+msgstr "Raziskave/seznami kandidatov"
+
+msgid "trials_grid_empty_message"
+msgstr "ni ustreznih raziskav/seznamov kandidatov"
 
 msgid "open_inquiries_btn_label"
-msgstr "Odprite inuiry obrazec"
+msgstr "Odpri vprašalnik"
 
 msgid "signup_btn_label"
-msgstr "Prijava"
+msgstr "Prijavi se"
+
+
 
 msgid "inquiries_grid_header"
-msgstr "Obrazec za povpraševanje - %1"
+msgstr "Vprašalnik – %1"
 
 msgid "incomplete_dlg_title"
-msgstr "Obrazec za povpraševanje nepopoln"
+msgstr "Vprašalnik ni izpolnjen v celoti"
 
 msgid "incomplete_dlg_prompt"
-msgstr "Prosimo, da si ogledate vse strani obrazca za povpraševanje.<br/>Ali vseeno raje pošljete in dokončate?"
+msgstr "Oglejte si vse strani vprašalnika.<br/>Ali želite kljub temu zaključiti?"
 
 msgid "inquiries_pbar_template"
 msgstr "poslano: %d/%d"
@@ -337,55 +377,64 @@ msgid "inquiryform_blank_btn_label"
 msgstr "Odpri kot PDF"
 
 msgid "inquiries_prev_btn_label"
-msgstr "Izberite preizkus"
+msgstr "Izberi raziskavo"
 
 msgid "probandletter_btn_label"
-msgstr "Odpri soglasje o zasebnosti kot PDF"
+msgstr "Odpri privolitev v obdelavo podatkov kot PDF"
 
 msgid "inquiryforms_btn_label"
-msgstr "Odprite vnesene obrazce za povpraševanje kot PDF"
+msgstr "Odpri izpolnjene vprašalnike kot PDF"
+
 
 msgid "404_title"
 msgstr "Zahtevana stran ni na voljo"
 
 msgid "404_description"
-msgstr "<p>Strani, ki ste jo zahtevali, žal ni mogoče najti na tem mestu. Morda ste kliknili napačen ali zastarel URL.</p><p>Lahko preklopite nazaj na <a href=\"/\">ciljno stran</a> tega mesta, tako da kliknete logotip na vrhu.</p>"
+msgstr "<p>Žal zahtevane strani na tem spletnem mestu ni mogoče najti. Morda ste kliknili napačen ali zastarel URL.</p><p>Na <a href=\"/\">začetno stran</a> se lahko vrnete s klikom na logotip na vrhu.</p>"
+
 
 msgid "start_title"
-msgstr "Zaposlovanje v kliničnem preskušanju"
+msgstr "Vključevanje v klinične raziskave"
 
 msgid "start_description"
-msgstr "<p>Razvoj novih diagnostičnih ali terapevtskih ukrepov zahteva klinična preskušanja in prostovoljne udeležence. To spletno mesto ponuja pregled tekočih poskusov in možnost sodelovanja.</p><p>Z vašo registracijo ste dodani v osrednjo zbirko podatkov, kar nam omogoča, da stopimo v stik z vami, da vas končno vključimo kot kandidata v tekoče ali prihodnje preizkuse (če tako želite).</p><p>Začnite postopek registracije na enem od spodnjih preskusnih mest.</p>"
+msgstr "<p>Razvoj novih diagnostičnih ali terapevtskih postopkov zahteva klinične raziskave in prostovoljne udeležence. To spletno mesto ponuja pregled raziskav, ki potekajo, in možnost sodelovanja.</p><p>S prijavo ste vključeni v osrednjo zbirko podatkov, tako da vas lahko kontaktiramo in vas na koncu vključimo kot kandidata v tekoče ali prihodnje raziskave (dokler to želite).</p><p>Prijavo začnite v enem od spodnjih raziskovalnih centrov.</p>"
+
 
 msgid "proband_title"
 msgstr "Osebni podatki"
 
 msgid "proband_description"
-msgstr "<p>V prvem koraku nam pošljite svoje osnovne osebne podatke: ime, spol in podatke o rojstvu.</p>"
+msgstr "<p>V prvem koraku nam pošljite osnovne osebne podatke: ime, spol in datum rojstva.</p>"
+
 
 msgid "contact_title"
 msgstr "Kontaktni podatki"
 
 msgid "contact_description"
-msgstr "<p>V drugem koraku nam pošljite svoje kontaktne podatke: poštni naslov, telefonsko številko in elektronski naslov.</p><p>Agent lahko nato stopi v stik z vami, da dobi vašo izrecno potrditev za shranjevanje vaših podatkov. V tem prvem stiku boste obveščeni o postopkih vpisa na poskusnem mestu.</p><p>Vaši podatki so predmet zasebnosti podatkov in si jih lahko ogleda izključno osebje spletnega mesta.</p>"
+msgstr "<p>V drugem koraku nam pošljite kontaktne podatke: poštni naslov, telefonsko številko in e-poštni naslov.</p><p>Naš sodelavec se lahko nato obrne na vas, da pridobi vašo izrecno privolitev za shranjevanje podatkov. Pri tem prvem stiku boste prejeli informacije o postopku vključitve v raziskovalnem centru.</p><p>Vaši podatki so varovani in jih lahko vidijo izključno zaposleni v centru.</p>"
+
 
 msgid "trial_title"
-msgstr "Preizkusi v teku"
+msgstr "Raziskave, ki potekajo"
 
 msgid "trial_description"
-msgstr "<p>V tretjem koraku je predstavljen pregled tekočih študij in poizvedb. Prebrskajte seznam in si oglejte osnovne informacije o kriterijih kandidatov, postopkih in povračilih stroškov posameznih poskusov.</p><p>Svoje zanimanje za sodelovanje v določenem preizkusu lahko izrazite tako, da se prijavite ali odprete obrazec za povpraševanje. Če želite to dokončati pozneje ali v neposrednem pogovoru, lahko to preskočite in dokončate registracijo.</p>"
+msgstr "<p>V tretjem koraku je prikazan pregled raziskav in vprašalnikov, ki potekajo. Preglejte seznam in si oglejte osnovne informacije o merilih za kandidate, postopkih in povračilih posameznih raziskav.</p><p>Zanimanje za sodelovanje v določeni raziskavi lahko izrazite s prijavo ali z odprtjem njenega vprašalnika. Če želite to storiti pozneje ali v neposrednem pogovoru, lahko ta korak preskočite in prijavo zaključite.</p>"
 
 msgid "inquiry_title"
-msgstr "Obrazec za povpraševanje - %1"
+msgstr "Vprašalnik – %1"
 
 msgid "inquiry_description"
-msgstr "<p>Obrazec za povpraševanje je zasnovan tako, da ga izpolnite v nekaj minutah in brez priprav. Ker bodo podatki, ki jih navedete tukaj, uporabljeni za identifikacijo vas kot kandidata, prosimo, da podate pravilne in izčrpne podatke.</p>"
+msgstr "<p>Vprašalnik lahko izpolnite v nekaj minutah in brez priprave. Ker bodo tu navedeni podatki uporabljeni za presojo, ali ste lahko kandidat, vas prosimo za pravilne in popolne podatke.</p>"
+
 
 msgid "end_title"
-msgstr "Hvala vam!"
+msgstr "Hvala!"
 
 msgid "end_description"
-msgstr "<p>Hvala za registracijo. Kmalu vas bomo kontaktirali in vas z veseljem povabili na preizkusno mesto kot novega udeleženca.</p><p>Lahko prenesete dokumente PDF s svojimi podatki. Če želite preprečiti samodejni izbris, pošljite podpisano soglasje za zasebnost podatkov uradu spletnega mesta po pošti ali e-pošti do %1.</p>"
+msgstr "<p>Hvala za prijavo. Kmalu se vam bomo oglasili in vas z veseljem povabili v raziskovalni center kot novega udeleženca.</p><p>Prenesete lahko dokumente PDF z navedenimi podatki. Shranjevanje svojih podatkov potrdite prek povezave v prejetem e-sporočilu ali pošljite podpisano privolitev v obdelavo podatkov pisarni centra po pošti ali e-pošti do %1.</p><p><b>Vaša prijava je zaključena</b>, večkratne prijave le podaljšajo združevanje podatkov.</p>"
+
+msgid "end_listentry_description"
+msgstr "<p>Hvala, ker ste izpolnili vprašalnike.</p><p>Prenesete lahko dokumente PDF z navedenimi podatki.</p>"
 
 msgid "invalid time"
 msgstr "neveljaven čas %1"
@@ -411,48 +460,47 @@ msgstr "neveljavno leto %1"
 msgid "invalid day"
 msgstr "neveljaven dan %1"
 
-
 msgid "file_upload_label"
-msgstr "Choose file"
+msgstr "Izberi datoteko"
 
 msgid "file_clear_label"
-msgstr "Clear file"
+msgstr "Odstrani datoteko"
 
 msgid "file_take_photo_label"
-msgstr "Capture photo"
+msgstr "Fotografiraj"
 
 msgid "file_link_label"
 msgstr "%s (%s)"
 
 msgid "file_size_limit_exceeded"
-msgstr "file exceeds the size limit of %1"
+msgstr "datoteka presega omejitev velikosti %1"
 
 msgid "file_camera_label"
-msgstr "Camera"
+msgstr "Kamera"
 
 msgid "no_file_link_label"
-msgstr "<no file>"
+msgstr "<ni datoteke>"
 
 msgid "photo_cam_not_supported"
-msgstr "This browser does not support webcam access."
+msgstr "Ta brskalnik ne podpira dostopa do spletne kamere."
 
 msgid "photo_cam_insecure_context"
-msgstr "Webcam access requires a secure (HTTPS) connection."
+msgstr "Dostop do spletne kamere zahteva varno povezavo (HTTPS)."
 
 msgid "photo_cam_permission_denied"
-msgstr "Webcam access was denied. Please allow camera access for this site in the browser settings."
+msgstr "Dostop do spletne kamere je bil zavrnjen. V nastavitvah brskalnika dovolite dostop do kamere za to spletno mesto."
 
 msgid "photo_cam_no_device"
-msgstr "No webcam found."
+msgstr "Spletne kamere ni bilo mogoče najti."
 
 msgid "photo_cam_not_readable"
-msgstr "The webcam could not be started. It may be in use by another application or browser window."
+msgstr "Spletne kamere ni bilo mogoče zagnati. Morda jo uporablja drug program ali drugo okno brskalnika."
 
 msgid "photo_cam_not_ready"
-msgstr "The webcam is not ready yet."
+msgstr "Spletna kamera še ni pripravljena."
 
 msgid "photo_cam_error"
-msgstr "Webcam error: %1"
+msgstr "Napaka spletne kamere: %1"
 
 msgid "photo_cam_device_label"
-msgstr "Camera"
+msgstr "Kamera"

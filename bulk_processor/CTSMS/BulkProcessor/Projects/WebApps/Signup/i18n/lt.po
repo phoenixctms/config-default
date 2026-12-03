@@ -1,0 +1,496 @@
+msgid ""
+msgstr ""
+"Language: lt_LT\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "lang"
+msgstr "lt"
+
+msgid "lang_label"
+msgstr "Lietuvių"
+
+msgid "page_title"
+msgstr "Klinikiniai tyrimai"
+
+msgid "meta_description"
+msgstr "Ieškome dalyvių – užsiregistruokite vykstantiems klinikiniams tyrimams dabar."
+
+msgid "lead_label"
+msgstr "Dalyvių atranka į klinikinius tyrimus"
+
+msgid "logo_label"
+msgstr "Mano CRO"
+
+msgid "copyright_label"
+msgstr "© 2026 Mano CRO"
+
+msgid "lanuage_menu_label"
+msgstr "Kalba"
+
+msgid "session_timer_pattern"
+msgstr "Baigsis po %M:%S"
+#%H:
+#:%S"
+
+msgid "navigation_start_label"
+msgstr "Pradžia"
+
+msgid "navigation_proband_label"
+msgstr "Asmuo"
+
+msgid "navigation_contact_label"
+msgstr "Kontaktiniai duomenys"
+
+msgid "navigation_trial_label"
+msgstr "Tyrimas"
+
+msgid "navigation_inquiry_label"
+msgstr "Klausimynas"
+
+msgid "navigation_inquiry_trial_label"
+msgstr "Klausimynas – %1"
+
+#msgid "navigation_bankaccount_label"
+#msgstr "Bank Account"
+
+msgid "navigation_end_label"
+msgstr "Baigta"
+
+msgid "no_selection_label"
+msgstr "&nbsp;"
+
+msgid "wait_dlg_title"
+msgstr "Apdorojama..."
+
+msgid "required_label"
+msgstr "privaloma"
+
+msgid "system_time_label"
+msgstr "(sistemos laikas – %1)"
+
+msgid "input_time_label"
+msgstr "(naudotojo laikas – %1)"
+
+msgid "optional_label"
+msgstr "neprivaloma"
+
+msgid "male"
+msgstr "vyras"
+
+msgid "female"
+msgstr "moteris"
+
+msgid "diverse"
+msgstr "kita"
+
+msgid "mandatory_field_label"
+msgstr "privalomas laukas"
+
+#msgid "reset_btn_label"
+#msgstr "Reset"
+
+msgid "save_next_btn_label"
+msgstr "Siųsti ir toliau"
+
+msgid "save_done_btn_label"
+msgstr "Siųsti ir baigti"
+
+msgid "done_btn_label"
+msgstr "Baigti"
+
+msgid "yes_btn_label"
+msgstr "Taip"
+
+msgid "no_btn_label"
+msgstr "Ne"
+
+msgid "apply_calculated_value_btn_label"
+msgstr "Taikyti reikšmę"
+
+msgid "sketch_toggle_region_tooltip"
+msgstr "pažymėti/išvalyti pasirinkimo reikšmių sritis"
+
+msgid "sketch_draw_mode_tooltip"
+msgstr "pasirinkite rašiklį (brėžti linijas) arba trintuką (ištrinti pasirinktas linijas)"
+
+msgid "sketch_undo_tooltip"
+msgstr "anuliuoti"
+
+msgid "sketch_redo_tooltip"
+msgstr "grąžinti"
+
+msgid "sketch_clear_tooltip"
+msgstr "ištrinti visas linijas"
+
+#sketch_color_picker_tooltip=select pen color
+
+msgid "sketch_pen_width_0_tooltip"
+msgstr "rašiklio storis 12"
+
+msgid "sketch_pen_width_1_tooltip"
+msgstr "rašiklio storis 6"
+
+msgid "sketch_pen_width_2_tooltip"
+msgstr "rašiklio storis 3"
+
+msgid "sketch_pen_width_3_tooltip"
+msgstr "rašiklio storis 0,8"
+
+msgid "sketch_pen_opacity_0_tooltip"
+msgstr "rašiklio neskaidrumas 100%"
+
+msgid "sketch_pen_opacity_1_tooltip"
+msgstr "rašiklio neskaidrumas 60%"
+
+msgid "sketch_pen_opacity_2_tooltip"
+msgstr "rašiklio neskaidrumas 30%"
+
+msgid "finish_btn_label"
+msgstr "Baigti"
+
+
+
+#msgid "hour_text"
+#msgstr "Hour"
+
+#msgid "minute_text"
+#msgstr "Minute"
+
+msgid "error_summary"
+msgstr "Klaida:"
+
+msgid "error_no_proband_created"
+msgstr "pirmiausia išsaugokite asmens duomenis"
+
+msgid "error_no_contact_created"
+msgstr "pirmiausia išsaugokite kontaktinius duomenis"
+
+msgid "error_no_trial_selected"
+msgstr "pirmiausia pasirinkite tyrimą"
+
+msgid "error_inquiries_na"
+msgstr "pasirinkite tyrimą su (aktyviu) klausimynu"
+
+msgid "error_trials_na"
+msgstr "pirmiausia pasirinkite tyrimų centrą, kuriame vyksta tyrimai"
+
+msgid "error_proband_create_rate_limit"
+msgstr "iš šio kompiuterio neseniai buvo užregistruotas dalyvis, prieš bandydami dar kartą palaukite"
+
+msgid "error_no_contact_details"
+msgstr "nurodykite telefono numerį"
+
+msgid "error_proband_not_agreed"
+msgstr "norint tęsti, būtinas aiškus sutikimas"
+
+msgid "error_invalid_listentry"
+msgstr "netinkamas dalyvių sąrašo įrašas %1"
+
+msgid "error_listentry_unknown_site"
+msgstr "netinkamas centras %1"
+
+msgid "trial_sites_header"
+msgstr "Tyrimų centrai"
+
+msgid "select_site_btn_label"
+msgstr "Registracija"
+
+
+msgid "express_consent_panel_title"
+msgstr "Aiškus sutikimas"
+
+msgid "proband_agreed_label"
+msgstr "Sutinku, kad mano duomenys būtų saugomi."
+
+msgid "proband_agreed_tooltip"
+msgstr "Duokite aiškų sutikimą."
+
+msgid "proband_panel_title"
+msgstr "Asmens duomenys"
+
+msgid "proband_prefixed_titles_label"
+msgstr "Titulai prieš vardą:"
+
+msgid "proband_prefixed_titles_tooltip"
+msgstr "Pasirinktinai nurodykite titulus prieš vardą."
+
+msgid "proband_first_name_label"
+msgstr "Vardas:"
+
+msgid "proband_first_name_tooltip"
+msgstr "Vardas yra privalomas."
+
+msgid "proband_last_name_label"
+msgstr "Pavardė:"
+   
+msgid "proband_last_name_tooltip"
+msgstr "Pavardė yra privaloma."
+
+msgid "proband_postpositioned_titles_label"
+msgstr "Titulai po pavardės:"
+
+msgid "proband_postpositioned_titles_tooltip"
+msgstr "Pasirinktinai nurodykite titulus po pavardės."
+
+msgid "proband_gender_label"
+msgstr "Lytis:"
+
+msgid "proband_gender_tooltip"
+msgstr "Lytis yra privaloma."
+
+msgid "proband_dob_label"
+msgstr "Gimimo data:"
+
+msgid "proband_dob_tooltip"
+msgstr "Gimimo data yra privaloma (%1)."
+
+msgid "proband_citizenship_label"
+msgstr "Pilietybė:"
+
+msgid "proband_citizenship_tooltip"
+msgstr "Pilietybę galima nurodyti pasirinktinai."
+
+msgid "proband_comment"
+msgstr "Registracija %1 per %2\ntyrimų centrui '%3'\ntyrimas '%4'\niš IP adreso %5\nnaršyklė '%6'\niš %7"
+
+msgid "address_panel_title"
+msgstr "Adresas"
+
+msgid "proband_address_country_name_label"
+msgstr "Šalis:"
+
+msgid "proband_address_country_name_tooltip"
+msgstr "Šalis yra privaloma pašto adreso dalis."
+
+msgid "proband_address_province_label"
+msgstr "Apskritis:"
+
+msgid "proband_address_province_tooltip"
+msgstr "Apskritis/regionas yra privaloma pašto adreso dalis."
+
+msgid "proband_address_zip_code_label"
+msgstr "Pašto kodas:"
+
+msgid "proband_address_zip_code_tooltip"
+msgstr "Pašto kodas yra privaloma pašto adreso dalis."
+
+msgid "proband_address_city_name_label"
+msgstr "Miestas:"
+
+msgid "proband_address_city_name_tooltip"
+msgstr "Miestas yra privaloma pašto adreso dalis."
+
+msgid "proband_address_street_name_label"
+msgstr "Gatvė:"
+
+msgid "proband_address_street_name_tooltip"
+msgstr "Gatvė yra privaloma pašto adreso dalis."
+
+msgid "proband_address_house_number_label"
+msgstr "Namo numeris:"
+
+msgid "proband_address_house_number_tooltip"
+msgstr "Namo numeris yra privaloma pašto adreso dalis."
+
+msgid "proband_address_entrance_label"
+msgstr "Įėjimas:"
+
+msgid "proband_address_entrance_tooltip"
+msgstr "Įėjimas (laiptinė, korpusas, sparnas) yra neprivaloma pašto adreso dalis."
+
+msgid "proband_address_door_number_label"
+msgstr "Butas:"
+
+msgid "proband_address_door_number_tooltip"
+msgstr "Buto numeris yra neprivaloma pašto adreso dalis."
+
+msgid "contact_details_panel_title"
+msgstr "Telefonas ir el. pašto adresas"
+
+msgid "proband_phone_label"
+msgstr "Telefonas:"
+
+msgid "proband_phone_tooltip"
+msgstr "Telefono numerio formatas, pvz., '0699 1234567' arba '0316 38573000'."
+
+msgid "proband_phone_notify_label"
+msgstr "pranešti"
+
+msgid "proband_email_label"
+msgstr "El. paštas:"
+
+msgid "proband_email_tooltip"
+msgstr "El. pašto adreso formatas, pvz., 'max.mustermann@phoenixctms.org'."
+
+msgid "proband_email_notify_label"
+msgstr "pranešti"
+
+msgid "proband_email_notify_tooltip"
+msgstr "Leisti siųsti jums el. laiškus."
+
+msgid "proband_phone_notify_tooltip"
+msgstr "Leisti siųsti jums SMS."
+
+msgid "trial_search_label"
+msgstr "Ieškoti tyrimų:"
+
+msgid "trials_search_tooltip"
+msgstr "Ieškoti tyrimų/kandidatų sąrašų aprašymuose."
+
+msgid "trials_grid_header"
+msgstr "Tyrimai/kandidatų sąrašai"
+
+msgid "trials_grid_empty_message"
+msgstr "atitinkančių tyrimų/kandidatų sąrašų nėra"
+
+msgid "open_inquiries_btn_label"
+msgstr "Atidaryti klausimyną"
+
+msgid "signup_btn_label"
+msgstr "Užsiregistruoti"
+
+
+
+msgid "inquiries_grid_header"
+msgstr "Klausimynas – %1"
+
+msgid "incomplete_dlg_title"
+msgstr "Klausimynas neužpildytas"
+
+msgid "incomplete_dlg_prompt"
+msgstr "Peržiūrėkite visus klausimyno puslapius.<br/>Ar vis tiek norite baigti?"
+
+msgid "inquiries_pbar_template"
+msgstr "išsiųsta: %d/%d"
+
+msgid "inquiryform_blank_btn_label"
+msgstr "Atidaryti kaip PDF"
+
+msgid "inquiries_prev_btn_label"
+msgstr "Pasirinkti tyrimą"
+
+msgid "probandletter_btn_label"
+msgstr "Atidaryti sutikimą dėl duomenų tvarkymo kaip PDF"
+
+msgid "inquiryforms_btn_label"
+msgstr "Atidaryti užpildytus klausimynus kaip PDF"
+
+
+msgid "404_title"
+msgstr "Prašomas puslapis nepasiekiamas"
+
+msgid "404_description"
+msgstr "<p>Deja, prašomo puslapio šioje svetainėje rasti nepavyko. Galbūt spustelėjote neteisingą ar pasenusią nuorodą.</p><p>Spustelėję logotipą viršuje galite grįžti į šios svetainės <a href=\"/\">pradinį puslapį</a>.</p>"
+
+
+msgid "start_title"
+msgstr "Dalyvių atranka į klinikinius tyrimus"
+
+msgid "start_description"
+msgstr "<p>Naujiems diagnostikos ir gydymo metodams kurti reikia klinikinių tyrimų ir savanorių dalyvių. Šioje svetainėje pateikiama vykstančių tyrimų apžvalga ir galimybė juose dalyvauti.</p><p>Užsiregistravę būsite įtraukti į centrinę duomenų bazę, kad galėtume su jumis susisiekti ir įtraukti jus kaip kandidatą į vykstančius ar būsimus tyrimus (tol, kol to norėsite).</p><p>Pradėkite registraciją viename iš toliau nurodytų tyrimų centrų.</p>"
+
+
+msgid "proband_title"
+msgstr "Asmens duomenys"
+
+msgid "proband_description"
+msgstr "<p>Pirmajame žingsnyje atsiųskite mums pagrindinius asmens duomenis: vardą, pavardę, lytį ir gimimo datą.</p>"
+
+
+msgid "contact_title"
+msgstr "Kontaktiniai duomenys"
+
+msgid "contact_description"
+msgstr "<p>Antrajame žingsnyje atsiųskite mums savo kontaktinius duomenis: pašto adresą, telefono numerį ir el. pašto adresą.</p><p>Tada mūsų darbuotojas gali su jumis susisiekti, kad gautų jūsų aiškų sutikimą saugoti duomenis. Pirmojo kontakto metu būsite informuoti apie įtraukimo į tyrimą tvarką tyrimų centre.</p><p>Jūsų duomenys yra saugomi pagal duomenų apsaugos reikalavimus ir juos gali peržiūrėti tik centro darbuotojai.</p>"
+
+
+msgid "trial_title"
+msgstr "Vykstantys tyrimai"
+
+msgid "trial_description"
+msgstr "<p>Trečiajame žingsnyje pateikiama vykstančių tyrimų ir klausimynų apžvalga. Peržiūrėkite sąrašą ir susipažinkite su pagrindine informacija apie atskirų tyrimų kandidatų kriterijus, procedūras ir kompensacijas.</p><p>Norą dalyvauti konkrečiame tyrime galite išreikšti užsiregistruodami arba atidarydami jo klausimyną. Jei norite tai padaryti vėliau arba tiesioginio pokalbio metu, galite šį žingsnį praleisti ir baigti registraciją.</p>"
+
+msgid "inquiry_title"
+msgstr "Klausimynas – %1"
+
+msgid "inquiry_description"
+msgstr "<p>Klausimyną galima užpildyti per kelias minutes ir be pasiruošimo. Kadangi čia pateikta informacija bus naudojama nustatant, ar galite tapti kandidatu, pateikite teisingą ir išsamią informaciją.</p>"
+
+
+msgid "end_title"
+msgstr "Ačiū!"
+
+msgid "end_description"
+msgstr "<p>Dėkojame, kad užsiregistravote. Netrukus su jumis susisieksime ir mielai pakviesime jus į tyrimų centrą kaip naują dalyvį.</p><p>Galite atsisiųsti PDF dokumentus su pateiktais duomenimis. Patvirtinkite savo duomenų saugojimą paspaudę nuorodą gautame el. laiške arba atsiųskite pasirašytą sutikimą dėl duomenų tvarkymo centro biurui paštu ar el. paštu iki %1.</p><p><b>Jūsų registracija baigta</b>, pakartotinės registracijos tik prailgina duomenų sujungimą.</p>"
+
+msgid "end_listentry_description"
+msgstr "<p>Dėkojame, kad užpildėte klausimynus.</p><p>Galite atsisiųsti PDF dokumentus su pateiktais duomenimis.</p>"
+
+msgid "invalid time"
+msgstr "netinkamas laikas %1"
+
+msgid "invalid hour"
+msgstr "netinkama valanda %1"
+
+msgid "invalid minute"
+msgstr "netinkama minutė %1"
+
+msgid "invalid second"
+msgstr "netinkama sekundė %1"
+
+msgid "invalid date"
+msgstr "netinkama data %1"
+
+msgid "invalid month"
+msgstr "netinkamas mėnuo %1"
+
+msgid "invalid year"
+msgstr "netinkami metai %1"
+
+msgid "invalid day"
+msgstr "netinkama diena %1"
+
+msgid "file_upload_label"
+msgstr "Pasirinkti failą"
+
+msgid "file_clear_label"
+msgstr "Pašalinti failą"
+
+msgid "file_take_photo_label"
+msgstr "Fotografuoti"
+
+msgid "file_link_label"
+msgstr "%s (%s)"
+
+msgid "file_size_limit_exceeded"
+msgstr "failas viršija dydžio ribą %1"
+
+msgid "file_camera_label"
+msgstr "Kamera"
+
+msgid "no_file_link_label"
+msgstr "<failo nėra>"
+
+msgid "photo_cam_not_supported"
+msgstr "Ši naršyklė nepalaiko prieigos prie internetinės kameros."
+
+msgid "photo_cam_insecure_context"
+msgstr "Prieigai prie internetinės kameros reikalingas saugus (HTTPS) ryšys."
+
+msgid "photo_cam_permission_denied"
+msgstr "Prieiga prie internetinės kameros neleista. Naršyklės nustatymuose leiskite šiai svetainei naudotis kamera."
+
+msgid "photo_cam_no_device"
+msgstr "Internetinė kamera nerasta."
+
+msgid "photo_cam_not_readable"
+msgstr "Nepavyko paleisti internetinės kameros. Galbūt ją naudoja kita programa ar kitas naršyklės langas."
+
+msgid "photo_cam_not_ready"
+msgstr "Internetinė kamera dar neparengta."
+
+msgid "photo_cam_error"
+msgstr "Internetinės kameros klaida: %1"
+
+msgid "photo_cam_device_label"
+msgstr "Kamera"
