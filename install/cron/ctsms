@@ -28,6 +28,14 @@
 #run monthly jobs:
 22 0 1 * * ctsms nice /ctsms/dbtool.sh -rmj -asd cron >> /ctsms/dbtool.log 2>&1
 
+#notifications of the sites without prepare/send notifications site jobs (e.g. without a cron user); a site with
+#such a site job is skipped here:
+#prepare daily notifications:
+00 05 * * * ctsms nice /ctsms/dbtool.sh -pn >> /ctsms/dbtool.log 2>&1
+
+#send notifications via email:
+*/5 06-21 * * * ctsms nice /ctsms/dbtool.sh -sn -l 10 >> /ctsms/dbtool.log 2>&1
+
 #proband auto-delete: the site job "remove probands pending for auto-delete" (daily), created on the Jobs tab of a site where wanted
 
 #render stats:
