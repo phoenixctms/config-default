@@ -344,7 +344,7 @@ msgid "trials_grid_empty_message"
 msgstr "no matching Trials/Candidate lists"
 
 msgid "open_inquiries_btn_label"
-msgstr "Open inuiry form"
+msgstr "Open inquiry form"
 
 msgid "signup_btn_label"
 msgstr "Sign-up"
@@ -394,7 +394,7 @@ msgid "proband_title"
 msgstr "Personal Data"
 
 msgid "proband_description"
-msgstr "<p>In the first step, send us your basic personal information: name, sex and data of birth.</p>"
+msgstr "<p>In the first step, send us your basic personal information: name, sex and date of birth.</p>"
 
 
 msgid "contact_title"
@@ -408,7 +408,7 @@ msgid "trial_title"
 msgstr "Ongoing Trials"
 
 msgid "trial_description"
-msgstr "<p>An overview of ongoing studies and inquiries is presented in the third step. Please browse the list to see basic information regarding candidate criteria, procedures and reimbursements of individual trials.</p><p>You can indicate your interest in participating a particular trial by signing up or opening its inquiry form. If you prefer to complete this at a later time or in direkt conversation, you can may skip this and complete your registration.</p>"
+msgstr "<p>An overview of ongoing studies and inquiries is presented in the third step. Please browse the list to see basic information regarding candidate criteria, procedures and reimbursements of individual trials.</p><p>You can indicate your interest in participating in a particular trial by signing up or opening its inquiry form. If you prefer to complete this at a later time or in a direct conversation, you may skip this and complete your registration.</p>"
 
 msgid "inquiry_title"
 msgstr "Inquiry Form - %1"
@@ -424,7 +424,7 @@ msgid "end_description"
 msgstr "<p>Thank you for your registration. We will contact you soon and are looking forward to invite you to the trial site as a new participant.</p><p>You can download PDF documents with your provided data. Please confirm storing your data using the link in the received email, or submit your signed data privacy consent to the site office via mail or email until %1.</p><p><b>Your registration is complete</b>, multiple registrations will just take more time to merge data.</p>"
 
 msgid "end_listentry_description"
-msgstr "<p>Thank you for completing the questionaires.</p><p>You can download PDF documents with your provided data.</p>"
+msgstr "<p>Thank you for completing the questionnaires.</p><p>You can download PDF documents with your provided data.</p>"
 
 msgid "invalid time"
 msgstr "invalid time %1"

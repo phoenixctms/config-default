@@ -17,67 +17,72 @@ msgid "lang"
 msgstr "ar"
 
 msgid "lang_label"
-msgstr "عربي"
+msgstr "العربية"
 
 msgid "page_title"
 msgstr "التجارب السريرية"
 
 msgid "meta_description"
-msgstr "المواضيع المطلوبة - قم بالتسجيل للتجارب السريرية الجارية الآن."
+msgstr "مطلوب مشاركون – سجّل الآن في التجارب السريرية الجارية."
 
 msgid "lead_label"
-msgstr "توظيف التجارب السريرية"
+msgstr "استقطاب المشاركين في التجارب السريرية"
 
 msgid "logo_label"
-msgstr "بلدي CRO"
+msgstr "مؤسستي البحثية CRO"
 
 msgid "copyright_label"
-msgstr "ｩ 2019 بلدي CRO"
+msgstr "© 2026 مؤسستي البحثية CRO"
 
 msgid "lanuage_menu_label"
-msgstr "لغة"
+msgstr "اللغة"
 
 msgid "session_timer_pattern"
-msgstr "ينتهي إدخال البيانات بـ %M:%S"
+msgstr "تنتهي خلال %M:%S"
+#%H:
+#:%S"
 
 msgid "navigation_start_label"
-msgstr "يبدأ"
+msgstr "البداية"
 
 msgid "navigation_proband_label"
-msgstr "شخص"
+msgstr "البيانات الشخصية"
 
 msgid "navigation_contact_label"
-msgstr "بيانات المتصل"
+msgstr "بيانات الاتصال"
 
 msgid "navigation_trial_label"
-msgstr "محاكمة"
+msgstr "التجربة"
 
 msgid "navigation_inquiry_label"
-msgstr "نموذج الاستفسار"
+msgstr "الاستبيان"
 
 msgid "navigation_inquiry_trial_label"
-msgstr "نموذج الاستفسار - %1"
+msgstr "الاستبيان – %1"
+
+#msgid "navigation_bankaccount_label"
+#msgstr "Bank Account"
 
 msgid "navigation_end_label"
-msgstr "منتهي"
+msgstr "تم"
 
 msgid "no_selection_label"
 msgstr "&nbsp;"
 
 msgid "wait_dlg_title"
-msgstr "يعالج..."
+msgstr "جارٍ المعالجة..."
 
 msgid "required_label"
 msgstr "مطلوب"
 
 msgid "system_time_label"
-msgstr "(وقت النظام - %1) "
+msgstr "(وقت النظام – %1)"
 
 msgid "input_time_label"
-msgstr "(وقت المستخدم - %1) "
+msgstr "(وقت المستخدم – %1)"
 
 msgid "optional_label"
-msgstr "خياري"
+msgstr "اختياري"
 
 msgid "male"
 msgstr "ذكر"
@@ -85,17 +90,23 @@ msgstr "ذكر"
 msgid "female"
 msgstr "أنثى"
 
+msgid "diverse"
+msgstr "آخر"
+
 msgid "mandatory_field_label"
-msgstr "حقل الزامي"
+msgstr "حقل إلزامي"
+
+#msgid "reset_btn_label"
+#msgstr "Reset"
 
 msgid "save_next_btn_label"
-msgstr "إرسال والتالي"
+msgstr "إرسال ومتابعة"
 
 msgid "save_done_btn_label"
-msgstr "إرسال والانتهاء"
+msgstr "إرسال وإنهاء"
 
 msgid "done_btn_label"
-msgstr "ينهي"
+msgstr "إنهاء"
 
 msgid "yes_btn_label"
 msgstr "نعم"
@@ -107,31 +118,33 @@ msgid "apply_calculated_value_btn_label"
 msgstr "تطبيق القيمة"
 
 msgid "sketch_toggle_region_tooltip"
-msgstr "رسم/مسح تحديد مناطق القيمة"
+msgstr "تحديد/مسح مناطق قيم الاختيار"
 
 msgid "sketch_draw_mode_tooltip"
-msgstr "تحديد القلم (رسم الحدود) أو الممحاة (إزالة الحدود المنتقاة)"
+msgstr "اختر القلم (رسم خطوط) أو الممحاة (حذف الخطوط المختارة)"
 
 msgid "sketch_undo_tooltip"
-msgstr "الغاء التحميل"
+msgstr "تراجع"
 
 msgid "sketch_redo_tooltip"
 msgstr "إعادة"
 
 msgid "sketch_clear_tooltip"
-msgstr "مسح كافة السكتات الدماغية"
+msgstr "مسح كل الخطوط"
+
+#sketch_color_picker_tooltip=select pen color
 
 msgid "sketch_pen_width_0_tooltip"
-msgstr "عرض القلم 12"
+msgstr "سُمك القلم 12"
 
 msgid "sketch_pen_width_1_tooltip"
-msgstr "عرض القلم 6"
+msgstr "سُمك القلم 6"
 
 msgid "sketch_pen_width_2_tooltip"
-msgstr "عرض القلم 3"
+msgstr "سُمك القلم 3"
 
 msgid "sketch_pen_width_3_tooltip"
-msgstr "عرض القلم 0.8"
+msgstr "سُمك القلم 0.8"
 
 msgid "sketch_pen_opacity_0_tooltip"
 msgstr "عتامة القلم 100%"
@@ -143,58 +156,73 @@ msgid "sketch_pen_opacity_2_tooltip"
 msgstr "عتامة القلم 30%"
 
 msgid "finish_btn_label"
-msgstr "يترك"
+msgstr "إنهاء"
+
+
+
+#msgid "hour_text"
+#msgstr "Hour"
+
+#msgid "minute_text"
+#msgstr "Minute"
 
 msgid "error_summary"
 msgstr "خطأ:"
 
 msgid "error_no_proband_created"
-msgstr "احفظ المعلومات الشخصية أولاً"
+msgstr "احفظ بياناتك الشخصية أولاً"
 
 msgid "error_no_contact_created"
-msgstr "احفظ تفاصيل الاتصال أولاً"
+msgstr "احفظ بيانات الاتصال أولاً"
 
 msgid "error_no_trial_selected"
-msgstr "حدد التجربة أولاً"
+msgstr "اختر تجربة أولاً"
 
 msgid "error_inquiries_na"
-msgstr "حدد تجربة مع نموذج الاستفسار أولاً"
+msgstr "اختر تجربة لها استبيان (مفعّل)"
 
 msgid "error_trials_na"
-msgstr "حدد موقعًا تجريبيًا يحتوي على تجارب أولاً"
+msgstr "اختر أولاً مركزاً تُجرى فيه تجارب"
 
 msgid "error_proband_create_rate_limit"
-msgstr "تم إنشاء موضوع بهذا الكمبيوتر مؤخرًا، يرجى الانتظار قبل إعادة المحاولة"
+msgstr "تم تسجيل مشارك من هذا الحاسوب مؤخراً، يرجى الانتظار قبل المحاولة مرة أخرى"
 
 msgid "error_no_contact_details"
-msgstr "يرجى تقديم عنوان البريد الإلكتروني أو رقم الهاتف"
+msgstr "يرجى إدخال رقم الهاتف"
 
 msgid "error_proband_not_agreed"
-msgstr "مطلوب موافقة صريحة للمتابعة"
+msgstr "الموافقة الصريحة مطلوبة للمتابعة"
+
+msgid "error_invalid_listentry"
+msgstr "إدخال غير صالح في قائمة المشاركين %1"
+
+msgid "error_listentry_unknown_site"
+msgstr "مركز غير صالح %1"
 
 msgid "trial_sites_header"
-msgstr "مواقع المحاكمة"
+msgstr "مراكز التجارب"
 
 msgid "select_site_btn_label"
-msgstr "تسجيل"
+msgstr "التسجيل"
+
 
 msgid "express_consent_panel_title"
-msgstr "موافقة صريحة"
+msgstr "الموافقة الصريحة"
 
 msgid "proband_agreed_label"
-msgstr "أوافق على تخزين بياناتي."
+msgstr "أوافق على حفظ بياناتي."
 
 msgid "proband_agreed_tooltip"
-msgstr "إعطاء موافقة صريحة."
+msgstr "امنح موافقتك الصريحة."
 
 msgid "proband_panel_title"
-msgstr "معلومات شخصية"
+msgstr "البيانات الشخصية"
 
 msgid "proband_prefixed_titles_label"
-msgstr "العناوين البادئة:"
+msgstr "الألقاب قبل الاسم:"
 
 msgid "proband_prefixed_titles_tooltip"
-msgstr "اختياريًا، حدد العناوين البادئة."
+msgstr "أدخل اختيارياً الألقاب التي تسبق الاسم."
 
 msgid "proband_first_name_label"
 msgstr "الاسم الأول:"
@@ -204,18 +232,18 @@ msgstr "الاسم الأول مطلوب."
 
 msgid "proband_last_name_label"
 msgstr "اسم العائلة:"
-
+   
 msgid "proband_last_name_tooltip"
-msgstr "الاسم الأخير مطلوب."
+msgstr "اسم العائلة مطلوب."
 
 msgid "proband_postpositioned_titles_label"
-msgstr "العناوين المؤجلة:"
+msgstr "الألقاب بعد الاسم:"
 
 msgid "proband_postpositioned_titles_tooltip"
-msgstr "اختياريًا، حدد العناوين المؤجلة."
+msgstr "أدخل اختيارياً الألقاب التي تلي الاسم."
 
 msgid "proband_gender_label"
-msgstr "جنس:"
+msgstr "الجنس:"
 
 msgid "proband_gender_tooltip"
 msgstr "الجنس مطلوب."
@@ -224,168 +252,189 @@ msgid "proband_dob_label"
 msgstr "تاريخ الميلاد:"
 
 msgid "proband_dob_tooltip"
-msgstr "مطلوب تاريخ الميلاد (%1)."
+msgstr "تاريخ الميلاد مطلوب (%1)."
 
 msgid "proband_citizenship_label"
-msgstr "المواطنة:"
+msgstr "الجنسية:"
 
 msgid "proband_citizenship_tooltip"
-msgstr "يمكن تحديد الجنسية اختياريا."
+msgstr "يمكن إدخال الجنسية اختيارياً."
 
 msgid "proband_comment"
-msgstr "Registration via %1\n"
-"for trial site '%2'\n"
-"trial '%3'\n"
-"from IP address %4\n"
-"using browser '%5'\n"
-"coming from %6"
+msgstr "تسجيل %1 عبر %2\nلمركز التجربة '%3'\nالتجربة '%4'\nمن عنوان IP %5\nالمتصفح '%6'\nقادم من %7"
 
 msgid "address_panel_title"
-msgstr "عنوان"
+msgstr "العنوان"
 
 msgid "proband_address_country_name_label"
-msgstr "اسم الدولة:"
+msgstr "البلد:"
 
 msgid "proband_address_country_name_tooltip"
-msgstr "مطلوب جزء اسم البلد من العنوان البريدي."
+msgstr "البلد جزء إلزامي من العنوان البريدي."
 
 msgid "proband_address_province_label"
-msgstr "ولاية:"
+msgstr "المحافظة:"
 
 msgid "proband_address_province_tooltip"
-msgstr "مطلوب جزء الولاية/المقاطعة من العنوان البريدي."
+msgstr "المحافظة/المنطقة جزء إلزامي من العنوان البريدي."
 
 msgid "proband_address_zip_code_label"
 msgstr "الرمز البريدي:"
 
 msgid "proband_address_zip_code_tooltip"
-msgstr "مطلوب جزء الرمز البريدي من العنوان البريدي."
+msgstr "الرمز البريدي جزء إلزامي من العنوان البريدي."
 
 msgid "proband_address_city_name_label"
-msgstr "اسم المدينة:"
+msgstr "المدينة:"
 
 msgid "proband_address_city_name_tooltip"
-msgstr "مطلوب جزء اسم المدينة من العنوان البريدي."
+msgstr "المدينة جزء إلزامي من العنوان البريدي."
 
 msgid "proband_address_street_name_label"
-msgstr "اسم الشارع:"
+msgstr "الشارع:"
 
 msgid "proband_address_street_name_tooltip"
-msgstr "مطلوب جزء اسم الشارع من العنوان البريدي."
+msgstr "اسم الشارع جزء إلزامي من العنوان البريدي."
 
 msgid "proband_address_house_number_label"
-msgstr "رقم الدار:"
+msgstr "رقم المبنى:"
 
 msgid "proband_address_house_number_tooltip"
-msgstr "مطلوب جزء رقم المنزل من العنوان البريدي."
+msgstr "رقم المبنى جزء إلزامي من العنوان البريدي."
 
 msgid "proband_address_entrance_label"
-msgstr "مدخل:"
+msgstr "المدخل:"
 
 msgid "proband_address_entrance_tooltip"
-msgstr "يعد جزء المدخل (الدرج، المبنى، الجناح) من العنوان البريدي اختياريًا."
+msgstr "المدخل (الدرج، المبنى، الجناح) جزء اختياري من العنوان البريدي."
 
 msgid "proband_address_door_number_label"
-msgstr "شقة:"
+msgstr "الشقة:"
 
 msgid "proband_address_door_number_tooltip"
-msgstr "جزء رقم الشقة من العنوان البريدي اختياري."
+msgstr "رقم الشقة جزء اختياري من العنوان البريدي."
 
 msgid "contact_details_panel_title"
-msgstr "عنوان الهاتف والبريد الإلكتروني"
+msgstr "الهاتف والبريد الإلكتروني"
 
 msgid "proband_phone_label"
-msgstr "هاتف:"
+msgstr "الهاتف:"
 
 msgid "proband_phone_tooltip"
-msgstr "تنسيق رقم الهاتف مثل \"0699 1234567\" أو \"0316 38573000\"."
+msgstr "صيغة رقم الهاتف مثل '0699 1234567' أو '0316 38573000'."
+
+msgid "proband_phone_notify_label"
+msgstr "إشعار"
 
 msgid "proband_email_label"
-msgstr "بريد إلكتروني:"
+msgstr "البريد الإلكتروني:"
 
 msgid "proband_email_tooltip"
-msgstr "تنسيق عنوان البريد الإلكتروني مثل \"max.mustermann@phoenixctms.org\"."
+msgstr "صيغة البريد الإلكتروني مثل 'max.mustermann@phoenixctms.org'."
 
 msgid "proband_email_notify_label"
-msgstr "يخطر"
+msgstr "إشعار"
 
 msgid "proband_email_notify_tooltip"
-msgstr "السماح بإرسال رسائل البريد الإلكتروني."
+msgstr "السماح بإرسال رسائل بريد إلكتروني إليك."
+
+msgid "proband_phone_notify_tooltip"
+msgstr "السماح بإرسال رسائل SMS إليك."
+
+msgid "trial_search_label"
+msgstr "البحث في التجارب:"
+
+msgid "trials_search_tooltip"
+msgstr "البحث في أوصاف التجارب/قوائم المرشحين."
 
 msgid "trials_grid_header"
-msgstr "المحاكمات / قوائم المرشحين"
+msgstr "التجارب/قوائم المرشحين"
+
+msgid "trials_grid_empty_message"
+msgstr "لا توجد تجارب/قوائم مرشحين مطابقة"
 
 msgid "open_inquiries_btn_label"
-msgstr "فتح نموذج inuiry"
+msgstr "فتح الاستبيان"
 
 msgid "signup_btn_label"
-msgstr "اشتراك"
+msgstr "التسجيل للمشاركة"
+
+
 
 msgid "inquiries_grid_header"
-msgstr "نموذج الاستفسار - %1"
+msgstr "الاستبيان – %1"
 
 msgid "incomplete_dlg_title"
-msgstr "نموذج الاستفسار غير مكتمل"
+msgstr "الاستبيان غير مكتمل"
 
 msgid "incomplete_dlg_prompt"
-msgstr "يرجى الاطلاع على جميع صفحات نموذج الاستفسار.<br/>هل تفضل الإرسال والانتهاء على أي حال؟"
+msgstr "يرجى الاطلاع على جميع صفحات الاستبيان.<br/>هل تريد الإنهاء على أي حال؟"
 
 msgid "inquiries_pbar_template"
 msgstr "تم الإرسال: %d/%d"
 
 msgid "inquiryform_blank_btn_label"
-msgstr "افتح بصيغة PDF"
+msgstr "فتح بصيغة PDF"
 
 msgid "inquiries_prev_btn_label"
-msgstr "اختر المحاكمة"
+msgstr "اختيار تجربة"
 
 msgid "probandletter_btn_label"
-msgstr "افتح موافقة الخصوصية بصيغة PDF"
+msgstr "فتح الموافقة على حماية البيانات بصيغة PDF"
 
 msgid "inquiryforms_btn_label"
-msgstr "فتح نماذج الاستفسار المدخلة بصيغة PDF"
+msgstr "فتح الاستبيانات المعبأة بصيغة PDF"
+
 
 msgid "404_title"
-msgstr "الصفحة المطلوبة غير متوفرة"
+msgstr "الصفحة المطلوبة غير متاحة"
 
 msgid "404_description"
-msgstr "<p>عذرًا، الصفحة التي طلبتها لا يمكن العثور عليها في هذا الموقع. ربما قمت بالنقر فوق عنوان URL خاطئ أو قديم.</p><p>يمكنك العودة إلى الصفحة المقصودة <a href=\"/\"></a> لهذا الموقع من خلال النقر على الشعار الموجود في الأعلى.</p>"
+msgstr "<p>عذراً، تعذر العثور على الصفحة المطلوبة في هذا الموقع. ربما نقرت على رابط خاطئ أو قديم.</p><p>يمكنك العودة إلى <a href=\"/\">الصفحة الرئيسية</a> لهذا الموقع بالنقر على الشعار في الأعلى.</p>"
+
 
 msgid "start_title"
-msgstr "توظيف التجارب السريرية"
+msgstr "استقطاب المشاركين في التجارب السريرية"
 
 msgid "start_description"
-msgstr "<p>يتطلب تطوير تدابير تشخيصية أو علاجية جديدة إجراء تجارب سريرية ومشاركين طوعيين. يقدم هذا الموقع لمحة عامة عن التجارب الجارية وفرصة المشاركة.</p><p>من خلال تسجيلك، تتم إضافتك إلى قاعدة البيانات المركزية، مما يسمح لنا بالاتصال بك لتسجيلك أخيرًا كمرشح في التجارب الجارية أو المستقبلية (طالما كنت ترغب في ذلك).</p><p>ابدأ عملية التسجيل في أحد المواقع التجريبية أدناه.</p>"
+msgstr "<p>يتطلب تطوير وسائل تشخيصية أو علاجية جديدة إجراء تجارب سريرية ووجود مشاركين متطوعين. يقدم هذا الموقع لمحة عامة عن التجارب الجارية وفرصة المشاركة فيها.</p><p>بتسجيلك تُضاف إلى قاعدة البيانات المركزية، مما يتيح لنا التواصل معك لضمك في النهاية كمرشح إلى التجارب الجارية أو المستقبلية (ما دمت ترغب في ذلك).</p><p>ابدأ التسجيل في أحد مراكز التجارب أدناه.</p>"
+
 
 msgid "proband_title"
-msgstr "بيانات شخصية"
+msgstr "البيانات الشخصية"
 
 msgid "proband_description"
-msgstr "<p>في الخطوة الأولى، أرسل لنا معلوماتك الشخصية الأساسية: الاسم والجنس وبيانات الميلاد.</p>"
+msgstr "<p>في الخطوة الأولى، أرسل إلينا بياناتك الشخصية الأساسية: الاسم والجنس وتاريخ الميلاد.</p>"
+
 
 msgid "contact_title"
-msgstr "معلومات الاتصال"
+msgstr "بيانات الاتصال"
 
 msgid "contact_description"
-msgstr "<p>في الخطوة الثانية، أرسل لنا تفاصيل الاتصال الخاصة بك: العنوان البريدي ورقم الهاتف وعنوان البريد الإلكتروني.</p><p>يمكن للوكيل بعد ذلك الاتصال بك للحصول على تأكيد صريح منك لتخزين بياناتك. في هذا الاتصال الأول، سيتم إعلامك بإجراءات التسجيل في موقع التجربة.</p><p>تخضع معلوماتك لخصوصية البيانات ويمكن الاطلاع عليها من قبل موظفي الموقع حصرا.</p>"
+msgstr "<p>في الخطوة الثانية، أرسل إلينا بيانات الاتصال الخاصة بك: العنوان البريدي ورقم الهاتف وعنوان البريد الإلكتروني.</p><p>بعد ذلك يمكن لأحد موظفينا التواصل معك للحصول على موافقتك الصريحة على حفظ بياناتك. وخلال هذا الاتصال الأول ستحصل على معلومات حول إجراءات الانضمام في مركز التجربة.</p><p>بياناتك محمية بموجب قواعد حماية البيانات ولا يطّلع عليها إلا موظفو المركز.</p>"
+
 
 msgid "trial_title"
-msgstr "المحاكمات الجارية"
+msgstr "التجارب الجارية"
 
 msgid "trial_description"
-msgstr "<p>يتم تقديم نظرة عامة على الدراسات والاستفسارات الجارية في الخطوة الثالثة. يرجى تصفح القائمة للاطلاع على المعلومات الأساسية المتعلقة بمعايير المرشحين وإجراءاتهم وتسديد تكاليف التجارب الفردية.</p><p>يمكنك الإشارة إلى اهتمامك بالمشاركة في تجربة معينة عن طريق الاشتراك أو فتح نموذج الاستفسار الخاص بها. إذا كنت تفضل إكمال هذا في وقت لاحق أو في محادثة مباشرة، فيمكنك تخطي هذا وإنهاء تسجيلك.</p>"
+msgstr "<p>في الخطوة الثالثة تُعرض لمحة عامة عن التجارب والاستبيانات الجارية. تصفح القائمة لمعرفة المعلومات الأساسية حول معايير المرشحين والإجراءات والتعويضات لكل تجربة.</p><p>يمكنك إبداء رغبتك في المشاركة في تجربة معينة بالتسجيل فيها أو بفتح استبيانها. وإذا كنت تفضل القيام بذلك لاحقاً أو خلال محادثة مباشرة، فيمكنك تخطي هذه الخطوة وإكمال تسجيلك.</p>"
 
 msgid "inquiry_title"
-msgstr "نموذج الاستفسار - %1"
+msgstr "الاستبيان – %1"
 
 msgid "inquiry_description"
-msgstr "<p>تم تصميم نموذج الاستفسار لإكماله في دقائق قليلة وبدون تحضيرات. وبما أن المعلومات التي تقدمها هنا سيتم استخدامها لتحديد هويتك كمرشح، يرجى تقديم معلومات صحيحة وشاملة.</p>"
+msgstr "<p>يمكن تعبئة الاستبيان في دقائق قليلة ودون تحضير. ونظراً لأن المعلومات التي تقدمها هنا ستُستخدم لتقييم مدى ملاءمتك كمرشح، يرجى تقديم معلومات صحيحة وكاملة.</p>"
+
 
 msgid "end_title"
-msgstr "شكرًا لك!"
+msgstr "شكراً لك!"
 
 msgid "end_description"
-msgstr "<p>شكرًا لك على تسجيلك. سوف نتصل بك قريبًا ونتطلع إلى دعوتك إلى الموقع التجريبي كمشارك جديد.</p><p>يمكنك تنزيل مستندات PDF بالبيانات المقدمة. لمنع الحذف التلقائي، يرجى إرسال موافقة خصوصية البيانات الموقعة إلى مكتب الموقع عبر البريد أو البريد الإلكتروني حتى %1.</p>"
+msgstr "<p>شكراً لتسجيلك. سنتواصل معك قريباً ونتطلع إلى استقبالك في مركز التجربة كمشارك جديد.</p><p>يمكنك تنزيل مستندات PDF تتضمن البيانات التي قدمتها. يرجى تأكيد حفظ بياناتك عبر الرابط في رسالة البريد الإلكتروني التي وصلتك، أو إرسال موافقتك الموقعة على حماية البيانات إلى مكتب المركز بالبريد أو البريد الإلكتروني قبل %1.</p><p><b>اكتمل تسجيلك</b>، والتسجيل المتكرر لا يؤدي إلا إلى إطالة دمج البيانات.</p>"
+
+msgid "end_listentry_description"
+msgstr "<p>شكراً لتعبئة الاستبيانات.</p><p>يمكنك تنزيل مستندات PDF تتضمن البيانات التي قدمتها.</p>"
 
 msgid "invalid time"
 msgstr "وقت غير صالح %1"
@@ -411,48 +460,47 @@ msgstr "سنة غير صالحة %1"
 msgid "invalid day"
 msgstr "يوم غير صالح %1"
 
-
 msgid "file_upload_label"
-msgstr "Choose file"
+msgstr "اختيار ملف"
 
 msgid "file_clear_label"
-msgstr "Clear file"
+msgstr "إزالة الملف"
 
 msgid "file_take_photo_label"
-msgstr "Capture photo"
+msgstr "التقاط صورة"
 
 msgid "file_link_label"
 msgstr "%s (%s)"
 
 msgid "file_size_limit_exceeded"
-msgstr "file exceeds the size limit of %1"
+msgstr "الملف يتجاوز الحد الأقصى للحجم %1"
 
 msgid "file_camera_label"
-msgstr "Camera"
+msgstr "الكاميرا"
 
 msgid "no_file_link_label"
-msgstr "<no file>"
+msgstr "<لا يوجد ملف>"
 
 msgid "photo_cam_not_supported"
-msgstr "This browser does not support webcam access."
+msgstr "هذا المتصفح لا يدعم الوصول إلى كاميرا الويب."
 
 msgid "photo_cam_insecure_context"
-msgstr "Webcam access requires a secure (HTTPS) connection."
+msgstr "يتطلب الوصول إلى كاميرا الويب اتصالاً آمناً (HTTPS)."
 
 msgid "photo_cam_permission_denied"
-msgstr "Webcam access was denied. Please allow camera access for this site in the browser settings."
+msgstr "تم رفض الوصول إلى كاميرا الويب. يرجى السماح لهذا الموقع بالوصول إلى الكاميرا في إعدادات المتصفح."
 
 msgid "photo_cam_no_device"
-msgstr "No webcam found."
+msgstr "لم يتم العثور على كاميرا ويب."
 
 msgid "photo_cam_not_readable"
-msgstr "The webcam could not be started. It may be in use by another application or browser window."
+msgstr "تعذر تشغيل كاميرا الويب. ربما يستخدمها تطبيق آخر أو نافذة متصفح أخرى."
 
 msgid "photo_cam_not_ready"
-msgstr "The webcam is not ready yet."
+msgstr "كاميرا الويب ليست جاهزة بعد."
 
 msgid "photo_cam_error"
-msgstr "Webcam error: %1"
+msgstr "خطأ في كاميرا الويب: %1"
 
 msgid "photo_cam_device_label"
-msgstr "Camera"
+msgstr "الكاميرا"

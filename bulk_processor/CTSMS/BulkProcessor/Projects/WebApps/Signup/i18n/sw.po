@@ -17,46 +17,51 @@ msgid "lang"
 msgstr "sw"
 
 msgid "lang_label"
-msgstr "kiswahili"
+msgstr "Kiswahili"
 
 msgid "page_title"
-msgstr "Majaribio ya Kliniki"
+msgstr "Majaribio ya kitabibu"
 
 msgid "meta_description"
-msgstr "Mada zinazohitajika - jiandikishe kwa majaribio ya kliniki yanayoendelea sasa."
+msgstr "Washiriki wanahitajika – jisajili sasa kwa majaribio ya kitabibu yanayoendelea."
 
 msgid "lead_label"
-msgstr "Uajiri wa Majaribio ya Kliniki"
+msgstr "Kuajiri washiriki wa majaribio ya kitabibu"
 
 msgid "logo_label"
 msgstr "CRO yangu"
 
 msgid "copyright_label"
-msgstr "ｩ 2019 CRO yangu"
+msgstr "© 2026 CRO yangu"
 
 msgid "lanuage_menu_label"
 msgstr "Lugha"
 
 msgid "session_timer_pattern"
-msgstr "Ingizo la data linaisha kwa %M:%S"
+msgstr "Inaisha baada ya %M:%S"
+#%H:
+#:%S"
 
 msgid "navigation_start_label"
-msgstr "Anza"
+msgstr "Mwanzo"
 
 msgid "navigation_proband_label"
-msgstr "Mtu"
+msgstr "Taarifa binafsi"
 
 msgid "navigation_contact_label"
-msgstr "Maelezo ya Mawasiliano"
+msgstr "Mawasiliano"
 
 msgid "navigation_trial_label"
 msgstr "Jaribio"
 
 msgid "navigation_inquiry_label"
-msgstr "Fomu ya Uchunguzi"
+msgstr "Dodoso"
 
 msgid "navigation_inquiry_trial_label"
-msgstr "Fomu ya Kuuliza - %1"
+msgstr "Dodoso – %1"
+
+#msgid "navigation_bankaccount_label"
+#msgstr "Bank Account"
 
 msgid "navigation_end_label"
 msgstr "Imekamilika"
@@ -71,25 +76,31 @@ msgid "required_label"
 msgstr "inahitajika"
 
 msgid "system_time_label"
-msgstr "(wakati wa mfumo - %1) "
+msgstr "(saa ya mfumo – %1)"
 
 msgid "input_time_label"
-msgstr "(wakati wa mtumiaji - %1) "
+msgstr "(saa ya mtumiaji – %1)"
 
 msgid "optional_label"
-msgstr "hiari"
+msgstr "si lazima"
 
 msgid "male"
-msgstr "kiume"
+msgstr "mwanamume"
 
 msgid "female"
-msgstr "kike"
+msgstr "mwanamke"
+
+msgid "diverse"
+msgstr "nyingine"
 
 msgid "mandatory_field_label"
-msgstr "shamba la lazima"
+msgstr "sehemu ya lazima"
+
+#msgid "reset_btn_label"
+#msgstr "Reset"
 
 msgid "save_next_btn_label"
-msgstr "Tuma na ijayo"
+msgstr "Tuma na uendelee"
 
 msgid "save_done_btn_label"
 msgstr "Tuma na umalize"
@@ -107,94 +118,111 @@ msgid "apply_calculated_value_btn_label"
 msgstr "Tumia thamani"
 
 msgid "sketch_toggle_region_tooltip"
-msgstr "chora/safisha maeneo ya kuweka thamani ya uteuzi"
+msgstr "weka alama/futa maeneo ya thamani za uteuzi"
 
 msgid "sketch_draw_mode_tooltip"
-msgstr "chagua kalamu (chora viboko) au kifutio (ondoa viboko vilivyochaguliwa)"
+msgstr "chagua kalamu (chora mistari) au kifutio (futa mistari uliyochagua)"
 
 msgid "sketch_undo_tooltip"
-msgstr "tengua"
+msgstr "tendua"
 
 msgid "sketch_redo_tooltip"
-msgstr "fanya upya"
+msgstr "rudia"
 
 msgid "sketch_clear_tooltip"
-msgstr "futa viboko vyote"
+msgstr "futa mistari yote"
+
+#sketch_color_picker_tooltip=select pen color
 
 msgid "sketch_pen_width_0_tooltip"
-msgstr "upana wa kalamu 12"
+msgstr "unene wa kalamu 12"
 
 msgid "sketch_pen_width_1_tooltip"
-msgstr "upana wa kalamu 6"
+msgstr "unene wa kalamu 6"
 
 msgid "sketch_pen_width_2_tooltip"
-msgstr "upana wa kalamu 3"
+msgstr "unene wa kalamu 3"
 
 msgid "sketch_pen_width_3_tooltip"
-msgstr "upana wa kalamu 0.8"
+msgstr "unene wa kalamu 0.8"
 
 msgid "sketch_pen_opacity_0_tooltip"
-msgstr "uwazi wa kalamu 100%"
+msgstr "uangavu wa kalamu 100%"
 
 msgid "sketch_pen_opacity_1_tooltip"
-msgstr "uwazi wa kalamu 60%"
+msgstr "uangavu wa kalamu 60%"
 
 msgid "sketch_pen_opacity_2_tooltip"
-msgstr "uwazi wa kalamu 30%"
+msgstr "uangavu wa kalamu 30%"
 
 msgid "finish_btn_label"
-msgstr "Acha"
+msgstr "Maliza"
+
+
+
+#msgid "hour_text"
+#msgstr "Hour"
+
+#msgid "minute_text"
+#msgstr "Minute"
 
 msgid "error_summary"
 msgstr "Hitilafu:"
 
 msgid "error_no_proband_created"
-msgstr "hifadhi taarifa za kibinafsi kwanza"
+msgstr "hifadhi kwanza taarifa zako binafsi"
 
 msgid "error_no_contact_created"
-msgstr "hifadhi maelezo ya mawasiliano kwanza"
+msgstr "hifadhi kwanza taarifa zako za mawasiliano"
 
 msgid "error_no_trial_selected"
 msgstr "chagua jaribio kwanza"
 
 msgid "error_inquiries_na"
-msgstr "chagua kesi na fomu ya uchunguzi kwanza"
+msgstr "chagua jaribio lenye dodoso (linalotumika)"
 
 msgid "error_trials_na"
-msgstr "chagua tovuti ya majaribio yenye majaribio kwanza"
+msgstr "chagua kwanza kituo chenye majaribio"
 
 msgid "error_proband_create_rate_limit"
-msgstr "somo liliundwa na kompyuta hii hivi karibuni, tafadhali subiri kabla ya kujaribu tena"
+msgstr "mshiriki amesajiliwa hivi karibuni kutoka kompyuta hii, tafadhali subiri kabla ya kujaribu tena"
 
 msgid "error_no_contact_details"
-msgstr "tafadhali toa barua pepe au nambari ya simu"
+msgstr "tafadhali weka namba ya simu"
 
 msgid "error_proband_not_agreed"
-msgstr "idhini ya moja kwa moja inahitajika ili kuendelea"
+msgstr "ridhaa ya wazi inahitajika ili kuendelea"
+
+msgid "error_invalid_listentry"
+msgstr "ingizo batili kwenye orodha ya washiriki %1"
+
+msgid "error_listentry_unknown_site"
+msgstr "kituo batili %1"
 
 msgid "trial_sites_header"
-msgstr "Maeneo ya majaribio"
+msgstr "Vituo vya majaribio"
 
 msgid "select_site_btn_label"
 msgstr "Usajili"
 
+
 msgid "express_consent_panel_title"
-msgstr "Idhini ya Express"
+msgstr "Ridhaa ya wazi"
 
 msgid "proband_agreed_label"
-msgstr "Ninakubali kuhifadhi data yangu."
+msgstr "Ninakubali taarifa zangu zihifadhiwe."
 
 msgid "proband_agreed_tooltip"
-msgstr "Toa idhini ya moja kwa moja."
+msgstr "Toa ridhaa ya wazi."
 
 msgid "proband_panel_title"
-msgstr "Taarifa za Kibinafsi"
+msgstr "Taarifa binafsi"
 
 msgid "proband_prefixed_titles_label"
-msgstr "Majina yenye viambishi awali:"
+msgstr "Vyeo kabla ya jina:"
 
 msgid "proband_prefixed_titles_tooltip"
-msgstr "Bainisha kwa hiari vichwa vilivyoangaziwa."
+msgstr "Ukipenda, weka vyeo vinavyotangulia jina."
 
 msgid "proband_first_name_label"
 msgstr "Jina la kwanza:"
@@ -203,16 +231,16 @@ msgid "proband_first_name_tooltip"
 msgstr "Jina la kwanza linahitajika."
 
 msgid "proband_last_name_label"
-msgstr "Jina la familia:"
-
+msgstr "Jina la ukoo:"
+   
 msgid "proband_last_name_tooltip"
-msgstr "Jina la mwisho linahitajika."
+msgstr "Jina la ukoo linahitajika."
 
 msgid "proband_postpositioned_titles_label"
-msgstr "Majina yaliyowekwa:"
+msgstr "Vyeo baada ya jina:"
 
 msgid "proband_postpositioned_titles_tooltip"
-msgstr "Bainisha kwa hiari mada zilizowekwa."
+msgstr "Ukipenda, weka vyeo vinavyofuata jina."
 
 msgid "proband_gender_label"
 msgstr "Jinsia:"
@@ -230,105 +258,117 @@ msgid "proband_citizenship_label"
 msgstr "Uraia:"
 
 msgid "proband_citizenship_tooltip"
-msgstr "Uraia unaweza kubainishwa kwa hiari."
+msgstr "Uraia unaweza kuwekwa ukipenda."
 
 msgid "proband_comment"
-msgstr "Registration via %1\n"
-"for trial site '%2'\n"
-"trial '%3'\n"
-"from IP address %4\n"
-"using browser '%5'\n"
-"coming from %6"
+msgstr "Usajili %1 kupitia %2\nkwa kituo cha majaribio '%3'\njaribio '%4'\nkutoka anwani ya IP %5\nkivinjari '%6'\nkutoka %7"
 
 msgid "address_panel_title"
 msgstr "Anwani"
 
 msgid "proband_address_country_name_label"
-msgstr "Jina la nchi:"
+msgstr "Nchi:"
 
 msgid "proband_address_country_name_tooltip"
-msgstr "Sehemu ya jina la nchi ya anwani ya posta inahitajika."
+msgstr "Nchi ni sehemu ya lazima ya anwani ya posta."
 
 msgid "proband_address_province_label"
-msgstr "Jimbo:"
+msgstr "Mkoa:"
 
 msgid "proband_address_province_tooltip"
-msgstr "Sehemu ya jimbo/mkoa ya anwani ya posta inahitajika."
+msgstr "Mkoa/eneo ni sehemu ya lazima ya anwani ya posta."
 
 msgid "proband_address_zip_code_label"
-msgstr "Namba ya Posta:"
+msgstr "Msimbo wa posta:"
 
 msgid "proband_address_zip_code_tooltip"
-msgstr "Sehemu ya msimbo wa zip ya anwani ya posta inahitajika."
+msgstr "Msimbo wa posta ni sehemu ya lazima ya anwani ya posta."
 
 msgid "proband_address_city_name_label"
-msgstr "Jina la jiji:"
+msgstr "Mji:"
 
 msgid "proband_address_city_name_tooltip"
-msgstr "Jina la jiji sehemu ya anwani ya posta inahitajika."
+msgstr "Mji ni sehemu ya lazima ya anwani ya posta."
 
 msgid "proband_address_street_name_label"
-msgstr "Jina la mtaa:"
+msgstr "Mtaa:"
 
 msgid "proband_address_street_name_tooltip"
-msgstr "Sehemu ya jina la mtaa ya anwani ya posta inahitajika."
+msgstr "Mtaa ni sehemu ya lazima ya anwani ya posta."
 
 msgid "proband_address_house_number_label"
-msgstr "Nambari ya nyumba:"
+msgstr "Namba ya nyumba:"
 
 msgid "proband_address_house_number_tooltip"
-msgstr "Nambari ya nyumba sehemu ya anwani ya posta inahitajika."
+msgstr "Namba ya nyumba ni sehemu ya lazima ya anwani ya posta."
 
 msgid "proband_address_entrance_label"
-msgstr "Ingång:"
+msgstr "Mlango wa jengo:"
 
 msgid "proband_address_entrance_tooltip"
-msgstr "Sehemu ya kuingilia (ngazi, kizuizi, bawa) ya anwani ya posta ni ya hiari."
+msgstr "Mlango wa jengo (ngazi, jengo, bawa) ni sehemu isiyo ya lazima ya anwani ya posta."
 
 msgid "proband_address_door_number_label"
-msgstr "Ghorofa:"
+msgstr "Fleti:"
 
 msgid "proband_address_door_number_tooltip"
-msgstr "Nambari ya ghorofa sehemu ya anwani ya posta ni ya hiari."
+msgstr "Namba ya fleti ni sehemu isiyo ya lazima ya anwani ya posta."
 
 msgid "contact_details_panel_title"
-msgstr "Simu na Barua Pepe"
+msgstr "Simu na anwani ya barua pepe"
 
 msgid "proband_phone_label"
 msgstr "Simu:"
 
 msgid "proband_phone_tooltip"
-msgstr "Umbizo la nambari ya simu kama '0699 1234567' au '0316 38573000'."
+msgstr "Muundo wa namba ya simu kama '0699 1234567' au '0316 38573000'."
+
+msgid "proband_phone_notify_label"
+msgstr "nijulishe"
 
 msgid "proband_email_label"
 msgstr "Barua pepe:"
 
 msgid "proband_email_tooltip"
-msgstr "Umbizo la anwani ya barua pepe kama 'max.mustermann@phoenixctms.org'."
+msgstr "Muundo wa anwani ya barua pepe kama 'max.mustermann@phoenixctms.org'."
 
 msgid "proband_email_notify_label"
-msgstr "arifu"
+msgstr "nijulishe"
 
 msgid "proband_email_notify_tooltip"
-msgstr "Ruhusu kutuma Barua pepe."
+msgstr "Ruhusu kutumiwa barua pepe."
+
+msgid "proband_phone_notify_tooltip"
+msgstr "Ruhusu kutumiwa SMS."
+
+msgid "trial_search_label"
+msgstr "Tafuta majaribio:"
+
+msgid "trials_search_tooltip"
+msgstr "Tafuta katika maelezo ya majaribio/orodha za wagombea."
 
 msgid "trials_grid_header"
-msgstr "Majaribio/orodha za Wagombea"
+msgstr "Majaribio/orodha za wagombea"
+
+msgid "trials_grid_empty_message"
+msgstr "hakuna majaribio/orodha za wagombea zinazolingana"
 
 msgid "open_inquiries_btn_label"
-msgstr "Fungua fomu ya inuri"
+msgstr "Fungua dodoso"
 
 msgid "signup_btn_label"
-msgstr "Jisajili"
+msgstr "Jiandikishe"
+
+
 
 msgid "inquiries_grid_header"
-msgstr "Fomu ya Kuuliza - %1"
+msgstr "Dodoso – %1"
 
 msgid "incomplete_dlg_title"
-msgstr "Fomu ya uchunguzi haijakamilika"
+msgstr "Dodoso halijakamilika"
 
 msgid "incomplete_dlg_prompt"
-msgstr "Tafadhali angalia kurasa zote za fomu ya uchunguzi.<br/>Je, unapendelea kutuma na kumaliza hata hivyo?"
+msgstr "Tafadhali pitia kurasa zote za dodoso.<br/>Je, unataka kumaliza hata hivyo?"
 
 msgid "inquiries_pbar_template"
 msgstr "imetumwa: %d/%d"
@@ -340,55 +380,64 @@ msgid "inquiries_prev_btn_label"
 msgstr "Chagua jaribio"
 
 msgid "probandletter_btn_label"
-msgstr "Fungua idhini ya faragha kama PDF"
+msgstr "Fungua ridhaa ya ulinzi wa taarifa kama PDF"
 
 msgid "inquiryforms_btn_label"
-msgstr "Fungua fomu za uchunguzi zilizoingizwa kama PDF"
+msgstr "Fungua madodoso yaliyojazwa kama PDF"
+
 
 msgid "404_title"
 msgstr "Ukurasa ulioombwa haupatikani"
 
 msgid "404_description"
-msgstr "<p>Samahani, ukurasa ulioomba hauwezi kupatikana kwenye tovuti hii. Labda ulibofya URL isiyo sahihi au iliyopitwa na wakati.</p><p>Unaweza kurudi hadi <a href=\"/\">ukurasa wa kutua</a> wa tovuti hii kwa kubofya nembo iliyo juu.</p>"
+msgstr "<p>Samahani, ukurasa ulioomba haupatikani kwenye tovuti hii. Huenda umebofya URL isiyo sahihi au ya zamani.</p><p>Unaweza kurudi kwenye <a href=\"/\">ukurasa wa mwanzo</a> wa tovuti hii kwa kubofya nembo iliyo juu.</p>"
+
 
 msgid "start_title"
-msgstr "Uajiri wa Majaribio ya Kliniki"
+msgstr "Kuajiri washiriki wa majaribio ya kitabibu"
 
 msgid "start_description"
-msgstr "<p>Uundaji wa hatua mpya za uchunguzi au matibabu unahitaji majaribio ya kimatibabu na washiriki wa hiari. Tovuti hii inatoa muhtasari wa majaribio yanayoendelea na fursa ya kushiriki.</p><p>Kwa usajili wako huongezwa kwenye hifadhidata kuu, ikituruhusu kuwasiliana nawe ili hatimaye kukusajili kama mgombeaji katika majaribio yanayoendelea au yajayo (mradi tu upendavyo).</p><p>Anzisha mchakato wa usajili katika mojawapo ya tovuti za majaribio hapa chini.</p>"
+msgstr "<p>Kubuni njia mpya za uchunguzi au matibabu kunahitaji majaribio ya kitabibu na washiriki wa kujitolea. Tovuti hii inatoa muhtasari wa majaribio yanayoendelea na fursa ya kushiriki.</p><p>Ukijisajili, unaongezwa kwenye hifadhidata kuu, ili tuweze kuwasiliana nawe na hatimaye kukujumuisha kama mgombea katika majaribio ya sasa au ya baadaye (kwa muda wote unaotaka).</p><p>Anza usajili katika mojawapo ya vituo vya majaribio vilivyo hapa chini.</p>"
+
 
 msgid "proband_title"
 msgstr "Taarifa binafsi"
 
 msgid "proband_description"
-msgstr "<p>Katika hatua ya kwanza, tutumie maelezo yako ya kimsingi ya kibinafsi: jina, jinsia na data ya kuzaliwa.</p>"
+msgstr "<p>Katika hatua ya kwanza, tutumie taarifa zako binafsi za msingi: jina, jinsia na tarehe ya kuzaliwa.</p>"
+
 
 msgid "contact_title"
-msgstr "Maelezo ya Mawasiliano"
+msgstr "Taarifa za mawasiliano"
 
 msgid "contact_description"
-msgstr "<p>Katika hatua ya pili, tutumie maelezo yako ya mawasiliano: anwani ya posta, nambari ya simu na barua pepe.</p><p>Kisha wakala anaweza kuwasiliana nawe ili kupata uthibitisho wako wazi wa kuhifadhi data yako. Katika mawasiliano haya ya kwanza utaarifiwa kuhusu taratibu za kujiandikisha kwenye tovuti ya majaribio.</p><p>Maelezo yako yanategemea faragha ya data na yanaweza kutazamwa na wafanyikazi wa tovuti pekee.</p>"
+msgstr "<p>Katika hatua ya pili, tutumie taarifa zako za mawasiliano: anwani ya posta, namba ya simu na anwani ya barua pepe.</p><p>Kisha mfanyakazi wetu anaweza kuwasiliana nawe ili kupata ridhaa yako ya wazi ya kuhifadhi taarifa zako. Katika mawasiliano haya ya kwanza utaelezwa kuhusu utaratibu wa kujiunga katika kituo cha majaribio.</p><p>Taarifa zako zinalindwa na sheria za ulinzi wa taarifa na zinaweza kuonwa na wafanyakazi wa kituo pekee.</p>"
+
 
 msgid "trial_title"
-msgstr "Majaribio Yanayoendelea"
+msgstr "Majaribio yanayoendelea"
 
 msgid "trial_description"
-msgstr "<p>Muhtasari wa masomo na maswali yanayoendelea umewasilishwa katika hatua ya tatu. Tafadhali vinjari orodha ili kuona maelezo ya msingi kuhusu vigezo vya mgombea, taratibu na ulipaji wa malipo ya majaribio ya mtu binafsi.</p><p>Unaweza kuonyesha nia yako ya kushiriki jaribio fulani kwa kujisajili au kufungua fomu yake ya uchunguzi. Ukipendelea kukamilisha hili baadaye au katika mazungumzo ya direkt, unaweza kuruka hili na ukamilishe usajili wako.</p>"
+msgstr "<p>Katika hatua ya tatu kunaonyeshwa muhtasari wa majaribio na madodoso yanayoendelea. Pitia orodha ili kuona taarifa za msingi kuhusu vigezo vya wagombea, taratibu na fidia za kila jaribio.</p><p>Unaweza kuonyesha nia ya kushiriki katika jaribio fulani kwa kujiandikisha au kufungua dodoso lake. Ukipendelea kufanya hivyo baadaye au katika mazungumzo ya ana kwa ana, unaweza kuruka hatua hii na kukamilisha usajili wako.</p>"
 
 msgid "inquiry_title"
-msgstr "Fomu ya Kuuliza - %1"
+msgstr "Dodoso – %1"
 
 msgid "inquiry_description"
-msgstr "<p>Fomu ya uchunguzi imeundwa ili kuijaza kwa dakika chache na bila maandalizi. Kwa kuwa maelezo utakayotoa hapa yatatumika kukutambulisha kama mgombeaji, tafadhali toa maelezo sahihi na ya kina.</p>"
+msgstr "<p>Dodoso hili linaweza kujazwa kwa dakika chache bila maandalizi. Kwa kuwa taarifa utakazotoa hapa zitatumika kukutathmini kama mgombea, tafadhali toa taarifa sahihi na kamili.</p>"
+
 
 msgid "end_title"
 msgstr "Asante!"
 
 msgid "end_description"
-msgstr "<p>Asante kwa usajili wako. Tutawasiliana nawe hivi karibuni na tunatarajia kukualika kwenye tovuti ya majaribio kama mshiriki mpya.</p><p>Unaweza kupakua hati za PDF na data uliyotoa. Ili kuzuia ufutaji kiotomatiki, tafadhali wasilisha idhini yako ya faragha ya data iliyotiwa saini kwa ofisi ya tovuti kupitia barua au barua pepe hadi %1.</p>"
+msgstr "<p>Asante kwa kujisajili. Tutawasiliana nawe hivi karibuni na tunatarajia kukukaribisha katika kituo cha majaribio kama mshiriki mpya.</p><p>Unaweza kupakua nyaraka za PDF zenye taarifa ulizotoa. Tafadhali thibitisha kuhifadhiwa kwa taarifa zako kupitia kiungo kilicho kwenye barua pepe uliyopokea, au tuma ridhaa yako ya ulinzi wa taarifa iliyosainiwa kwa ofisi ya kituo kwa posta au barua pepe kabla ya %1.</p><p><b>Usajili wako umekamilika</b>, kujisajili mara kadhaa kunaongeza tu muda wa kuunganisha taarifa.</p>"
+
+msgid "end_listentry_description"
+msgstr "<p>Asante kwa kujaza madodoso.</p><p>Unaweza kupakua nyaraka za PDF zenye taarifa ulizotoa.</p>"
 
 msgid "invalid time"
-msgstr "wakati batili %1"
+msgstr "muda batili %1"
 
 msgid "invalid hour"
 msgstr "saa batili %1"
@@ -411,48 +460,47 @@ msgstr "mwaka batili %1"
 msgid "invalid day"
 msgstr "siku batili %1"
 
-
 msgid "file_upload_label"
-msgstr "Choose file"
+msgstr "Chagua faili"
 
 msgid "file_clear_label"
-msgstr "Clear file"
+msgstr "Ondoa faili"
 
 msgid "file_take_photo_label"
-msgstr "Capture photo"
+msgstr "Piga picha"
 
 msgid "file_link_label"
 msgstr "%s (%s)"
 
 msgid "file_size_limit_exceeded"
-msgstr "file exceeds the size limit of %1"
+msgstr "faili linazidi kikomo cha ukubwa cha %1"
 
 msgid "file_camera_label"
-msgstr "Camera"
+msgstr "Kamera"
 
 msgid "no_file_link_label"
-msgstr "<no file>"
+msgstr "<hakuna faili>"
 
 msgid "photo_cam_not_supported"
-msgstr "This browser does not support webcam access."
+msgstr "Kivinjari hiki hakiwezeshi matumizi ya kamera ya wavuti."
 
 msgid "photo_cam_insecure_context"
-msgstr "Webcam access requires a secure (HTTPS) connection."
+msgstr "Kutumia kamera ya wavuti kunahitaji muunganisho salama (HTTPS)."
 
 msgid "photo_cam_permission_denied"
-msgstr "Webcam access was denied. Please allow camera access for this site in the browser settings."
+msgstr "Ruhusa ya kutumia kamera ya wavuti imekataliwa. Tafadhali ruhusu tovuti hii itumie kamera katika mipangilio ya kivinjari."
 
 msgid "photo_cam_no_device"
-msgstr "No webcam found."
+msgstr "Hakuna kamera ya wavuti iliyopatikana."
 
 msgid "photo_cam_not_readable"
-msgstr "The webcam could not be started. It may be in use by another application or browser window."
+msgstr "Kamera ya wavuti imeshindwa kuanza. Huenda inatumiwa na programu nyingine au dirisha jingine la kivinjari."
 
 msgid "photo_cam_not_ready"
-msgstr "The webcam is not ready yet."
+msgstr "Kamera ya wavuti bado haiko tayari."
 
 msgid "photo_cam_error"
-msgstr "Webcam error: %1"
+msgstr "Hitilafu ya kamera ya wavuti: %1"
 
 msgid "photo_cam_device_label"
-msgstr "Camera"
+msgstr "Kamera"
