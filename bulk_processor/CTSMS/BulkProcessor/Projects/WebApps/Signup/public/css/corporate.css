@@ -48,3 +48,8 @@ h1 {
     font-size: 24px;
     font-weight: 500;
 }
+
+/* language menu: the check mark only at the selected language (fa-blank: other languages, keeps the width) */
+.fa-blank {
+    visibility: hidden;
+}
