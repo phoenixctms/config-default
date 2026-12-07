@@ -2,6 +2,8 @@
 #PATH=/sbin:/bin:/usr/sbin:/usr/bin
 #MAILTO=
 #HOME=/
+# the secret store, for secret:<name> values of the bulk-processor configs run from here (e.g. Render):
+CTSMS_SECRETS=/ctsms/secrets
 
 # For details see man 4 crontabs
 
