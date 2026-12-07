@@ -36,6 +36,7 @@ department_category: division
 #  - TRIAL_VIEW_USER_DEPARTMENT
 
 # the secret with the department password of a site (by its name l10n key), set once with: dbtool -ss departments/<key>;
+# dbtool -cdp -dlk <key> changes the department password and updates this secret (a change in the UI does not: then run -ss again);
 # a job runs as the tomcat user (group ctsms): chmod 750 /ctsms/secrets/departments, chmod 640 its files
 #department_password_secret: 'departments/%s'
 
