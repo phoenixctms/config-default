@@ -1,0 +1,2 @@
+The access is protected by two-factor authentication: after the password, a confirmation code is asked for, which is sent by e-mail to {email}. {trusted_hosts_hint}
+

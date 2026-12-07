@@ -1,0 +1,2 @@
+Der Zugang ist mit 2-Faktor-Authentifizierung geschützt: Nach dem Passwort wird ein Bestätigungscode abgefragt, der per SMS an {mobile} geschickt wird. {trusted_hosts_hint}
+
