@@ -1,0 +1,1 @@
+Der Bestätigungscode wird nur bei Zugriff von außerhalb des internen Netzwerks abgefragt.

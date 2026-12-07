@@ -1,0 +1,2 @@
+The access is protected by two-factor authentication: after the password, a confirmation code is asked for. Please install an authenticator app (e.g. "Google Authenticator") on your mobile phone beforehand. At the first logon with a confirmation code, a QR code is shown - scan it with the app; the app then generates the code. {trusted_hosts_hint}
+

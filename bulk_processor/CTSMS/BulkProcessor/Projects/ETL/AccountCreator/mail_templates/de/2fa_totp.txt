@@ -1,0 +1,2 @@
+Der Zugang ist mit 2-Faktor-Authentifizierung geschützt: Nach dem Passwort wird ein Bestätigungscode abgefragt. Bitte vorab eine Authenticator-App (z. B. "Google Authenticator") am Mobiltelefon installieren. Bei der ersten Anmeldung mit Bestätigungscode wird ein QR-Code angezeigt - diesen mit der App scannen; der Code wird danach mit der App erzeugt. {trusted_hosts_hint}
+

@@ -1,0 +1,1 @@
+The confirmation code is only asked for when accessing from outside the internal network.
