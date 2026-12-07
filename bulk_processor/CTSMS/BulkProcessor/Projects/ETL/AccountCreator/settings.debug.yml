@@ -29,11 +29,14 @@ department_category: division
 #mobile_contact_detail_type: mobile_phone_number
 #address_type: business
 #default_country: AUSTRIA
+# a new e-mail contact detail is marked for notification (always with the one-time codes by e-mail):
+#email_notify: 1
 # permission profiles of users without a parent user:
 #default_permission_profiles:
 #  - TRIAL_VIEW_USER_DEPARTMENT
 
-# the secret with the department password of a site (by its name l10n key), set once with: dbtool -ss departments/<key>
+# the secret with the department password of a site (by its name l10n key), set once with: dbtool -ss departments/<key>;
+# a job runs as the tomcat user (group ctsms): chmod 750 /ctsms/secrets/departments, chmod 640 its files
 #department_password_secret: 'departments/%s'
 
 # password settings if no parent (or ancestor) user has a password; the otp_type/password_validity columns override:
