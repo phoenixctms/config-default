@@ -24,7 +24,7 @@ default_role: project_staff
 # staff categories (name l10n keys) of created institution and department records:
 institution_category: institution
 department_category: division
-# contact detail/address types (name l10n keys), default: the first business e-mail, mobile phone and business address type:
+# staff contact detail types and address type (name l10n keys) of the e-mail, mobile phone and address columns:
 #email_contact_detail_type: business_email_address
 #mobile_contact_detail_type: mobile_phone_number
 #address_type: business
