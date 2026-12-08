@@ -54,6 +54,8 @@ ctsms_sites:
     phone_contact_detail_type: 'business_phone_number'
     email_contact_detail_type: 'business_email_address'
     address_type: 'business'
+    # instead of username/password: secret: 'signup/<name>', a file in /ctsms/secrets with username= and password=
+    # lines, read with each request, which ctsms updates after a password change of that user
     credentials:
       de:
         username: 'my_department_signup_de'
