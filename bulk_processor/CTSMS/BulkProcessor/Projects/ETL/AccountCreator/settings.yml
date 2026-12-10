@@ -17,6 +17,9 @@ lockfile: '/ctsms/process.trial%s.accounts.lock'
 #ldap_account_label: LDAP
 # the name of the OpenID provider in the mail text, as the ctsms setting oidc_<provider>_name:
 #oidc_account_label: OpenID Connect
+# one per provider, for ldap_account_label too:
+#oidc_account_label:
+#  <provider>: <name>
 #signature_email:
 # default: the first name of the running user's person
 #sender_first_name:
