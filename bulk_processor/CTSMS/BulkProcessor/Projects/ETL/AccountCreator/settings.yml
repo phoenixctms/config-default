@@ -2,19 +2,21 @@ ctsms_base_uri: 'https://127.0.0.1'
 
 lockfile: '/ctsms/process.trial%s.accounts.lock'
 
-# mail_templates/<locale>/{local,ldap,2fa_totp,2fa_email,2fa_sms,2fa_trusted_hosts}.txt next to process.pl:
+# mail_templates/<locale>/{local,ldap,oidc,2fa_totp,2fa_email,2fa_sms,2fa_trusted_hosts}.txt next to process.pl:
 #mail_templates_path:
 #default_language: en
 
 #account_import_filename:
 #account_trial_id: <trial id for a run on the command line without the trial column>
 
-# the users' authentication method if the auth_method column is empty (LOCAL, LDAP1, LDAP2):
+# the users' authentication method if the auth_method column is empty (LOCAL, LDAP1, LDAP2, OIDC):
 #auth_method: LOCAL
 # the local password LDAP users are asked for at their first logon:
 #ldap_local_password:
 # the name of the LDAP credentials in the mail text:
 #ldap_account_label: LDAP
+# the name of the OpenID provider in the mail text, as the ctsms setting oidc_name:
+#oidc_account_label: OpenID Connect
 #signature_email:
 # default: the first name of the running user's person
 #sender_first_name:

@@ -1,0 +1,21 @@
+Subject: Zugang zur Studie {trial}
+Hallo,
+
+Der Zugang zur Studie {trial} wurde eingerichtet. Bitte auf der Anmeldeseite auf "Anmelden mit {oidc_account_label}" klicken und anmelden als:
+
+  Benutzername: {username}
+
+Bei der ersten Anmeldung (auch in einem weiteren Browser) wird zusätzlich ein lokales Passwort abgefragt:
+
+  Lokales Passwort: {password}
+
+Die Studie ist mit folgendem Link erreichbar (bitte bookmarken):
+
+  {trial_link}
+
+{two_factor_hint}
+br,
+
+{sender_first_name}
+--
+{signature_email}

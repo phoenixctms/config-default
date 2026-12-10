@@ -1,0 +1,21 @@
+Subject: Access to the {trial} trial
+Hello,
+
+Your access to the {trial} trial has been set up. Click "Log in with {oidc_account_label}" on the login page and log in as:
+
+  Username: {username}
+
+At the first logon (or the first in another browser), a local password is asked for in addition:
+
+  Local password: {password}
+
+The trial can be reached with the following link (please bookmark it):
+
+  {trial_link}
+
+{two_factor_hint}
+Best regards,
+
+{sender_first_name}
+--
+{signature_email}
