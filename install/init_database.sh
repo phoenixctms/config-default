@@ -35,7 +35,7 @@ sudo -u ctsms /ctsms/dbtool.sh -cu -dlk my_department -dp "$DEPARTMENT_PASSWORD"
 sudo -u ctsms psql -U ctsms ctsms < /ctsms/install/sql/001_department_names.sql
 
 ###signup users (one per language): a random password each, stored with the user name as secret signup/<user> (username=
-###and password= lines), which Signup and Render read and ctsms updates after a password change of the user
+###and password= lines), which Signup reads and ctsms updates after a password change of the user
 for SIGNUP_LANG in de en da es fi fr hr hu it ja ko nl pt ro sk sl sv tr uk ru ln sw yo ig ff ar kg hi zh; do
   SIGNUP_USER="my_department_signup_$SIGNUP_LANG"
   SIGNUP_PASSWORD=$(cat /dev/urandom | tr -dc 'a-zA-Z0-9' | fold -w 32 | head -n 1)
@@ -43,7 +43,6 @@ for SIGNUP_LANG in de en da es fi fr hr hu it ja ko nl pt ro sk sl sv tr uk ru l
   printf 'username=%s\npassword=%s\n' "$SIGNUP_USER" "$SIGNUP_PASSWORD" | sudo -u ctsms /ctsms/dbtool.sh -ss "signup/$SIGNUP_USER"
 done
 sed -r -i "s|^( +)password: 'my_department_signup_([a-z]+)'|\1secret: 'signup/my_department_signup_\2'|" /ctsms/bulk_processor/CTSMS/BulkProcessor/Projects/WebApps/Signup/settings.yml
-sed -r -i "s|ctsmsrestapi_password.*|ctsmsrestapi_password = secret:signup/my_department_signup_en|" /ctsms/bulk_processor/CTSMS/BulkProcessor/Projects/Render/config.cfg
 
 CRON_PASSWORD=$(cat /dev/urandom | tr -dc 'a-zA-Z0-9' | fold -w 8 | head -n 1)
 # the cron user runs the site jobs (e.g. the weekly duplicate detection) and needs its site profile for them:
