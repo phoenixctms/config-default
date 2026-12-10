@@ -2,7 +2,7 @@
 #PATH=/sbin:/bin:/usr/sbin:/usr/bin
 #MAILTO=
 #HOME=/
-# the secret store, for secret:<name> values of the bulk-processor configs run from here (e.g. Render):
+# the secret store, for secret:<name> values of the bulk-processor configs:
 CTSMS_SECRETS=/ctsms/secrets
 
 # For details see man 4 crontabs
@@ -39,9 +39,6 @@ CTSMS_SECRETS=/ctsms/secrets
 */5 06-21 * * * ctsms nice /ctsms/dbtool.sh -sn -l 10 >> /ctsms/dbtool.log 2>&1
 
 #proband auto-delete: the site job "remove probands pending for auto-delete" (daily), created on the Jobs tab of a site where wanted
-
-#render stats:
-55 * * * * ctsms nice perl /ctsms/bulk_processor/CTSMS/BulkProcessor/Projects/Render/process.pl --task=create_journal_heatmap --task=create_logon_heatmap --task=cleanup_all -f
 
 #delete documents no longer in db
 #00 23 * * sun ctsms nice /ctsms/dbtool.sh -dm -f >> /ctsms/dbtool.log 2>&1
