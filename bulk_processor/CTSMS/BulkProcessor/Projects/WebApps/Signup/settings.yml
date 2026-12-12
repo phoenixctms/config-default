@@ -17,6 +17,13 @@ ctsms_base_uri: 'https://127.0.0.1:8080'
 google_site_verification:
 favicon: favicon.ico
 
+# sources added to directives of the content security policy of the pages, e.g. for a script of another host that the
+# views (layouts/js.tt) load. The policy allows scripts and styles of this web app only, no inline scripts and no
+# inline event handlers (views with them need script-src: "'unsafe-inline'").
+#content_security_policy:
+#  script-src: 'https://stats.example.org'
+#  connect-src: 'https://stats.example.org'
+
 address_show_province: 1
 address_show_country: 1
 address_country: 

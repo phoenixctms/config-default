@@ -26,8 +26,9 @@ redis_session:
   sock: '/var/run/redis/redis-server.sock'
   # session ttl, refreshed on every access (the default is 900), keep in line with session_expires
   expire: 1800
-session_secure: 0
-session_is_http_only: 0
+# the session cookie is sent over https only and is not readable by scripts
+session_secure: 1
+session_is_http_only: 1
 session_same_site: Lax
 #session_domain: .medunigraz.at
 session_expires: 1800

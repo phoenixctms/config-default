@@ -15,8 +15,9 @@ show_errors: 1
 #error_template: runtime_error
 
 session: YAML
+# plain http in development
 session_secure: 0
-session_is_http_only: 0
+session_is_http_only: 1
 session_same_site: Lax
 #session_domain: .medunigraz.at
 session_expires: 1800
