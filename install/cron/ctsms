@@ -47,4 +47,9 @@ CTSMS_SECRETS=/ctsms/secrets
 #delete signup uploads of abandoned sessions:
 30 * * * * www-data [ -d /var/lib/ctsms/bulk_processor/signup/uploads ] && find /var/lib/ctsms/bulk_processor/signup/uploads -maxdepth 1 -type f -name 'upload_*' -mmin +180 -delete
 
+#delete logs older than 3 years: tomcat's dated logs (debian's cron.daily only compresses them) and the bulk-processor logs
+#(one file per run; job runs remove their own, command line runs and signup processes do not):
+40 4 * * * root find /var/log/tomcat10 -maxdepth 1 -type f \( -name 'catalina.*.log.gz' -o -name 'localhost_access_log.*.txt.gz' \) -mtime +1095 -delete
+45 4 * * * root [ -d /var/lib/ctsms/bulk_processor ] && find /var/lib/ctsms/bulk_processor -mindepth 3 -maxdepth 3 -path '*/log/*' -type f -name '*.log' -mtime +1095 -delete
+
 #empty line at end:
