@@ -10,6 +10,7 @@ Please change the password yourself. The trial can be reached with the following
 
   {trial_link}
 
+{handbook_hint}
 {two_factor_hint}
 Best regards,
 

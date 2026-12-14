@@ -10,6 +10,7 @@ Passwort bitte selbst ändern. Die Studie ist mit folgendem Link erreichbar (bit
 
   {trial_link}
 
+{handbook_hint}
 {two_factor_hint}
 br,
 
