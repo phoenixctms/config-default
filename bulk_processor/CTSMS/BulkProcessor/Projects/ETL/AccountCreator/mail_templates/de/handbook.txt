@@ -1,0 +1,3 @@
+Das Benutzerhandbuch zur Studie ist hier zu finden:
+
+  {handbook_link}

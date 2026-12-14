@@ -2,7 +2,7 @@ ctsms_base_uri: 'https://127.0.0.1'
 
 lockfile: '/ctsms/process.trial%s.accounts.lock'
 
-# mail_templates/<locale>/{local,ldap,oidc,2fa_totp,2fa_email,2fa_sms,2fa_trusted_hosts}.txt next to process.pl:
+# mail_templates/<locale>/{local,ldap,oidc,2fa_totp,2fa_email,2fa_sms,2fa_trusted_hosts,handbook}.txt next to process.pl:
 #mail_templates_path:
 #default_language: en
 
@@ -24,6 +24,9 @@ lockfile: '/ctsms/process.trial%s.accounts.lock'
 #signature_email:
 # default: the first name of the running user's person
 #sender_first_name:
+# the user handbook of the trial in the mail text ({handbook_hint}): the active trial hyperlink of the user's site with an
+# address of this pattern, empty: none
+#handbook_link_pattern: '^https://www\.phoenixctms\.org/handbooks/'
 
 # team member role (name l10n key) if the role column is empty:
 default_role: project_staff

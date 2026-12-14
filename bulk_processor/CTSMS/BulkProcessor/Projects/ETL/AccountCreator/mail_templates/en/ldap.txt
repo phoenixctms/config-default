@@ -14,6 +14,7 @@ The trial can be reached with the following link (please bookmark it):
 
   {trial_link}
 
+{handbook_hint}
 {two_factor_hint}
 Best regards,
 

@@ -1,0 +1,3 @@
+The user handbook of the trial can be found here:
+
+  {handbook_link}

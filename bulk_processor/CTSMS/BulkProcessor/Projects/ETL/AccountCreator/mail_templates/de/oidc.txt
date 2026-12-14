@@ -13,6 +13,7 @@ Die Studie ist mit folgendem Link erreichbar (bitte bookmarken):
 
   {trial_link}
 
+{handbook_hint}
 {two_factor_hint}
 br,
 
