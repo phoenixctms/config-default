@@ -66,10 +66,10 @@ ctsms_sites:
     credentials:
       de:
         username: 'my_department_signup_de'
-        password: 'my_department_signup_de'
+        secret: 'signup/my_department_signup_de'
       en:
         username: 'my_department_signup_en'
-        password: 'my_department_signup_en'
+        secret: 'signup/my_department_signup_en'
       es:
         username: 'my_department_signup_es'
-        password: 'my_department_signup_es'
+        secret: 'signup/my_department_signup_es'

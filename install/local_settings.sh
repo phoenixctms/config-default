@@ -1,23 +1,17 @@
 #!/bin/bash
-# The settings of this host in the config files of /ctsms/bulk_processor. Run after the installation (init_database.sh) and
-# after each upgrade (upgrade.sh), which puts the original config files back.
+# What the config files cannot contain, as it depends on the host. Run after the installation (init_database.sh) and after
+# each upgrade (upgrade.sh), which puts the original config files back.
 
 PROJECTS=/ctsms/bulk_processor/CTSMS/BulkProcessor/Projects
 
-# Signup logs in with the stored credentials of the signup users (secret signup/<user>):
-for SECRET in /ctsms/secrets/signup/my_department_signup_*; do
-  if [ -f "$SECRET" ]; then
-    SIGNUP_USER=$(basename "$SECRET")
-    sed -r -i "s|^( +)password: '$SIGNUP_USER'|\1secret: 'signup/$SIGNUP_USER'|" "$PROJECTS/WebApps/Signup/settings.yml"
+# settings.yml of Signup refers to the stored logins of the signup users (secret signup/<user>). Installations from before
+# 2026-12-08 have none, and the password of these users is their name:
+for SIGNUP_USER in $(sed -r -n "s|^ +secret: 'signup/(my_department_signup_[a-z]+)'.*|\1|p" "$PROJECTS/WebApps/Signup/settings.yml"); do
+  if [ ! -f "/ctsms/secrets/signup/$SIGNUP_USER" ]; then
+    printf 'username=%s\npassword=%s\n' "$SIGNUP_USER" "$SIGNUP_USER" | sudo -u ctsms /ctsms/dbtool.sh -ss "signup/$SIGNUP_USER" \
+      || echo "WARNING: the login of $SIGNUP_USER could not be stored, Signup does not work without it - run this script again: $0"
   fi
 done
-
-# the ETL configs log in with the cron JWT (the secret is refreshed after a password change of the cron user):
-if [ -f /ctsms/secrets/cron/my_department ]; then
-  for PROJECT in Criteria Duplicates EcrfExporter EcrfImporter InquiryExporter InquiryImporter AccountCreator; do
-    sed -r -i "s|ctsmsrestapi_password.*|ctsmsrestapi_password = secret:cron/my_department|" "$PROJECTS/ETL/$PROJECT/config.cfg"
-  done
-fi
 
 # the address of this host for links, unless another one was set in the config files:
 IP=$(hostname -I | awk '{print $1}')
