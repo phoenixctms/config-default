@@ -42,7 +42,6 @@ for SIGNUP_LANG in de en da es fi fr hr hu it ja ko nl pt ro sk sl sv tr uk ru l
   sudo -u ctsms /ctsms/dbtool.sh -cu -dlk my_department -dp "$DEPARTMENT_PASSWORD" -u "$SIGNUP_USER" -p "$SIGNUP_PASSWORD" -ul "$SIGNUP_LANG" -pp "INVENTORY_VIEW_USER_DEPARTMENT,STAFF_DETAIL_IDENTITY,COURSE_VIEW_USER_DEPARTMENT,TRIAL_SIGNUP,PROBAND_SIGNUP,USER_ACTIVE_USER,INPUT_FIELD_VIEW,MASS_MAIL_SIGNUP,INVENTORY_NO_SEARCH,STAFF_NO_SEARCH,COURSE_NO_SEARCH,TRIAL_NO_SEARCH,PROBAND_NO_SEARCH,USER_NO_SEARCH,INPUT_FIELD_NO_SEARCH,MASS_MAIL_NO_SEARCH,DEPARTMENT_NO_ACCESS,DEPARTMENT_NO_SEARCH"
   printf 'username=%s\npassword=%s\n' "$SIGNUP_USER" "$SIGNUP_PASSWORD" | sudo -u ctsms /ctsms/dbtool.sh -ss "signup/$SIGNUP_USER"
 done
-sed -r -i "s|^( +)password: 'my_department_signup_([a-z]+)'|\1secret: 'signup/my_department_signup_\2'|" /ctsms/bulk_processor/CTSMS/BulkProcessor/Projects/WebApps/Signup/settings.yml
 
 CRON_PASSWORD=$(cat /dev/urandom | tr -dc 'a-zA-Z0-9' | fold -w 8 | head -n 1)
 # the cron user runs the site jobs (e.g. the weekly duplicate detection) and needs its site profile for them:
@@ -51,20 +50,10 @@ sudo -u ctsms /ctsms/dbtool.sh -cu -dlk my_department -dp "$DEPARTMENT_PASSWORD"
 sudo -u ctsms /ctsms/dbtool.sh -cjwt cron/my_department -u "my_department_cron" -p "$CRON_PASSWORD"
 # the site jobs (send mass mails, detect duplicate probands, deferred deletes), authored by the cron user:
 sudo -u ctsms psql -U ctsms ctsms < /ctsms/install/sql/002_site_jobs.sql
-# the ETL configs log in with the cron JWT (the secret is refreshed after a password change of the cron user):
-sed -r -i "s|ctsmsrestapi_password.*|ctsmsrestapi_password = secret:cron/my_department|" /ctsms/bulk_processor/CTSMS/BulkProcessor/Projects/ETL/Criteria/config.cfg
-sed -r -i "s|ctsmsrestapi_password.*|ctsmsrestapi_password = secret:cron/my_department|" /ctsms/bulk_processor/CTSMS/BulkProcessor/Projects/ETL/Duplicates/config.cfg
-sed -r -i "s|ctsmsrestapi_password.*|ctsmsrestapi_password = secret:cron/my_department|" /ctsms/bulk_processor/CTSMS/BulkProcessor/Projects/ETL/EcrfExporter/config.cfg
-sed -r -i "s|ctsmsrestapi_password.*|ctsmsrestapi_password = secret:cron/my_department|" /ctsms/bulk_processor/CTSMS/BulkProcessor/Projects/ETL/EcrfImporter/config.cfg
-sed -r -i "s|ctsmsrestapi_password.*|ctsmsrestapi_password = secret:cron/my_department|" /ctsms/bulk_processor/CTSMS/BulkProcessor/Projects/ETL/InquiryExporter/config.cfg
-sed -r -i "s|ctsmsrestapi_password.*|ctsmsrestapi_password = secret:cron/my_department|" /ctsms/bulk_processor/CTSMS/BulkProcessor/Projects/ETL/InquiryImporter/config.cfg
-sed -r -i "s|ctsmsrestapi_password.*|ctsmsrestapi_password = secret:cron/my_department|" /ctsms/bulk_processor/CTSMS/BulkProcessor/Projects/ETL/AccountCreator/config.cfg
 
 IP=$(hostname -I | awk '{print $1}')
-sed -r -i "s|ctsms_base_uri.*|ctsms_base_uri: 'https://${IP}'|" /ctsms/bulk_processor/CTSMS/BulkProcessor/Projects/ETL/EcrfExporter/settings.yml
-sed -r -i "s|ctsms_base_uri.*|ctsms_base_uri: 'https://${IP}'|" /ctsms/bulk_processor/CTSMS/BulkProcessor/Projects/ETL/EcrfImporter/settings.yml
-sed -r -i "s|ctsms_base_uri.*|ctsms_base_uri: 'https://${IP}'|" /ctsms/bulk_processor/CTSMS/BulkProcessor/Projects/ETL/InquiryExporter/settings.yml
-sed -r -i "s|ctsms_base_uri.*|ctsms_base_uri: 'https://${IP}'|" /ctsms/bulk_processor/CTSMS/BulkProcessor/Projects/WebApps/Signup/settings.yml
+chmod +rwx /ctsms/install/local_settings.sh
+/ctsms/install/local_settings.sh
 
 ###create some default queries/reports
 cd /ctsms/bulk_processor/CTSMS/BulkProcessor/Projects/ETL/Criteria
