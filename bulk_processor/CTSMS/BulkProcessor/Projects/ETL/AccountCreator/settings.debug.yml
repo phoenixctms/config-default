@@ -1,6 +1,6 @@
 ctsms_base_uri: 'http://127.0.0.1:8080/ctsms-web'
 
-lockfile: 'C:\ctsms\process.trial%s.accounts.lock'
+lockfile: 'C:\ctsms\process.accounts.lock'
 
 # mail_templates/<locale>/{local,ldap,2fa_totp,2fa_email,2fa_sms,2fa_trusted_hosts}.txt next to process.pl:
 #mail_templates_path:
@@ -12,8 +12,6 @@ lockfile: 'C:\ctsms\process.trial%s.accounts.lock'
 # the users' authentication method if the auth_method column is empty (LOCAL, LDAP, OIDC), and its provider:
 #auth_method: LOCAL
 #auth_provider:
-# the local password LDAP users are asked for at their first logon:
-#ldap_local_password:
 # the name of the LDAP credentials in the mail text:
 #ldap_account_label: LDAP
 #signature_email:
