@@ -8,7 +8,8 @@ PROJECTS=/ctsms/bulk_processor/CTSMS/BulkProcessor/Projects
 # 2026-12-08 have none, and the password of these users is their name:
 for SIGNUP_USER in $(sed -r -n "s|^ +secret: 'signup/(my_department_signup_[a-z]+)'.*|\1|p" "$PROJECTS/WebApps/Signup/settings.yml"); do
   if [ ! -f "/ctsms/secrets/signup/$SIGNUP_USER" ]; then
-    printf 'username=%s\npassword=%s\n' "$SIGNUP_USER" "$SIGNUP_USER" | sudo -u ctsms /ctsms/dbtool.sh -ss "signup/$SIGNUP_USER"
+    printf 'username=%s\npassword=%s\n' "$SIGNUP_USER" "$SIGNUP_USER" | sudo -u ctsms /ctsms/dbtool.sh -ss "signup/$SIGNUP_USER" \
+      || echo "WARNING: the login of $SIGNUP_USER could not be stored, Signup does not work without it - run this script again: $0"
   fi
 done
 
