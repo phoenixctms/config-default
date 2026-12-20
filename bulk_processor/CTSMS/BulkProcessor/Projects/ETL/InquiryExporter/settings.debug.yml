@@ -25,6 +25,8 @@ inquiry_data_row_block: 50
 inquiry_data_export_upload_folder: '/11. ProbandenInnen/11.6. Rekrutierung/'
 inquiry_data_export_sqlite_filename: 'inquiry_%s%s'
 inquiry_data_export_horizontal_csv_filename: 'inquiry_horizontal_%s%s'
+inquiry_data_export_sav_filename: 'inquiry_%s%s'
+inquiry_data_export_sas_filename: 'inquiry_%s%s'
 inquiry_data_export_xls_filename: 'inquiry_%s%s'
 inquiry_data_export_xlsx: 1
 #dbtool: 'D:\workspaces\ctsms\core\db\dbtool.bat'
