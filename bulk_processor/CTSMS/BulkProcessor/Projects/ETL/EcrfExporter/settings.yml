@@ -28,6 +28,8 @@ ecrf_probandlistentry_status_column_name: enrollment_status
 ecrf_data_export_upload_folder: '/4. CRF/eCRF Exports/'
 ecrf_data_export_sqlite_filename: 'ecrf_%s%s'
 ecrf_data_export_horizontal_csv_filename: 'ecrf_horizontal_%s%s'
+ecrf_data_export_sav_filename: 'ecrf_%s%s'
+ecrf_data_export_sas_filename: 'ecrf_%s%s'
 ecrf_data_export_xls_filename: 'ecrf_%s%s'
 ecrf_data_export_xlsx: 1
 #dbtool: 'D:\workspaces\ctsms\core\db\dbtool.bat'
