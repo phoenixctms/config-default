@@ -1,0 +1,496 @@
+msgid ""
+msgstr ""
+"Language: is_IS\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "lang"
+msgstr "is"
+
+msgid "lang_label"
+msgstr "Íslenska"
+
+msgid "page_title"
+msgstr "Klínískar rannsóknir"
+
+msgid "meta_description"
+msgstr "Þátttakendur óskast – skráðu þig núna í yfirstandandi klínískar rannsóknir."
+
+msgid "lead_label"
+msgstr "Nýliðun þátttakenda í klínískar rannsóknir"
+
+msgid "logo_label"
+msgstr "Mín CRO"
+
+msgid "copyright_label"
+msgstr "© 2026 Mín CRO"
+
+msgid "lanuage_menu_label"
+msgstr "Tungumál"
+
+msgid "session_timer_pattern"
+msgstr "Lýkur eftir %M:%S"
+#%H:
+#:%S"
+
+msgid "navigation_start_label"
+msgstr "Upphaf"
+
+msgid "navigation_proband_label"
+msgstr "Einstaklingur"
+
+msgid "navigation_contact_label"
+msgstr "Samskiptaupplýsingar"
+
+msgid "navigation_trial_label"
+msgstr "Rannsókn"
+
+msgid "navigation_inquiry_label"
+msgstr "Spurningalisti"
+
+msgid "navigation_inquiry_trial_label"
+msgstr "Spurningalisti – %1"
+
+#msgid "navigation_bankaccount_label"
+#msgstr "Bank Account"
+
+msgid "navigation_end_label"
+msgstr "Lokið"
+
+msgid "no_selection_label"
+msgstr "&nbsp;"
+
+msgid "wait_dlg_title"
+msgstr "Í vinnslu..."
+
+msgid "required_label"
+msgstr "áskilið"
+
+msgid "system_time_label"
+msgstr "(kerfistími – %1) "
+
+msgid "input_time_label"
+msgstr "(tími notanda – %1) "
+
+msgid "optional_label"
+msgstr "valfrjálst"
+
+msgid "male"
+msgstr "karl"
+
+msgid "female"
+msgstr "kona"
+
+msgid "diverse"
+msgstr "annað"
+
+msgid "mandatory_field_label"
+msgstr "áskilinn reitur"
+
+#msgid "reset_btn_label"
+#msgstr "Reset"
+
+msgid "save_next_btn_label"
+msgstr "Senda og halda áfram"
+
+msgid "save_done_btn_label"
+msgstr "Senda og ljúka"
+
+msgid "done_btn_label"
+msgstr "Ljúka"
+
+msgid "yes_btn_label"
+msgstr "Já"
+
+msgid "no_btn_label"
+msgstr "Nei"
+
+msgid "apply_calculated_value_btn_label"
+msgstr "Nota gildi"
+
+msgid "sketch_toggle_region_tooltip"
+msgstr "teikna/hreinsa svæði valkosta"
+
+msgid "sketch_draw_mode_tooltip"
+msgstr "veldu penna (teikna línur) eða strokleður (fjarlægja valdar línur)"
+
+msgid "sketch_undo_tooltip"
+msgstr "afturkalla"
+
+msgid "sketch_redo_tooltip"
+msgstr "endurtaka"
+
+msgid "sketch_clear_tooltip"
+msgstr "hreinsa allar línur"
+
+#sketch_color_picker_tooltip=select pen color
+
+msgid "sketch_pen_width_0_tooltip"
+msgstr "pennabreidd 12"
+
+msgid "sketch_pen_width_1_tooltip"
+msgstr "pennabreidd 6"
+
+msgid "sketch_pen_width_2_tooltip"
+msgstr "pennabreidd 3"
+
+msgid "sketch_pen_width_3_tooltip"
+msgstr "pennabreidd 0,8"
+
+msgid "sketch_pen_opacity_0_tooltip"
+msgstr "þekja penna 100%"
+
+msgid "sketch_pen_opacity_1_tooltip"
+msgstr "þekja penna 60%"
+
+msgid "sketch_pen_opacity_2_tooltip"
+msgstr "þekja penna 30%"
+
+msgid "finish_btn_label"
+msgstr "Klára"
+
+
+
+#msgid "hour_text"
+#msgstr "Hour"
+
+#msgid "minute_text"
+#msgstr "Minute"
+
+msgid "error_summary"
+msgstr "Villa:"
+
+msgid "error_no_proband_created"
+msgstr "byrjaðu á því að vista persónuupplýsingarnar þínar"
+
+msgid "error_no_contact_created"
+msgstr "vistaðu fyrst samskiptaupplýsingarnar þínar"
+
+msgid "error_no_trial_selected"
+msgstr "veldu fyrst rannsókn"
+
+msgid "error_inquiries_na"
+msgstr "veldu rannsókn með (virkum) spurningalista"
+
+msgid "error_trials_na"
+msgstr "veldu fyrst rannsóknarsetur sem er með rannsóknir"
+
+msgid "error_proband_create_rate_limit"
+msgstr "þátttakandi var nýlega skráður úr þessari tölvu, bíddu aðeins áður en þú reynir aftur"
+
+msgid "error_no_contact_details"
+msgstr "sláðu inn símanúmer"
+
+msgid "error_proband_not_agreed"
+msgstr "skýrt samþykki er nauðsynlegt til að halda áfram"
+
+msgid "error_invalid_listentry"
+msgstr "ógild færsla í þátttakendalista: %1"
+
+msgid "error_listentry_unknown_site"
+msgstr "ógilt rannsóknarsetur: %1"
+
+msgid "trial_sites_header"
+msgstr "Rannsóknarsetur"
+
+msgid "select_site_btn_label"
+msgstr "Skráning"
+
+
+msgid "express_consent_panel_title"
+msgstr "Skýrt samþykki"
+
+msgid "proband_agreed_label"
+msgstr "Ég samþykki að gögnin mín séu vistuð."
+
+msgid "proband_agreed_tooltip"
+msgstr "Veittu skýrt samþykki."
+
+msgid "proband_panel_title"
+msgstr "Persónuupplýsingar"
+
+msgid "proband_prefixed_titles_label"
+msgstr "Titlar á undan nafni:"
+
+msgid "proband_prefixed_titles_tooltip"
+msgstr "Hér getur þú tilgreint titla á undan nafni ef þú vilt."
+
+msgid "proband_first_name_label"
+msgstr "Fornafn:"
+
+msgid "proband_first_name_tooltip"
+msgstr "Fornafn er áskilið."
+
+msgid "proband_last_name_label"
+msgstr "Eftirnafn:"
+
+msgid "proband_last_name_tooltip"
+msgstr "Eftirnafn er áskilið."
+
+msgid "proband_postpositioned_titles_label"
+msgstr "Titlar á eftir nafni:"
+
+msgid "proband_postpositioned_titles_tooltip"
+msgstr "Hér getur þú tilgreint titla á eftir nafni ef þú vilt."
+
+msgid "proband_gender_label"
+msgstr "Kyn:"
+
+msgid "proband_gender_tooltip"
+msgstr "Kyn er áskilið."
+
+msgid "proband_dob_label"
+msgstr "Fæðingardagur:"
+
+msgid "proband_dob_tooltip"
+msgstr "Fæðingardagur er áskilinn (%1)."
+
+msgid "proband_citizenship_label"
+msgstr "Ríkisfang:"
+
+msgid "proband_citizenship_tooltip"
+msgstr "Hér getur þú tilgreint ríkisfang ef þú vilt."
+
+msgid "proband_comment"
+msgstr "Skráning %1 í gegnum %2\nfyrir rannsóknarsetrið '%3'\nrannsókn '%4'\nfrá IP-tölu %5\nmeð vafranum '%6'\nvísað frá %7"
+
+msgid "address_panel_title"
+msgstr "Heimilisfang"
+
+msgid "proband_address_country_name_label"
+msgstr "Land:"
+
+msgid "proband_address_country_name_tooltip"
+msgstr "Land er áskilinn hluti póstfangsins."
+
+msgid "proband_address_province_label"
+msgstr "Landshluti:"
+
+msgid "proband_address_province_tooltip"
+msgstr "Landshluti/fylki er áskilinn hluti póstfangsins."
+
+msgid "proband_address_zip_code_label"
+msgstr "Póstnúmer:"
+
+msgid "proband_address_zip_code_tooltip"
+msgstr "Póstnúmer er áskilinn hluti póstfangsins."
+
+msgid "proband_address_city_name_label"
+msgstr "Staður:"
+
+msgid "proband_address_city_name_tooltip"
+msgstr "Staður er áskilinn hluti póstfangsins."
+
+msgid "proband_address_street_name_label"
+msgstr "Gata:"
+
+msgid "proband_address_street_name_tooltip"
+msgstr "Gata er áskilinn hluti póstfangsins."
+
+msgid "proband_address_house_number_label"
+msgstr "Húsnúmer:"
+
+msgid "proband_address_house_number_tooltip"
+msgstr "Húsnúmer er áskilinn hluti póstfangsins."
+
+msgid "proband_address_entrance_label"
+msgstr "Inngangur:"
+
+msgid "proband_address_entrance_tooltip"
+msgstr "Inngangur (stigagangur, hús, álma) er valfrjáls hluti póstfangsins."
+
+msgid "proband_address_door_number_label"
+msgstr "Íbúð:"
+
+msgid "proband_address_door_number_tooltip"
+msgstr "Íbúðarnúmer er valfrjáls hluti póstfangsins."
+
+msgid "contact_details_panel_title"
+msgstr "Sími og netfang"
+
+msgid "proband_phone_label"
+msgstr "Sími:"
+
+msgid "proband_phone_tooltip"
+msgstr "Símanúmer á sniðinu '0699 1234567' eða '0316 38573000'."
+
+msgid "proband_phone_notify_label"
+msgstr "láta vita"
+
+msgid "proband_email_label"
+msgstr "Netfang:"
+
+msgid "proband_email_tooltip"
+msgstr "Netfang á sniðinu 'max.mustermann@phoenixctms.org'."
+
+msgid "proband_email_notify_label"
+msgstr "láta vita"
+
+msgid "proband_email_notify_tooltip"
+msgstr "Leyfa að þér sé sendur tölvupóstur."
+
+msgid "proband_phone_notify_tooltip"
+msgstr "Leyfa að þér séu send SMS-skilaboð."
+
+msgid "trial_search_label"
+msgstr "Leita að rannsóknum:"
+
+msgid "trials_search_tooltip"
+msgstr "Leita í lýsingum rannsókna og lista yfir mögulega þátttakendur."
+
+msgid "trials_grid_header"
+msgstr "Rannsóknir/listar yfir mögulega þátttakendur"
+
+msgid "trials_grid_empty_message"
+msgstr "engar rannsóknir eða listar yfir mögulega þátttakendur fundust"
+
+msgid "open_inquiries_btn_label"
+msgstr "Opna spurningalista"
+
+msgid "signup_btn_label"
+msgstr "Skrá mig"
+
+
+
+msgid "inquiries_grid_header"
+msgstr "Spurningalisti – %1"
+
+msgid "incomplete_dlg_title"
+msgstr "Spurningalistinn er ekki fullkláraður"
+
+msgid "incomplete_dlg_prompt"
+msgstr "Skoðaðu allar síður spurningalistans.<br/>Viltu samt ljúka?"
+
+msgid "inquiries_pbar_template"
+msgstr "sent: %d/%d"
+
+msgid "inquiryform_blank_btn_label"
+msgstr "Opna sem PDF"
+
+msgid "inquiries_prev_btn_label"
+msgstr "Velja rannsókn"
+
+msgid "probandletter_btn_label"
+msgstr "Opna persónuverndarsamþykki sem PDF"
+
+msgid "inquiryforms_btn_label"
+msgstr "Opna útfyllta spurningalista sem PDF"
+
+
+msgid "404_title"
+msgstr "Umbeðin síða er ekki tiltæk"
+
+msgid "404_description"
+msgstr "<p>Því miður fannst síðan sem þú baðst um ekki á þessum vef. Hugsanlega smelltir þú á ranga eða úrelta vefslóð.</p><p>Þú getur farið aftur á <a href=\"/\">forsíðu</a> vefsins með því að smella á merkið efst á síðunni.</p>"
+
+
+msgid "start_title"
+msgstr "Nýliðun þátttakenda í klínískar rannsóknir"
+
+msgid "start_description"
+msgstr "<p>Til að þróa nýjar aðferðir við greiningu og meðferð þarf klínískar rannsóknir og sjálfboðaliða. Á þessum vef finnur þú yfirlit yfir yfirstandandi rannsóknir og getur tekið þátt í þeim.</p><p>Með skráningunni bætist þú í miðlæga gagnagrunninn. Þannig getum við haft samband við þig og að lokum innritað þig sem mögulegan þátttakanda í yfirstandandi eða komandi rannsóknir (eins lengi og þú vilt).</p><p>Byrjaðu skráninguna hjá einhverju rannsóknarsetranna hér fyrir neðan.</p>"
+
+
+msgid "proband_title"
+msgstr "Persónuupplýsingar"
+
+msgid "proband_description"
+msgstr "<p>Í fyrsta skrefinu sendir þú okkur helstu persónuupplýsingar þínar: nafn, kyn og fæðingardag.</p>"
+
+
+msgid "contact_title"
+msgstr "Samskiptaupplýsingar"
+
+msgid "contact_description"
+msgstr "<p>Í öðru skrefinu sendir þú okkur samskiptaupplýsingar þínar: póstfang, símanúmer og netfang.</p><p>Starfsmaður getur þá haft samband við þig til að fá skýrt samþykki þitt fyrir því að gögnin þín séu vistuð. Í þessu fyrsta samtali færðu upplýsingar um hvernig innritun fer fram á rannsóknarsetrinu.</p><p>Upplýsingarnar þínar njóta persónuverndar og aðeins starfsfólk rannsóknarsetursins getur skoðað þær.</p>"
+
+
+msgid "trial_title"
+msgstr "Yfirstandandi rannsóknir"
+
+msgid "trial_description"
+msgstr "<p>Í þriðja skrefinu sérðu yfirlit yfir yfirstandandi rannsóknir og spurningalista. Skoðaðu listann til að sjá grunnupplýsingar um skilyrði fyrir þátttöku, framkvæmd og þóknanir einstakra rannsókna.</p><p>Þú getur sýnt áhuga á þátttöku í tiltekinni rannsókn með því að skrá þig eða opna spurningalista hennar. Ef þú vilt frekar gera þetta síðar eða í beinu samtali geturðu sleppt þessu og lokið skráningunni.</p>"
+
+msgid "inquiry_title"
+msgstr "Spurningalisti – %1"
+
+msgid "inquiry_description"
+msgstr "<p>Það tekur aðeins nokkrar mínútur að fylla út spurningalistann og enginn undirbúningur er nauðsynlegur. Þar sem upplýsingarnar sem þú gefur hér eru notaðar til að meta hvort þú hentir sem þátttakandi biðjum við þig að gefa réttar og ítarlegar upplýsingar.</p>"
+
+
+msgid "end_title"
+msgstr "Takk fyrir!"
+
+msgid "end_description"
+msgstr "<p>Takk fyrir skráninguna. Við höfum samband við þig fljótlega og hlökkum til að taka á móti þér á rannsóknarsetrinu sem nýjum þátttakanda.</p><p>Þú getur sótt PDF-skjöl með upplýsingunum sem þú gafst upp. Staðfestu að gögnin þín megi vista með tenglinum í tölvupóstinum sem þú fékkst, eða sendu undirritað persónuverndarsamþykki þitt til skrifstofu rannsóknarsetursins með pósti eða tölvupósti í síðasta lagi %1.</p><p><b>Skráningu þinni er lokið</b>, endurteknar skráningar lengja aðeins tímann sem það tekur að sameina gögnin.</p>"
+
+msgid "end_listentry_description"
+msgstr "<p>Takk fyrir að svara spurningalistunum.</p><p>Þú getur sótt PDF-skjöl með upplýsingunum sem þú gafst upp.</p>"
+
+msgid "invalid time"
+msgstr "ógildur tími %1"
+
+msgid "invalid hour"
+msgstr "ógild klukkustund %1"
+
+msgid "invalid minute"
+msgstr "ógild mínúta %1"
+
+msgid "invalid second"
+msgstr "ógild sekúnda %1"
+
+msgid "invalid date"
+msgstr "ógild dagsetning %1"
+
+msgid "invalid month"
+msgstr "ógildur mánuður %1"
+
+msgid "invalid year"
+msgstr "ógilt ár %1"
+
+msgid "invalid day"
+msgstr "ógildur dagur %1"
+
+msgid "file_upload_label"
+msgstr "Velja skrá"
+
+msgid "file_clear_label"
+msgstr "Hreinsa skrá"
+
+msgid "file_take_photo_label"
+msgstr "Taka mynd"
+
+msgid "file_link_label"
+msgstr "%s (%s)"
+
+msgid "file_size_limit_exceeded"
+msgstr "skráin er stærri en hámarksstærðin %1"
+
+msgid "file_camera_label"
+msgstr "Myndavél"
+
+msgid "no_file_link_label"
+msgstr "<engin skrá>"
+
+msgid "photo_cam_not_supported"
+msgstr "Þessi vafri styður ekki aðgang að vefmyndavél."
+
+msgid "photo_cam_insecure_context"
+msgstr "Aðgangur að vefmyndavélinni krefst öruggrar (HTTPS) tengingar."
+
+msgid "photo_cam_permission_denied"
+msgstr "Aðgangi að vefmyndavélinni var hafnað. Leyfðu aðgang að myndavélinni fyrir þennan vef í stillingum vafrans."
+
+msgid "photo_cam_no_device"
+msgstr "Engin vefmyndavél fannst."
+
+msgid "photo_cam_not_readable"
+msgstr "Ekki tókst að ræsa vefmyndavélina. Hugsanlega er hún í notkun í öðru forriti eða vafraglugga."
+
+msgid "photo_cam_not_ready"
+msgstr "Vefmyndavélin er ekki tilbúin enn."
+
+msgid "photo_cam_error"
+msgstr "Villa í vefmyndavél: %1"
+
+msgid "photo_cam_device_label"
+msgstr "Myndavél"
