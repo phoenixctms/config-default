@@ -60,6 +60,9 @@ msgstr "Wird verarbeitet..."
 msgid "required_label"
 msgstr "erforderlich"
 
+msgid "float_precision_label"
+msgstr "Nachkommastellen: höchstens %1."
+
 msgid "system_time_label"
 msgstr "(Systemzeitzone - %1) "
 
