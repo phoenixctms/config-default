@@ -64,6 +64,9 @@ msgstr "Processing..."
 msgid "required_label"
 msgstr "required"
 
+msgid "float_precision_label"
+msgstr "Decimal places: %1 at most."
+
 msgid "system_time_label"
 msgstr "(system time - %1) "
 
