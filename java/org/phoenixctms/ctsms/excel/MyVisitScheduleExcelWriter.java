@@ -55,7 +55,6 @@ public class MyVisitScheduleExcelWriter extends VisitScheduleExcelWriter {
 	private TrialOutVO trial;
 	private ProbandOutVO proband;
 	private ProbandAddressOutVO address;
-	private Styles style;
 	private static final String VISIT_SCHEDULE_EXCEL_FILENAME_TRIAL = "trial_";
 	private static final String VISIT_SCHEDULE_EXCEL_FILENAME_PROBAND = "proband_";
 	public static final String RECENT_PROBAND_LIST_STATUS_ENTRY = "_RECENT_PROBAND_LIST_STATUS_ENTRY";
