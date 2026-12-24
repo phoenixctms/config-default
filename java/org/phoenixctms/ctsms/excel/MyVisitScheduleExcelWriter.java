@@ -5,10 +5,7 @@ import java.util.ArrayList;
 import java.util.Collection;
 import java.util.HashMap;
 
-import jxl.HeaderFooter;
-import jxl.WorkbookSettings;
-import jxl.write.WritableSheet;
-
+import org.apache.poi.ss.usermodel.Sheet;
 import org.phoenixctms.ctsms.enumeration.Color;
 import org.phoenixctms.ctsms.util.CommonUtil;
 import org.phoenixctms.ctsms.util.CoreUtil;
@@ -58,7 +55,6 @@ public class MyVisitScheduleExcelWriter extends VisitScheduleExcelWriter {
 	private TrialOutVO trial;
 	private ProbandOutVO proband;
 	private ProbandAddressOutVO address;
-	private Styles style;
 	private static final String VISIT_SCHEDULE_EXCEL_FILENAME_TRIAL = "trial_";
 	private static final String VISIT_SCHEDULE_EXCEL_FILENAME_PROBAND = "proband_";
 	public static final String RECENT_PROBAND_LIST_STATUS_ENTRY = "_RECENT_PROBAND_LIST_STATUS_ENTRY";
@@ -70,7 +66,7 @@ public class MyVisitScheduleExcelWriter extends VisitScheduleExcelWriter {
 		getSpreadSheetWriters().add(createSpreadSheetWriter(omitFields));
 	}
 
-	protected void appendHeaderFooter(HeaderFooter header, HeaderFooter footer) throws Exception {
+	protected void appendHeaderFooter(ExcelHeaderFooter header, ExcelHeaderFooter footer) throws Exception {
 		String temp;
 		header.getLeft().clear();
 		temp = CommonUtil.trialOutVOToString(trial) + " (test)"; //modified for this customer renderer example ...
@@ -146,7 +142,7 @@ public class MyVisitScheduleExcelWriter extends VisitScheduleExcelWriter {
 	}
 
 	@Override
-	public void applySpreadsheetSettings(WritableSheet spreadSheet, int sheetIndex) throws Exception {
+	public void applySpreadsheetSettings(Sheet spreadSheet, int sheetIndex) throws Exception {
 		Integer scaleFactor = null;
 		switch (style) {
 			case TRIAL_VISIT_SCHEDULE:
@@ -154,7 +150,7 @@ public class MyVisitScheduleExcelWriter extends VisitScheduleExcelWriter {
 						MyVisitScheduleExcelDefaultSettings.TRIAL_VISIT_SCHEDULE_SCALE_FACTOR);
 				if (Settings.getBoolean(MyVisitScheduleExcelSettingCodes.TRIAL_VISIT_SCHEDULE_APPEND_HEADER_FOOTER, Bundle.VISIT_SCHEDULE_EXCEL,
 						MyVisitScheduleExcelDefaultSettings.TRIAL_VISIT_SCHEDULE_APPEND_HEADER_FOOTER)) {
-					appendHeaderFooter(spreadSheet.getSettings().getHeader(), spreadSheet.getSettings().getFooter());
+					applyHeaderFooter(spreadSheet);
 				}
 				break;
 			case PROBAND_VISIT_SCHEDULE:
@@ -162,7 +158,7 @@ public class MyVisitScheduleExcelWriter extends VisitScheduleExcelWriter {
 						MyVisitScheduleExcelDefaultSettings.PROBAND_VISIT_SCHEDULE_SCALE_FACTOR);
 				if (Settings.getBoolean(MyVisitScheduleExcelSettingCodes.PROBAND_VISIT_SCHEDULE_APPEND_HEADER_FOOTER, Bundle.VISIT_SCHEDULE_EXCEL,
 						MyVisitScheduleExcelDefaultSettings.PROBAND_VISIT_SCHEDULE_APPEND_HEADER_FOOTER)) {
-					appendHeaderFooter(spreadSheet.getSettings().getHeader(), spreadSheet.getSettings().getFooter());
+					applyHeaderFooter(spreadSheet);
 				}
 				break;
 			case PROBAND_TRIAL_VISIT_SCHEDULE:
@@ -170,7 +166,7 @@ public class MyVisitScheduleExcelWriter extends VisitScheduleExcelWriter {
 						MyVisitScheduleExcelDefaultSettings.PROBAND_TRIAL_VISIT_SCHEDULE_SCALE_FACTOR);
 				if (Settings.getBoolean(MyVisitScheduleExcelSettingCodes.PROBAND_TRIAL_VISIT_SCHEDULE_APPEND_HEADER_FOOTER, Bundle.VISIT_SCHEDULE_EXCEL,
 						MyVisitScheduleExcelDefaultSettings.PROBAND_TRIAL_VISIT_SCHEDULE_APPEND_HEADER_FOOTER)) {
-					appendHeaderFooter(spreadSheet.getSettings().getHeader(), spreadSheet.getSettings().getFooter());
+					applyHeaderFooter(spreadSheet);
 				}
 				break;
 			case TRAVEL_EXPENSES_VISIT_SCHEDULE:
@@ -178,18 +174,14 @@ public class MyVisitScheduleExcelWriter extends VisitScheduleExcelWriter {
 						MyVisitScheduleExcelDefaultSettings.TRAVEL_EXPENSES_VISIT_SCHEDULE_SCALE_FACTOR);
 				if (Settings.getBoolean(MyVisitScheduleExcelSettingCodes.TRAVEL_EXPENSES_VISIT_SCHEDULE_APPEND_HEADER_FOOTER, Bundle.VISIT_SCHEDULE_EXCEL,
 						MyVisitScheduleExcelDefaultSettings.TRAVEL_EXPENSES_VISIT_SCHEDULE_APPEND_HEADER_FOOTER)) {
-					appendHeaderFooter(spreadSheet.getSettings().getHeader(), spreadSheet.getSettings().getFooter());
+					applyHeaderFooter(spreadSheet);
 				}
 				break;
 			default:
 		}
 		if (scaleFactor != null && scaleFactor.intValue() > 0) {
-			spreadSheet.getSettings().setScaleFactor(scaleFactor);
+			setScaleFactor(spreadSheet, scaleFactor);
 		}
-	}
-
-	@Override
-	protected void applyWorkbookSettings(WorkbookSettings settings) {
 	}
 
 	protected SpreadSheetWriter createSpreadSheetWriter(boolean omitFields) {
@@ -207,10 +199,14 @@ public class MyVisitScheduleExcelWriter extends VisitScheduleExcelWriter {
 								MyVisitScheduleExcelDefaultSettings.TRIAL_VISIT_SCHEDULE_WRITEHEAD),
 						Settings.getIntNullable(MyVisitScheduleExcelSettingCodes.TRIAL_VISIT_SCHEDULE_PAGE_BREAK_AT_ROW, Bundle.VISIT_SCHEDULE_EXCEL,
 								MyVisitScheduleExcelDefaultSettings.TRIAL_VISIT_SCHEDULE_PAGE_BREAK_AT_ROW),
+						null,
+						null,
+						null,
 						Settings.getBoolean(MyVisitScheduleExcelSettingCodes.TRIAL_VISIT_SCHEDULE_ROW_COLORS, Bundle.VISIT_SCHEDULE_EXCEL,
 								MyVisitScheduleExcelDefaultSettings.TRIAL_VISIT_SCHEDULE_ROW_COLORS),
 						Settings.getExcelCellFormat(MyVisitScheduleExcelSettingCodes.TRIAL_VISIT_SCHEDULE_HEAD_FORMAT, Bundle.VISIT_SCHEDULE_EXCEL,
 								MyVisitScheduleExcelDefaultSettings.TRIAL_VISIT_SCHEDULE_HEAD_FORMAT),
+						ExcelCellFormat.getDefaultGroupLabelFormat(),
 						Settings.getExcelCellFormat(MyVisitScheduleExcelSettingCodes.TRIAL_VISIT_SCHEDULE_ROW_FORMAT, Bundle.VISIT_SCHEDULE_EXCEL,
 								MyVisitScheduleExcelDefaultSettings.TRIAL_VISIT_SCHEDULE_ROW_FORMAT));
 			case PROBAND_VISIT_SCHEDULE:
@@ -226,10 +222,14 @@ public class MyVisitScheduleExcelWriter extends VisitScheduleExcelWriter {
 								MyVisitScheduleExcelDefaultSettings.PROBAND_VISIT_SCHEDULE_WRITEHEAD),
 						Settings.getIntNullable(MyVisitScheduleExcelSettingCodes.PROBAND_VISIT_SCHEDULE_PAGE_BREAK_AT_ROW, Bundle.VISIT_SCHEDULE_EXCEL,
 								MyVisitScheduleExcelDefaultSettings.PROBAND_VISIT_SCHEDULE_PAGE_BREAK_AT_ROW),
+						null,
+						null,
+						null,
 						Settings.getBoolean(MyVisitScheduleExcelSettingCodes.PROBAND_VISIT_SCHEDULE_ROW_COLORS, Bundle.VISIT_SCHEDULE_EXCEL,
 								MyVisitScheduleExcelDefaultSettings.PROBAND_VISIT_SCHEDULE_ROW_COLORS),
 						Settings.getExcelCellFormat(MyVisitScheduleExcelSettingCodes.PROBAND_VISIT_SCHEDULE_HEAD_FORMAT, Bundle.VISIT_SCHEDULE_EXCEL,
 								MyVisitScheduleExcelDefaultSettings.PROBAND_VISIT_SCHEDULE_HEAD_FORMAT),
+						ExcelCellFormat.getDefaultGroupLabelFormat(),
 						Settings.getExcelCellFormat(MyVisitScheduleExcelSettingCodes.PROBAND_VISIT_SCHEDULE_ROW_FORMAT, Bundle.VISIT_SCHEDULE_EXCEL,
 								MyVisitScheduleExcelDefaultSettings.PROBAND_VISIT_SCHEDULE_ROW_FORMAT));
 			case PROBAND_TRIAL_VISIT_SCHEDULE:
@@ -245,10 +245,14 @@ public class MyVisitScheduleExcelWriter extends VisitScheduleExcelWriter {
 								MyVisitScheduleExcelDefaultSettings.PROBAND_TRIAL_VISIT_SCHEDULE_WRITEHEAD),
 						Settings.getIntNullable(MyVisitScheduleExcelSettingCodes.PROBAND_TRIAL_VISIT_SCHEDULE_PAGE_BREAK_AT_ROW, Bundle.VISIT_SCHEDULE_EXCEL,
 								MyVisitScheduleExcelDefaultSettings.PROBAND_TRIAL_VISIT_SCHEDULE_PAGE_BREAK_AT_ROW),
+						null,
+						null,
+						null,
 						Settings.getBoolean(MyVisitScheduleExcelSettingCodes.PROBAND_TRIAL_VISIT_SCHEDULE_ROW_COLORS, Bundle.VISIT_SCHEDULE_EXCEL,
 								MyVisitScheduleExcelDefaultSettings.PROBAND_TRIAL_VISIT_SCHEDULE_ROW_COLORS),
 						Settings.getExcelCellFormat(MyVisitScheduleExcelSettingCodes.PROBAND_TRIAL_VISIT_SCHEDULE_HEAD_FORMAT, Bundle.VISIT_SCHEDULE_EXCEL,
 								MyVisitScheduleExcelDefaultSettings.PROBAND_TRIAL_VISIT_SCHEDULE_HEAD_FORMAT),
+						ExcelCellFormat.getDefaultGroupLabelFormat(),
 						Settings.getExcelCellFormat(MyVisitScheduleExcelSettingCodes.PROBAND_TRIAL_VISIT_SCHEDULE_ROW_FORMAT, Bundle.VISIT_SCHEDULE_EXCEL,
 								MyVisitScheduleExcelDefaultSettings.PROBAND_TRIAL_VISIT_SCHEDULE_ROW_FORMAT));
 			case TRAVEL_EXPENSES_VISIT_SCHEDULE:
@@ -264,10 +268,14 @@ public class MyVisitScheduleExcelWriter extends VisitScheduleExcelWriter {
 								MyVisitScheduleExcelDefaultSettings.TRAVEL_EXPENSES_VISIT_SCHEDULE_WRITEHEAD),
 						Settings.getIntNullable(MyVisitScheduleExcelSettingCodes.TRAVEL_EXPENSES_VISIT_SCHEDULE_PAGE_BREAK_AT_ROW, Bundle.VISIT_SCHEDULE_EXCEL,
 								MyVisitScheduleExcelDefaultSettings.TRAVEL_EXPENSES_VISIT_SCHEDULE_PAGE_BREAK_AT_ROW),
+						null,
+						null,
+						null,
 						Settings.getBoolean(MyVisitScheduleExcelSettingCodes.TRAVEL_EXPENSES_VISIT_SCHEDULE_ROW_COLORS, Bundle.VISIT_SCHEDULE_EXCEL,
 								MyVisitScheduleExcelDefaultSettings.TRAVEL_EXPENSES_VISIT_SCHEDULE_ROW_COLORS),
 						Settings.getExcelCellFormat(MyVisitScheduleExcelSettingCodes.TRAVEL_EXPENSES_VISIT_SCHEDULE_HEAD_FORMAT, Bundle.VISIT_SCHEDULE_EXCEL,
 								MyVisitScheduleExcelDefaultSettings.TRAVEL_EXPENSES_VISIT_SCHEDULE_HEAD_FORMAT),
+						ExcelCellFormat.getDefaultGroupLabelFormat(),
 						Settings.getExcelCellFormat(MyVisitScheduleExcelSettingCodes.TRAVEL_EXPENSES_VISIT_SCHEDULE_ROW_FORMAT, Bundle.VISIT_SCHEDULE_EXCEL,
 								MyVisitScheduleExcelDefaultSettings.TRAVEL_EXPENSES_VISIT_SCHEDULE_ROW_FORMAT));
 			default:
@@ -279,8 +287,12 @@ public class MyVisitScheduleExcelWriter extends VisitScheduleExcelWriter {
 						false,
 						true,
 						null,
+						null,
+						null,
+						null,
 						true,
 						ExcelCellFormat.getDefaultHeadFormat(),
+						ExcelCellFormat.getDefaultGroupLabelFormat(),
 						ExcelCellFormat.getDefaultRowFormat());
 		}
 	}
@@ -459,7 +471,7 @@ public class MyVisitScheduleExcelWriter extends VisitScheduleExcelWriter {
 	}
 
 	@Override
-	public Color voToColor(Object vo) {
+	public Color voToRowColor(Object vo) {
 		if (vo instanceof VisitScheduleItemOutVO) {
 			VisitScheduleItemOutVO visitScheduleItem = (VisitScheduleItemOutVO) vo;
 			Object distinctVo = getDistinctFieldRows().get(visitScheduleItem.getId()).get(RECENT_PROBAND_LIST_STATUS_ENTRY);
