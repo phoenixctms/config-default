@@ -1,7 +1,7 @@
 -- Site names: moved from properties/ctsms-departments*.properties into the database (ctsms department module, ctsms#590),
 -- where they are edited on the L10n tab of a site. First revision per language, only if there is none yet.
 -- No author (the revision was written by this script, not by a user), so it is applied on a fresh install too (ctsms#621).
-insert into L10N_TEXT
+insert into BUNDLE_TEXT
  (id, bundle, locale, text, version, modified_timestamp, modified_user_fk)
 select
  nextval('hibernate_sequence'),
@@ -12,9 +12,9 @@ $names$,
  0,
  now(),
  null
-where not exists (select 1 from L10N_TEXT where bundle = 'DEPARTMENT_NAMES' and locale = '');
+where not exists (select 1 from BUNDLE_TEXT where bundle = 'DEPARTMENT_NAMES' and locale = '');
 
-insert into L10N_TEXT
+insert into BUNDLE_TEXT
  (id, bundle, locale, text, version, modified_timestamp, modified_user_fk)
 select
  nextval('hibernate_sequence'),
@@ -25,4 +25,4 @@ $names$,
  0,
  now(),
  null
-where not exists (select 1 from L10N_TEXT where bundle = 'DEPARTMENT_NAMES' and locale = 'de');
+where not exists (select 1 from BUNDLE_TEXT where bundle = 'DEPARTMENT_NAMES' and locale = 'de');
