@@ -1,0 +1,499 @@
+msgid ""
+msgstr ""
+"Language: sq_AL\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "lang"
+msgstr "sq"
+
+msgid "lang_label"
+msgstr "Shqip"
+
+msgid "page_title"
+msgstr "Prova klinike"
+
+msgid "meta_description"
+msgstr "Kërkohen pjesëmarrës - regjistrohuni tani për provat klinike në vazhdim."
+
+msgid "lead_label"
+msgstr "Rekrutimi për prova klinike"
+
+msgid "logo_label"
+msgstr "My CRO"
+
+msgid "copyright_label"
+msgstr "© 2026 My CRO"
+
+msgid "lanuage_menu_label"
+msgstr "Gjuha"
+
+msgid "session_timer_pattern"
+msgstr "Përfundon pas %M:%S"
+#%H:
+#:%S"
+
+msgid "navigation_start_label"
+msgstr "Fillimi"
+
+msgid "navigation_proband_label"
+msgstr "Personi"
+
+msgid "navigation_contact_label"
+msgstr "Të dhënat e kontaktit"
+
+msgid "navigation_trial_label"
+msgstr "Prova klinike"
+
+msgid "navigation_inquiry_label"
+msgstr "Pyetësori"
+
+msgid "navigation_inquiry_trial_label"
+msgstr "Pyetësori - %1"
+
+#msgid "navigation_bankaccount_label"
+#msgstr "Llogaria bankare"
+
+msgid "navigation_end_label"
+msgstr "Përfundimi"
+
+msgid "no_selection_label"
+msgstr "&nbsp;"
+
+msgid "wait_dlg_title"
+msgstr "Duke u përpunuar..."
+
+msgid "required_label"
+msgstr "e detyrueshme"
+
+msgid "float_precision_label"
+msgstr "Shifra dhjetore: jo më shumë se %1."
+
+msgid "system_time_label"
+msgstr "(ora e sistemit - %1) "
+
+msgid "input_time_label"
+msgstr "(ora e përdoruesit - %1) "
+
+msgid "optional_label"
+msgstr "opsionale"
+
+msgid "male"
+msgstr "mashkull"
+
+msgid "female"
+msgstr "femër"
+
+msgid "diverse"
+msgstr "tjetër"
+
+msgid "mandatory_field_label"
+msgstr "fushë e detyrueshme"
+
+#msgid "reset_btn_label"
+#msgstr "Rivendos"
+
+msgid "save_next_btn_label"
+msgstr "Dërgo dhe vazhdo"
+
+msgid "save_done_btn_label"
+msgstr "Dërgo dhe mbaro"
+
+msgid "done_btn_label"
+msgstr "Mbaro"
+
+msgid "yes_btn_label"
+msgstr "Po"
+
+msgid "no_btn_label"
+msgstr "Jo"
+
+msgid "apply_calculated_value_btn_label"
+msgstr "Zbato vlerën"
+
+msgid "sketch_toggle_region_tooltip"
+msgstr "vizatoni/pastroni zonat e vlerave të përzgjedhjes"
+
+msgid "sketch_draw_mode_tooltip"
+msgstr "zgjidhni lapsin (vizatoni vija) ose gomën (hiqni vijat e zgjedhura)"
+
+msgid "sketch_undo_tooltip"
+msgstr "zhbëj"
+
+msgid "sketch_redo_tooltip"
+msgstr "ribëj"
+
+msgid "sketch_clear_tooltip"
+msgstr "pastro të gjitha vijat"
+
+#sketch_color_picker_tooltip=zgjidhni ngjyrën e lapsit
+
+msgid "sketch_pen_width_0_tooltip"
+msgstr "trashësia e lapsit 12"
+
+msgid "sketch_pen_width_1_tooltip"
+msgstr "trashësia e lapsit 6"
+
+msgid "sketch_pen_width_2_tooltip"
+msgstr "trashësia e lapsit 3"
+
+msgid "sketch_pen_width_3_tooltip"
+msgstr "trashësia e lapsit 0.8"
+
+msgid "sketch_pen_opacity_0_tooltip"
+msgstr "patejdukshmëria e lapsit 100%"
+
+msgid "sketch_pen_opacity_1_tooltip"
+msgstr "patejdukshmëria e lapsit 60%"
+
+msgid "sketch_pen_opacity_2_tooltip"
+msgstr "patejdukshmëria e lapsit 30%"
+
+msgid "finish_btn_label"
+msgstr "Përfundo"
+
+
+
+#msgid "hour_text"
+#msgstr "Ora"
+
+#msgid "minute_text"
+#msgstr "Minuta"
+
+msgid "error_summary"
+msgstr "Gabim:"
+
+msgid "error_no_proband_created"
+msgstr "filloni duke ruajtur fillimisht të dhënat personale"
+
+msgid "error_no_contact_created"
+msgstr "ruani fillimisht të dhënat e kontaktit"
+
+msgid "error_no_trial_selected"
+msgstr "zgjidhni fillimisht një provë klinike"
+
+msgid "error_inquiries_na"
+msgstr "zgjidhni një provë klinike me pyetësor (të aktivizuar)"
+
+msgid "error_trials_na"
+msgstr "zgjidhni fillimisht një qendër me prova klinike"
+
+msgid "error_proband_create_rate_limit"
+msgstr "së fundmi u krijua një subjekt nga ky kompjuter, ju lutemi prisni pak para se të përpiqeni përsëri"
+
+msgid "error_no_contact_details"
+msgstr "ju lutemi jepni numrin e telefonit"
+
+msgid "error_proband_not_agreed"
+msgstr "për të vazhduar kërkohet pëlqimi juaj i shprehur"
+
+msgid "error_invalid_listentry"
+msgstr "regjistrim i pavlefshëm në listën e subjekteve %1"
+
+msgid "error_listentry_unknown_site"
+msgstr "qendër e pavlefshme %1"
+
+msgid "trial_sites_header"
+msgstr "Qendrat e provave"
+
+msgid "select_site_btn_label"
+msgstr "Regjistrimi"
+
+
+msgid "express_consent_panel_title"
+msgstr "Pëlqimi i shprehur"
+
+msgid "proband_agreed_label"
+msgstr "Jam dakord që të dhënat e mia të ruhen."
+
+msgid "proband_agreed_tooltip"
+msgstr "Jepni pëlqimin e shprehur."
+
+msgid "proband_panel_title"
+msgstr "Të dhënat personale"
+
+msgid "proband_prefixed_titles_label"
+msgstr "Titujt para emrit:"
+
+msgid "proband_prefixed_titles_tooltip"
+msgstr "Nëse dëshironi, shënoni titujt para emrit."
+
+msgid "proband_first_name_label"
+msgstr "Emri:"
+
+msgid "proband_first_name_tooltip"
+msgstr "Emri është i detyrueshëm."
+
+msgid "proband_last_name_label"
+msgstr "Mbiemri:"
+
+msgid "proband_last_name_tooltip"
+msgstr "Mbiemri është i detyrueshëm."
+
+msgid "proband_postpositioned_titles_label"
+msgstr "Titujt pas emrit:"
+
+msgid "proband_postpositioned_titles_tooltip"
+msgstr "Nëse dëshironi, shënoni titujt pas emrit."
+
+msgid "proband_gender_label"
+msgstr "Gjinia:"
+
+msgid "proband_gender_tooltip"
+msgstr "Gjinia është e detyrueshme."
+
+msgid "proband_dob_label"
+msgstr "Datëlindja:"
+
+msgid "proband_dob_tooltip"
+msgstr "Datëlindja është e detyrueshme (%1)."
+
+msgid "proband_citizenship_label"
+msgstr "Shtetësia:"
+
+msgid "proband_citizenship_tooltip"
+msgstr "Shtetësinë mund ta shënoni sipas dëshirës."
+
+msgid "proband_comment"
+msgstr "Regjistrim më %1 nëpërmjet %2\npër qendrën e provës '%3'\nprova klinike '%4'\nnga adresa IP %5\nme shfletuesin '%6'\nduke ardhur nga %7"
+
+msgid "address_panel_title"
+msgstr "Adresa"
+
+msgid "proband_address_country_name_label"
+msgstr "Shteti:"
+
+msgid "proband_address_country_name_tooltip"
+msgstr "Shteti në adresën postare është i detyrueshëm."
+
+msgid "proband_address_province_label"
+msgstr "Krahina:"
+
+msgid "proband_address_province_tooltip"
+msgstr "Krahina/provinca në adresën postare është e detyrueshme."
+
+msgid "proband_address_zip_code_label"
+msgstr "Kodi postar:"
+
+msgid "proband_address_zip_code_tooltip"
+msgstr "Kodi postar në adresën postare është i detyrueshëm."
+
+msgid "proband_address_city_name_label"
+msgstr "Qyteti:"
+
+msgid "proband_address_city_name_tooltip"
+msgstr "Qyteti në adresën postare është i detyrueshëm."
+
+msgid "proband_address_street_name_label"
+msgstr "Rruga:"
+
+msgid "proband_address_street_name_tooltip"
+msgstr "Emri i rrugës në adresën postare është i detyrueshëm."
+
+msgid "proband_address_house_number_label"
+msgstr "Numri i shtëpisë:"
+
+msgid "proband_address_house_number_tooltip"
+msgstr "Numri i shtëpisë në adresën postare është i detyrueshëm."
+
+msgid "proband_address_entrance_label"
+msgstr "Hyrja:"
+
+msgid "proband_address_entrance_tooltip"
+msgstr "Hyrja (shkallët, blloku, krahu i ndërtesës) në adresën postare është opsionale."
+
+msgid "proband_address_door_number_label"
+msgstr "Apartamenti:"
+
+msgid "proband_address_door_number_tooltip"
+msgstr "Numri i apartamentit në adresën postare është opsional."
+
+msgid "contact_details_panel_title"
+msgstr "Telefoni dhe adresa e e-mailit"
+
+msgid "proband_phone_label"
+msgstr "Telefoni:"
+
+msgid "proband_phone_tooltip"
+msgstr "Numri i telefonit në formatin p.sh. '0699 1234567' ose '0316 38573000'."
+
+msgid "proband_phone_notify_label"
+msgstr "më njoftoni"
+
+msgid "proband_email_label"
+msgstr "E-mail:"
+
+msgid "proband_email_tooltip"
+msgstr "Adresa e e-mailit në formatin p.sh. 'max.mustermann@phoenixctms.org'."
+
+msgid "proband_email_notify_label"
+msgstr "më njoftoni"
+
+msgid "proband_email_notify_tooltip"
+msgstr "Lejoni që t'ju dërgohen e-maile."
+
+msgid "proband_phone_notify_tooltip"
+msgstr "Lejoni që t'ju dërgohen mesazhe SMS."
+
+msgid "trial_search_label"
+msgstr "Kërkoni prova klinike:"
+
+msgid "trials_search_tooltip"
+msgstr "Kërkoni në përshkrimet e provave klinike/listave të kandidatëve."
+
+msgid "trials_grid_header"
+msgstr "Prova klinike/lista kandidatësh"
+
+msgid "trials_grid_empty_message"
+msgstr "nuk u gjet asnjë provë klinike/listë kandidatësh"
+
+msgid "open_inquiries_btn_label"
+msgstr "Hap pyetësorin"
+
+msgid "signup_btn_label"
+msgstr "Regjistrohu"
+
+
+
+msgid "inquiries_grid_header"
+msgstr "Pyetësori - %1"
+
+msgid "incomplete_dlg_title"
+msgstr "Pyetësori është i paplotë"
+
+msgid "incomplete_dlg_prompt"
+msgstr "Ju lutemi shikoni të gjitha faqet e pyetësorit.<br/>Dëshironi ta përfundoni gjithsesi?"
+
+msgid "inquiries_pbar_template"
+msgstr "dërguar: %d/%d"
+
+msgid "inquiryform_blank_btn_label"
+msgstr "Hap si PDF"
+
+msgid "inquiries_prev_btn_label"
+msgstr "Zgjidh provën klinike"
+
+msgid "probandletter_btn_label"
+msgstr "Hap pëlqimin për mbrojtjen e të dhënave si PDF"
+
+msgid "inquiryforms_btn_label"
+msgstr "Hap pyetësorët e plotësuar si PDF"
+
+
+msgid "404_title"
+msgstr "Faqja e kërkuar nuk është e disponueshme"
+
+msgid "404_description"
+msgstr "<p>Na vjen keq, faqja që kërkuat nuk gjendet në këtë sajt. Ndoshta keni klikuar një URL të gabuar ose të vjetruar.</p><p>Mund të ktheheni në <a href=\"/\">faqen kryesore</a> të këtij sajti duke klikuar logon lart.</p>"
+
+
+msgid "start_title"
+msgstr "Rekrutimi për prova klinike"
+
+msgid "start_description"
+msgstr "<p>Zhvillimi i metodave të reja diagnostikuese ose terapeutike kërkon prova klinike dhe pjesëmarrës vullnetarë. Ky sajt jep një pasqyrë të provave klinike në vazhdim dhe mundësinë për të marrë pjesë në to.</p><p>Me regjistrimin tuaj shtoheni në bazën qendrore të të dhënave, gjë që na lejon t'ju kontaktojmë me qëllim që t'ju përfshijmë si kandidat në prova klinike në vazhdim ose të ardhshme (për aq kohë sa ju e dëshironi).</p><p>Filloni regjistrimin në njërën nga qendrat e provave më poshtë.</p>"
+
+
+msgid "proband_title"
+msgstr "Të dhënat e personit"
+
+msgid "proband_description"
+msgstr "<p>Në hapin e parë, na dërgoni të dhënat tuaja personale bazë: emrin, gjininë dhe datëlindjen.</p>"
+
+
+msgid "contact_title"
+msgstr "Informacioni i kontaktit"
+
+msgid "contact_description"
+msgstr "<p>Në hapin e dytë, na dërgoni të dhënat tuaja të kontaktit: adresën postare, numrin e telefonit dhe adresën e e-mailit.</p><p>Më pas një punonjës mund t'ju kontaktojë për të marrë konfirmimin tuaj të shprehur për ruajtjen e të dhënave tuaja. Në këtë kontakt të parë do të informoheni për procedurat e përfshirjes në qendrën e provës.</p><p>Të dhënat tuaja mbrohen sipas rregullave për mbrojtjen e të dhënave personale dhe mund t'i shohë vetëm personeli i qendrës.</p>"
+
+
+msgid "trial_title"
+msgstr "Prova klinike në vazhdim"
+
+msgid "trial_description"
+msgstr "<p>Në hapin e tretë paraqitet një pasqyrë e provave klinike dhe e pyetësorëve në vazhdim. Ju lutemi shfletoni listën për të parë informacionin bazë për kriteret e kandidatëve, procedurat dhe kompensimet e secilës provë klinike.</p><p>Mund të shprehni interesin tuaj për të marrë pjesë në një provë klinike të caktuar duke u regjistruar ose duke hapur pyetësorin e saj. Nëse preferoni ta bëni këtë më vonë ose në një bisedë të drejtpërdrejtë, mund ta kapërceni këtë hap dhe ta përfundoni regjistrimin tuaj.</p>"
+
+msgid "inquiry_title"
+msgstr "Pyetësori - %1"
+
+msgid "inquiry_description"
+msgstr "<p>Pyetësori është hartuar që të plotësohet për pak minuta dhe pa përgatitje. Meqenëse informacioni që jepni këtu do të përdoret për t'ju identifikuar si kandidat, ju lutemi jepni informacion të saktë dhe të plotë.</p>"
+
+
+msgid "end_title"
+msgstr "Faleminderit!"
+
+msgid "end_description"
+msgstr "<p>Faleminderit për regjistrimin tuaj. Do t'ju kontaktojmë së shpejti dhe mezi presim t'ju ftojmë në qendrën e provës si pjesëmarrës të ri.</p><p>Mund të shkarkoni dokumente PDF me të dhënat që keni dhënë. Ju lutemi konfirmoni ruajtjen e të dhënave tuaja përmes lidhjes në e-mailin që keni marrë, ose dërgojeni pëlqimin e nënshkruar për mbrojtjen e të dhënave në zyrën e qendrës me postë ose me e-mail deri më %1.</p><p><b>Regjistrimi juaj është i plotë</b>; regjistrimet e shumëfishta vetëm sa e zgjatin kohën e bashkimit të të dhënave.</p>"
+
+msgid "end_listentry_description"
+msgstr "<p>Faleminderit që plotësuat pyetësorët.</p><p>Mund të shkarkoni dokumente PDF me të dhënat që keni dhënë.</p>"
+
+msgid "invalid time"
+msgstr "kohë e pavlefshme %1"
+
+msgid "invalid hour"
+msgstr "orë e pavlefshme %1"
+
+msgid "invalid minute"
+msgstr "minutë e pavlefshme %1"
+
+msgid "invalid second"
+msgstr "sekondë e pavlefshme %1"
+
+msgid "invalid date"
+msgstr "datë e pavlefshme %1"
+
+msgid "invalid month"
+msgstr "muaj i pavlefshëm %1"
+
+msgid "invalid year"
+msgstr "vit i pavlefshëm %1"
+
+msgid "invalid day"
+msgstr "ditë e pavlefshme %1"
+
+msgid "file_upload_label"
+msgstr "Zgjidh skedarin"
+
+msgid "file_clear_label"
+msgstr "Hiq skedarin"
+
+msgid "file_take_photo_label"
+msgstr "Bëj foto"
+
+msgid "file_link_label"
+msgstr "%s (%s)"
+
+msgid "file_size_limit_exceeded"
+msgstr "skedari e tejkalon kufirin e madhësisë prej %1"
+
+msgid "file_camera_label"
+msgstr "Kamera"
+
+msgid "no_file_link_label"
+msgstr "<pa skedar>"
+
+msgid "photo_cam_not_supported"
+msgstr "Ky shfletues nuk e mbështet qasjen në kamerën web."
+
+msgid "photo_cam_insecure_context"
+msgstr "Qasja në kamerën web kërkon një lidhje të sigurt (HTTPS)."
+
+msgid "photo_cam_permission_denied"
+msgstr "Qasja në kamerën web u refuzua. Ju lutemi lejoni qasjen në kamerë për këtë sajt te cilësimet e shfletuesit."
+
+msgid "photo_cam_no_device"
+msgstr "Nuk u gjet asnjë kamerë web."
+
+msgid "photo_cam_not_readable"
+msgstr "Kamera web nuk mund të niset. Mund të jetë duke u përdorur nga një aplikacion ose dritare tjetër e shfletuesit."
+
+msgid "photo_cam_not_ready"
+msgstr "Kamera web nuk është ende gati."
+
+msgid "photo_cam_error"
+msgstr "Gabim i kamerës web: %1"
+
+msgid "photo_cam_device_label"
+msgstr "Kamera"
