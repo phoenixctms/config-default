@@ -1,0 +1,499 @@
+msgid ""
+msgstr ""
+"Language: lb_LU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "lang"
+msgstr "lb"
+
+msgid "lang_label"
+msgstr "Lëtzebuergesch"
+
+msgid "page_title"
+msgstr "Klinesch Studien"
+
+msgid "meta_description"
+msgstr "Participante fir Studie gesicht - schreift Iech elo fir lafend klinesch Studien an."
+
+msgid "lead_label"
+msgstr "Aschreiwung fir klinesch Studien"
+
+msgid "logo_label"
+msgstr "My CRO"
+
+msgid "copyright_label"
+msgstr "© 2026 My CRO"
+
+msgid "lanuage_menu_label"
+msgstr "Sprooch"
+
+msgid "session_timer_pattern"
+msgstr "Leeft of an %M:%S"
+#%H:
+#:%S"
+
+msgid "navigation_start_label"
+msgstr "Start"
+
+msgid "navigation_proband_label"
+msgstr "Persoun"
+
+msgid "navigation_contact_label"
+msgstr "Kontaktdonnéeën"
+
+msgid "navigation_trial_label"
+msgstr "Studie"
+
+msgid "navigation_inquiry_label"
+msgstr "Questionnaire"
+
+msgid "navigation_inquiry_trial_label"
+msgstr "Questionnaire - %1"
+
+#msgid "navigation_bankaccount_label"
+#msgstr "Bankkont"
+
+msgid "navigation_end_label"
+msgstr "Fäerdeg"
+
+msgid "no_selection_label"
+msgstr "&nbsp;"
+
+msgid "wait_dlg_title"
+msgstr "Gëtt veraarbecht..."
+
+msgid "required_label"
+msgstr "obligatoresch"
+
+msgid "float_precision_label"
+msgstr "Stellen hannert dem Komma: héchstens %1."
+
+msgid "system_time_label"
+msgstr "(Systemzäit - %1) "
+
+msgid "input_time_label"
+msgstr "(Benotzerzäit - %1) "
+
+msgid "optional_label"
+msgstr "fakultativ"
+
+msgid "male"
+msgstr "männlech"
+
+msgid "female"
+msgstr "weiblech"
+
+msgid "diverse"
+msgstr "divers"
+
+msgid "mandatory_field_label"
+msgstr "obligatorescht Feld"
+
+#msgid "reset_btn_label"
+#msgstr "Zrécksetzen"
+
+msgid "save_next_btn_label"
+msgstr "Schécken a weider"
+
+msgid "save_done_btn_label"
+msgstr "Schécken an ofschléissen"
+
+msgid "done_btn_label"
+msgstr "Ofschléissen"
+
+msgid "yes_btn_label"
+msgstr "Jo"
+
+msgid "no_btn_label"
+msgstr "Neen"
+
+msgid "apply_calculated_value_btn_label"
+msgstr "Wäert iwwerhuelen"
+
+msgid "sketch_toggle_region_tooltip"
+msgstr "Regioune vun den Auswielwäerter zeechnen/läschen"
+
+msgid "sketch_draw_mode_tooltip"
+msgstr "Stëft (Linnen zeechnen) oder Gummi (ugeklickte Linnen ewechhuelen) auswielen"
+
+msgid "sketch_undo_tooltip"
+msgstr "réckgängeg maachen"
+
+msgid "sketch_redo_tooltip"
+msgstr "widderhuelen"
+
+msgid "sketch_clear_tooltip"
+msgstr "all Linnen läschen"
+
+#sketch_color_picker_tooltip=Stëftfaarf auswielen
+
+msgid "sketch_pen_width_0_tooltip"
+msgstr "Stëftbreet 12"
+
+msgid "sketch_pen_width_1_tooltip"
+msgstr "Stëftbreet 6"
+
+msgid "sketch_pen_width_2_tooltip"
+msgstr "Stëftbreet 3"
+
+msgid "sketch_pen_width_3_tooltip"
+msgstr "Stëftbreet 0.8"
+
+msgid "sketch_pen_opacity_0_tooltip"
+msgstr "Deckkraaft vum Stëft 100%"
+
+msgid "sketch_pen_opacity_1_tooltip"
+msgstr "Deckkraaft vum Stëft 60%"
+
+msgid "sketch_pen_opacity_2_tooltip"
+msgstr "Deckkraaft vum Stëft 30%"
+
+msgid "finish_btn_label"
+msgstr "Fäerdeg maachen"
+
+
+
+#msgid "hour_text"
+#msgstr "Stonn"
+
+#msgid "minute_text"
+#msgstr "Minutt"
+
+msgid "error_summary"
+msgstr "Feeler:"
+
+msgid "error_no_proband_created"
+msgstr "fänkt als éischt mat Äre perséinlechen Informatiounen un a späichert se"
+
+msgid "error_no_contact_created"
+msgstr "späichert als éischt d'Kontaktdonnéeën"
+
+msgid "error_no_trial_selected"
+msgstr "wielt als éischt eng Studie"
+
+msgid "error_inquiries_na"
+msgstr "wielt eng Studie mat engem (aktivéierte) Questionnaire"
+
+msgid "error_trials_na"
+msgstr "wielt als éischt e Studienzentrum mat Studien"
+
+msgid "error_proband_create_rate_limit"
+msgstr "mat dësem Computer gouf viru Kuerzem eng Persoun ageschriwwen, waart w.e.g. e bëssen, ier Dir et nach eng Kéier probéiert"
+
+msgid "error_no_contact_details"
+msgstr "gitt w.e.g. eng Telefonsnummer un"
+
+msgid "error_proband_not_agreed"
+msgstr "Är ausdrécklech Zoustëmmung ass néideg, fir weiderzemaachen"
+
+msgid "error_invalid_listentry"
+msgstr "ongëltegen Entrag an der Participantelëscht %1"
+
+msgid "error_listentry_unknown_site"
+msgstr "ongëltegt Studienzentrum %1"
+
+msgid "trial_sites_header"
+msgstr "Studienzentren"
+
+msgid "select_site_btn_label"
+msgstr "Aschreiwen"
+
+
+msgid "express_consent_panel_title"
+msgstr "Ausdrécklech Zoustëmmung"
+
+msgid "proband_agreed_label"
+msgstr "Ech sinn domat averstanen, datt meng Donnéeë gespäichert ginn."
+
+msgid "proband_agreed_tooltip"
+msgstr "Gitt Är ausdrécklech Zoustëmmung."
+
+msgid "proband_panel_title"
+msgstr "Perséinlech Informatiounen"
+
+msgid "proband_prefixed_titles_label"
+msgstr "Titele virum Numm:"
+
+msgid "proband_prefixed_titles_tooltip"
+msgstr "Optional kënnt Dir Titele virum Numm uginn."
+
+msgid "proband_first_name_label"
+msgstr "Virnumm:"
+
+msgid "proband_first_name_tooltip"
+msgstr "De Virnumm ass obligatoresch."
+
+msgid "proband_last_name_label"
+msgstr "Familljennumm:"
+
+msgid "proband_last_name_tooltip"
+msgstr "De Familljennumm ass obligatoresch."
+
+msgid "proband_postpositioned_titles_label"
+msgstr "Titelen nom Numm:"
+
+msgid "proband_postpositioned_titles_tooltip"
+msgstr "Optional kënnt Dir Titelen nom Numm uginn."
+
+msgid "proband_gender_label"
+msgstr "Geschlecht:"
+
+msgid "proband_gender_tooltip"
+msgstr "D'Geschlecht ass obligatoresch."
+
+msgid "proband_dob_label"
+msgstr "Gebuertsdatum:"
+
+msgid "proband_dob_tooltip"
+msgstr "D'Gebuertsdatum ass obligatoresch (%1)."
+
+msgid "proband_citizenship_label"
+msgstr "Nationalitéit:"
+
+msgid "proband_citizenship_tooltip"
+msgstr "D'Nationalitéit kënnt Dir optional uginn."
+
+msgid "proband_comment"
+msgstr "Aschreiwung um %1 iwwer %2\nfir d'Studienzentrum '%3'\nStudie '%4'\nvun der IP-Adress %5\nmam Browser '%6'\nkomm vun %7"
+
+msgid "address_panel_title"
+msgstr "Adress"
+
+msgid "proband_address_country_name_label"
+msgstr "Land:"
+
+msgid "proband_address_country_name_tooltip"
+msgstr "D'Land vun der Postadress ass obligatoresch."
+
+msgid "proband_address_province_label"
+msgstr "Bundesstaat:"
+
+msgid "proband_address_province_tooltip"
+msgstr "De Bundesstaat/d'Provënz vun der Postadress ass obligatoresch."
+
+msgid "proband_address_zip_code_label"
+msgstr "Postcode:"
+
+msgid "proband_address_zip_code_tooltip"
+msgstr "De Postcode vun der Postadress ass obligatoresch."
+
+msgid "proband_address_city_name_label"
+msgstr "Uertschaft:"
+
+msgid "proband_address_city_name_tooltip"
+msgstr "D'Uertschaft vun der Postadress ass obligatoresch."
+
+msgid "proband_address_street_name_label"
+msgstr "Strooss:"
+
+msgid "proband_address_street_name_tooltip"
+msgstr "De Stroossennumm vun der Postadress ass obligatoresch."
+
+msgid "proband_address_house_number_label"
+msgstr "Hausnummer:"
+
+msgid "proband_address_house_number_tooltip"
+msgstr "D'Hausnummer vun der Postadress ass obligatoresch."
+
+msgid "proband_address_entrance_label"
+msgstr "Agang:"
+
+msgid "proband_address_entrance_tooltip"
+msgstr "Den Agang (Trap, Block, Flillek) vun der Postadress ass fakultativ."
+
+msgid "proband_address_door_number_label"
+msgstr "Appartement:"
+
+msgid "proband_address_door_number_tooltip"
+msgstr "D'Appartementsnummer vun der Postadress ass fakultativ."
+
+msgid "contact_details_panel_title"
+msgstr "Telefon an E-Mail-Adress"
+
+msgid "proband_phone_label"
+msgstr "Telefon:"
+
+msgid "proband_phone_tooltip"
+msgstr "Telefonsnummer am Format wéi '0699 1234567' oder '0316 38573000'."
+
+msgid "proband_phone_notify_label"
+msgstr "benoriichtegen"
+
+msgid "proband_email_label"
+msgstr "E-Mail:"
+
+msgid "proband_email_tooltip"
+msgstr "E-Mail-Adress am Format wéi 'max.mustermann@phoenixctms.org'."
+
+msgid "proband_email_notify_label"
+msgstr "benoriichtegen"
+
+msgid "proband_email_notify_tooltip"
+msgstr "Erlaabt eis, Iech E-Mailen ze schécken."
+
+msgid "proband_phone_notify_tooltip"
+msgstr "Erlaabt eis, Iech SMSen ze schécken."
+
+msgid "trial_search_label"
+msgstr "Studien duerchsichen:"
+
+msgid "trials_search_tooltip"
+msgstr "D'Beschreiwunge vun de Studien/Participantelëschten duerchsichen."
+
+msgid "trials_grid_header"
+msgstr "Studien/Participantelëschten"
+
+msgid "trials_grid_empty_message"
+msgstr "keng passend Studien/Participantelëschten"
+
+msgid "open_inquiries_btn_label"
+msgstr "Questionnaire opmaachen"
+
+msgid "signup_btn_label"
+msgstr "Aschreiwen"
+
+
+
+msgid "inquiries_grid_header"
+msgstr "Questionnaire - %1"
+
+msgid "incomplete_dlg_title"
+msgstr "Questionnaire net komplett"
+
+msgid "incomplete_dlg_prompt"
+msgstr "Kuckt Iech w.e.g. all d'Säite vum Questionnaire un.<br/>Wëllt Dir trotzdeem ofschléissen?"
+
+msgid "inquiries_pbar_template"
+msgstr "geschéckt: %d/%d"
+
+msgid "inquiryform_blank_btn_label"
+msgstr "Als PDF opmaachen"
+
+msgid "inquiries_prev_btn_label"
+msgstr "Studie wielen"
+
+msgid "probandletter_btn_label"
+msgstr "Dateschutz-Averständniserklärung als PDF opmaachen"
+
+msgid "inquiryforms_btn_label"
+msgstr "Ausgefëllt Questionnairen als PDF opmaachen"
+
+
+msgid "404_title"
+msgstr "Déi ugefrote Säit ass net disponibel"
+
+msgid "404_description"
+msgstr "<p>Leider ass déi Säit, déi Dir ugefrot hutt, op dëser Websäit net ze fannen. Vläicht hutt Dir op eng falsch oder al URL geklickt.</p><p>Wann Dir uewen op de Logo klickt, kommt Dir zréck op d'<a href=\"/\">Startsäit</a> vun dëser Websäit.</p>"
+
+
+msgid "start_title"
+msgstr "Aschreiwung fir klinesch Studien"
+
+msgid "start_description"
+msgstr "<p>Fir nei diagnostesch oder therapeutesch Moossnamen z'entwéckelen, brauch et klinesch Studien a fräiwëlleg Participanten. Dës Websäit gëtt Iech en Iwwerbléck iwwer déi lafend Studien a weist Iech, wéi Dir matmaache kënnt.</p><p>Mat Ärer Aschreiwung kommt Dir an déi zentral Datebank. Esou kënne mir Iech kontaktéieren, fir Iech schlussendlech als Kandidat a lafend oder zukünfteg Studien opzehuelen (soulaang Dir dat wëllt).</p><p>Fänkt d'Aschreiwung bei engem vun de Studienzentren hei ënnen un.</p>"
+
+
+msgid "proband_title"
+msgstr "Perséinlech Donnéeën"
+
+msgid "proband_description"
+msgstr "<p>Am éischte Schrëtt schéckt Dir eis Är wichtegst Informatiounen zu Ärer Persoun: Numm, Geschlecht a Gebuertsdatum.</p>"
+
+
+msgid "contact_title"
+msgstr "Kontaktinformatiounen"
+
+msgid "contact_description"
+msgstr "<p>Am zweete Schrëtt schéckt Dir eis Är Kontaktdonnéeën: Postadress, Telefonsnummer an E-Mail-Adress.</p><p>Eng Mataarbechterin oder e Mataarbechter kann Iech dann kontaktéieren, fir Är ausdrécklech Zoustëmmung anzehuelen, datt Är Donnéeë gespäichert ginn. Bei dësem éischte Kontakt gitt Dir iwwer d'Prozedure fir d'Opnam an eng Studie am Studienzentrum informéiert.</p><p>Är Donnéeë falen ënner den Dateschutz a kënnen eleng vum Personal vum Studienzentrum agesi ginn.</p>"
+
+
+msgid "trial_title"
+msgstr "Lafend Studien"
+
+msgid "trial_description"
+msgstr "<p>Am drëtte Schrëtt gesitt Dir en Iwwerbléck iwwer déi lafend Studien a Questionnairen. Kuckt d'Lëscht duerch, fir Basisinformatiounen iwwer d'Critèren fir Kandidaten, iwwer de Verlaf an iwwer d'Entschiedegunge vun deenen eenzelne Studien ze gesinn.</p><p>Dir kënnt weisen, datt Dir Iech fir eng bestëmmte Studie interesséiert, andeems Dir Iech aschreift oder hire Questionnaire opmaacht. Wann Dir dat léiwer méi spéit oder an engem perséinleche Gespréich maache wëllt, kënnt Dir dëse Schrëtt iwwersprangen an Är Aschreiwung ofschléissen.</p>"
+
+msgid "inquiry_title"
+msgstr "Questionnaire - %1"
+
+msgid "inquiry_description"
+msgstr "<p>De Questionnaire ass esou gemaach, datt Dir en a puer Minutten an ouni Virbereedung ausfëlle kënnt. Well Är Informatiounen hei benotzt ginn, fir Iech als Kandidat z'identifizéieren, gitt w.e.g. richteg a vollstänneg Informatiounen un.</p>"
+
+
+msgid "end_title"
+msgstr "Villmools Merci!"
+
+msgid "end_description"
+msgstr "<p>Villmools Merci fir Är Aschreiwung. Mir mellen eis geschwënn bei Iech a freeën eis, Iech als neie Participant am Studienzentrum begréissen ze kënnen.</p><p>Dir kënnt PDF-Dokumenter mat den Donnéeën eroflueden, déi Dir uginn hutt. Bestätegt w.e.g. iwwer de Link an der E-Mail, déi Dir kritt hutt, datt Är Donnéeë gespäichert däerfe ginn, oder schéckt Är ënnerschriwwen Dateschutz-Averständniserklärung bis %1 per Post oder E-Mail un de Bureau vum Studienzentrum.</p><p><b>Är Aschreiwung ass komplett</b>, bei méi Aschreiwunge brauch et just méi laang, fir d'Donnéeën zesummenzeféieren.</p>"
+
+msgid "end_listentry_description"
+msgstr "<p>Villmools Merci, datt Dir d'Questionnairen ausgefëllt hutt.</p><p>Dir kënnt PDF-Dokumenter mat den Donnéeën eroflueden, déi Dir uginn hutt.</p>"
+
+msgid "invalid time"
+msgstr "ongëlteg Zäit %1"
+
+msgid "invalid hour"
+msgstr "ongëlteg Stonn %1"
+
+msgid "invalid minute"
+msgstr "ongëlteg Minutt %1"
+
+msgid "invalid second"
+msgstr "ongëlteg Sekonn %1"
+
+msgid "invalid date"
+msgstr "ongëltegen Datum %1"
+
+msgid "invalid month"
+msgstr "ongëltege Mount %1"
+
+msgid "invalid year"
+msgstr "ongëltegt Joer %1"
+
+msgid "invalid day"
+msgstr "ongëltegen Dag %1"
+
+msgid "file_upload_label"
+msgstr "Fichier auswielen"
+
+msgid "file_clear_label"
+msgstr "Fichier ewechhuelen"
+
+msgid "file_take_photo_label"
+msgstr "Foto maachen"
+
+msgid "file_link_label"
+msgstr "%s (%s)"
+
+msgid "file_size_limit_exceeded"
+msgstr "de Fichier ass méi grouss wéi déi maximal Gréisst vun %1"
+
+msgid "file_camera_label"
+msgstr "Kamera"
+
+msgid "no_file_link_label"
+msgstr "<kee Fichier>"
+
+msgid "photo_cam_not_supported"
+msgstr "Dëse Browser ënnerstëtzt keen Zougrëff op d'Webcam."
+
+msgid "photo_cam_insecure_context"
+msgstr "Fir den Zougrëff op d'Webcam ass eng sécher (HTTPS) Verbindung néideg."
+
+msgid "photo_cam_permission_denied"
+msgstr "Den Zougrëff op d'Webcam gouf refuséiert. Erlaabt w.e.g. an de Browserastellungen den Zougrëff op d'Kamera fir dës Websäit."
+
+msgid "photo_cam_no_device"
+msgstr "Keng Webcam fonnt."
+
+msgid "photo_cam_not_readable"
+msgstr "D'Webcam konnt net gestart ginn. Vläicht gëtt se vun enger anerer Applikatioun oder an enger anerer Browserfënster benotzt."
+
+msgid "photo_cam_not_ready"
+msgstr "D'Webcam ass nach net prett."
+
+msgid "photo_cam_error"
+msgstr "Webcam-Feeler: %1"
+
+msgid "photo_cam_device_label"
+msgstr "Kamera"
